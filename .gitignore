@@ -12,7 +12,7 @@ env/
 
 *.log
 temp_uploads/
-vector_store/
+data/qdrant_storage/
 
 .DS_Store
 Thumbs.db

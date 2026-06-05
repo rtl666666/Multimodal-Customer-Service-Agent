@@ -1,0 +1,13 @@
+dashscope
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pyyaml
+requests
+numpy
+torch
+Pillow
+transformers
+sentence-transformers
+qdrant-client
