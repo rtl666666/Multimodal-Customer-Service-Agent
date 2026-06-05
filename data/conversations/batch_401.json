@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_401",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is the robot anatomy of the vacuum?\"",
+      "timestamp": "2026-05-03T20:52:18.674057",
+      "sub_queries": [
+        "\"What is the robot anatomy of the vacuum?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:18.674057",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_23",
+        "汇总英文手册_10",
+        "汇总英文手册_12",
+        "汇总英文手册_13",
+        "汇总英文手册_1",
+        "汇总英文手册_17",
+        "空气净化器手册_8",
+        "汇总英文手册_16",
+        "汇总英文手册_0",
+        "空调手册_25",
+        "健身单车手册_2",
+        "汇总英文手册_3",
+        "摩托艇手册_22",
+        "VR头显手册_19",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0022.png",
+        "img_0023.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the robot anatomy of the vacuum?\"",
+      "timestamp": "2026-05-04T12:33:55.974746",
+      "sub_queries": [
+        "\"What is the robot anatomy of the vacuum?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:55.974746",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_23",
+        "空气净化器手册_8",
+        "汇总英文手册_3",
+        "VR头显手册_19",
+        "健身单车手册_2",
+        "空调手册_25",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "汇总英文手册_10",
+        "摩托艇手册_22",
+        "汇总英文手册_12",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0022.png",
+        "img_0023.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the robot anatomy of the vacuum?\"",
+      "timestamp": "2026-05-04T16:34:47.471075",
+      "sub_queries": [
+        "\"What is the robot anatomy of the vacuum?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 真空机器人解剖结构概述**  \n根据现有资料，目前仅能提供部分安全使用提示，但未找到关于真空机器人具体部件名称及结构的完整说明。  \n\n---\n\n### **注意事项类（基于现有资料）**  \n**1. 使用前准备**  \n- 清理地面杂物：使用前需先移除衣物、松散纸张、电源线等障碍物 [来源: 汇总英文手册.txt 第13页]。  \n\n**2. 安全警告** ⚠️  \n- **禁止拆解或维修**：内部无用户可维修部件，电子元件、电池及充电座不可暴露，需由专业人员维护 [来源: 汇总英文手册.txt 第13页]。  \n- **电压匹配**：确保设备电压与插座电压一致，避免损坏设备 [来源: 汇总英文手册.txt 第13页]。  \n\n**3. 日常维护建议** 💡  \n- 未提供具体维护步骤，建议参考设备附带手册或联系售后支持。  \n\n---\n\n**补充说明**  \n关于真空机器人的详细解剖结构（如传感器、电机、集尘部件等），当前资料库中暂未找到相关描述。若需进一步信息，建议提供更具体的型号或联系官方客服。",
+      "timestamp": "2026-05-04T16:34:47.471075",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "摩托艇手册_22",
+        "空调手册_25",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_3",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "水泵手册_23",
+        "空气净化器手册_8",
+        "汇总英文手册_10",
+        "VR头显手册_19",
+        "健身单车手册_2"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0022.png",
+        "img_0023.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:14.228887"
+}

@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_388",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set pressure cooking lid for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:18.046509",
+      "sub_queries": [
+        "\"How can you set pressure cooking lid for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:18.046509",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_19",
+        "汇总英文手册_15",
+        "洗碗机手册_28",
+        "汇总英文手册_2",
+        "洗碗机手册_29",
+        "烤箱手册_20",
+        "汇总英文手册_17",
+        "健身单车手册_5",
+        "汇总英文手册_1",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "汇总英文手册_0",
+        "烤箱手册_18",
+        "汇总英文手册_3",
+        "汇总英文手册_8"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set pressure cooking lid for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:32:55.596122",
+      "sub_queries": [
+        "\"How can you set pressure cooking lid for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:32:55.596122",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "烤箱手册_20",
+        "汇总英文手册_3",
+        "洗碗机手册_29",
+        "洗碗机手册_28",
+        "烤箱手册_19",
+        "汇总英文手册_2",
+        "烤箱手册_18",
+        "汇总英文手册_0",
+        "健身单车手册_5",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set pressure cooking lid for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:30:25.627386",
+      "sub_queries": [
+        "\"How can you set pressure cooking lid for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n设置多用途压力锅和空气炸锅的压力烹饪盖需遵循以下步骤：  \n\n- **步骤1：确认盖子密封性**  \n  确保压力锅盖与锅体完全闭合，检查密封圈无损坏且正确安装在盖子凹槽内。  \n  📷[img_0107.png] [来源: 汇总英文手册.txt 第13页]  \n\n- **步骤2：选择压力烹饪模式**  \n  通过控制面板的功能选择旋钮（图示1）切换至“压力烹饪”模式，并设置所需温度与时间。  \n  📷[img_0108.png] [来源: 汇总英文手册.txt 第13页]  \n\n- **步骤3：启动烹饪程序**  \n  关闭盖子并锁定，按下电子程序器的“开始”按钮启动压力烹饪。  \n  📷[img_0109.png] [来源: 汇总英文手册.txt 第13页]  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：参考手册“Pressure cooking 101”章节学习基础操作。  \n- ⚠️ **安全提示**：烹饪时避免盖子受外力撞击，压力释放前禁止强行打开盖子。  \n\n---  \n**注**：当前资料仅提供部分控制面板与功能选择的描述，具体压力盖的组装细节（如密封圈安装、压力释放步骤）暂未找到完整说明，建议联系官方售后或查阅完整手册。",
+      "timestamp": "2026-05-04T16:30:25.627386",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_5",
+        "汇总英文手册_16",
+        "烤箱手册_19",
+        "烤箱手册_18",
+        "汇总英文手册_8",
+        "汇总英文手册_1",
+        "烤箱手册_20",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "洗碗机手册_29",
+        "洗碗机手册_28",
+        "汇总英文手册_2",
+        "汇总英文手册_15"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:13.642022"
+}

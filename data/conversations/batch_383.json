@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_383",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do you know about system memory of a motherboard?\"",
+      "timestamp": "2026-05-03T20:50:54.697427",
+      "sub_queries": [
+        "\"How do you know about system memory of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:50:54.697427",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_18",
+        "汇总英文手册_11",
+        "相机手册_18",
+        "汇总英文手册_13",
+        "汇总英文手册_17",
+        "汇总英文手册_7",
+        "健身单车手册_15",
+        "相机手册_42",
+        "汇总英文手册_0",
+        "可编程温控器手册_10",
+        "健身单车手册_16",
+        "汇总英文手册_3",
+        "VR头显手册_14",
+        "汇总英文手册_8",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you know about system memory of a motherboard?\"",
+      "timestamp": "2026-05-04T12:32:32.229557",
+      "sub_queries": [
+        "\"How do you know about system memory of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:32:32.229557",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "汇总英文手册_18",
+        "可编程温控器手册_10",
+        "汇总英文手册_3",
+        "相机手册_42",
+        "汇总英文手册_19",
+        "健身单车手册_16",
+        "汇总英文手册_11",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "汇总英文手册_7",
+        "相机手册_18",
+        "健身单车手册_15",
+        "VR头显手册_14",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you know about system memory of a motherboard?\"",
+      "timestamp": "2026-05-04T16:28:59.533562",
+      "sub_queries": [
+        "\"How do you know about system memory of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，关于主板的系统内存信息暂未找到。以下是基于现有资料的说明：\n\n---\n\n### **1. 系统内存信息查询方法说明**  \n**总结**：当前资料库中未收录主板系统内存的具体说明，建议通过其他官方渠道获取信息。  \n\n---\n\n### **2. 可能相关但不适用的内容**  \n**总结**：资料中提到的“内存”均与主板无关，以下是其他设备的内存说明：  \n\n- **相机内存**（来源：相机手册.txt 第17页）  \n  - 相机内存容量约可存储50张图像，存储卡每1GB约存1000张。  \n  - 内存数据可能因故障丢失，需定期备份。 📷[img_0030.png] [来源: 相机手册]  \n\n- **电视与温控器**（来源: 汇总英文手册.txt 第13页）  \n  - 未涉及系统内存，仅提及设备操作与安全警告。  \n\n---\n\n### **3. 后续建议**  \n**总结**：建议通过以下方式获取主板系统内存信息：  \n1. **查阅主板官方手册**：主板的内存规格通常在产品手册的“系统规格”或“硬件参数”章节。  \n2. **联系制造商支持**：提供主板型号，询问具体内存兼容性或容量信息。  \n3. **使用系统工具检测**：如Windows的“系统信息”或第三方软件（如CPU-Z）查看当前内存配置。  \n\n---\n\n**注意**：以上建议基于通用知识，因资料中无主板相关内容，无法进一步展开。",
+      "timestamp": "2026-05-04T16:28:59.533562",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_16",
+        "汇总英文手册_8",
+        "汇总英文手册_11",
+        "汇总英文手册_7",
+        "VR头显手册_14",
+        "汇总英文手册_17",
+        "汇总英文手册_19",
+        "汇总英文手册_3",
+        "汇总英文手册_0",
+        "可编程温控器手册_10",
+        "汇总英文手册_13",
+        "汇总英文手册_18",
+        "健身单车手册_15",
+        "相机手册_42",
+        "相机手册_18"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:50:50.353083"
+}

@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 1,
+    "question": "\"请问你们家的商品支持7天无理由退换货吗？\", \"需要自己承担运费吗？\"",
+    "image": null
+  },
+  {
+    "id": 2,
+    "question": "\"我想咨询一下，你们的售后维修服务范围是什么？\", \"如果是人为损坏的，能维修吗？维修费用怎么算？\"",
+    "image": null
+  },
+  {
+    "id": 3,
+    "question": "\"请问你们的商品能开发票吗？发票类型是什么？\", \"多久能收到呢？\"",
+    "image": null
+  },
+  {
+    "id": 4,
+    "question": "\"我收到商品后，发现包装破损了，怎么办？\", \"影响商品退换货吗？\"",
+    "image": null
+  },
+  {
+    "id": 6,
+    "question": "\"我想了解一下你们的退款政策，退款多久能到账？\", \"信用卡会原路返回吗？\"",
+    "image": null
+  },
+  {
+    "id": 7,
+    "question": "\"我收到的商品和图片不一样，颜色偏差很大，我要投诉！\"",
+    "image": null
+  },
+  {
+    "id": 8,
+    "question": "\"你们的商品存在虚假宣传，宣传的功能和实际不一样，我要投诉！\"",
+    "image": null
+  },
+  {
+    "id": 9,
+    "question": "\"我收到的商品少了一件，联系客服说会补发，但是过了一周还没补发！\"",
+    "image": null
+  },
+  {
+    "id": 10,
+    "question": "\"你们的售后维修服务太差了，我送修的商品，过了半个月还没修好！\"",
+    "image": null
+  },
+  {
+    "id": 11,
+    "question": "\"你们的商品保质期有问题，我收到的商品还有1个月就过期了！\"",
+    "image": null
+  },
+  {
+    "id": 12,
+    "question": "\"你们的快递员态度特别差，送货时还辱骂我，我要投诉！\"",
+    "image": null
+  },
+  {
+    "id": 13,
+    "question": "\"你们的商品存在质量问题，我使用了一次就坏了，联系客服没人管！\"",
+    "image": null
+  },
+  {
+    "id": 14,
+    "question": "\"我收到的商品被拆封过，里面还有污渍，明显是二手商品，我要投诉！\"",
+    "image": null
+  },
+  {
+    "id": 15,
+    "question": "\"你们的商品宣传是正品，但是我收到后验证是假货，我要投诉！\"",
+    "image": null
+  },
+  {
+    "id": 16,
+    "question": "\"我收到商品后，发现商品有轻微划痕，不影响使用，能申请换货吗？\"",
+    "image": null
+  },
+  {
+    "id": 17,
+    "question": "\"我想换货，但是原来的商品包装盒丢了，还能换吗？\", \"需要我额外支付包装费吗？\"",
+    "image": null
+  },
+  {
+    "id": 18,
+    "question": "\"我想退货，但是已经超过7天无理由退换货期限了，还能退吗？\"",
+    "image": null
+  },
+  {
+    "id": 19,
+    "question": "\"请问你们的商品能提供纸质版说明书吗？\", \"电子版在哪里可以找到？\"",
+    "image": null
+  },
+  {
+    "id": 20,
+    "question": "\"请问你们家的商品能寄到国外吗？\", \"运费怎么算？大概需要多久能到？\"",
+    "image": null
+  },
+  {
+    "id": 21,
+    "question": "\"我购买的商品，想开发票抬头为公司，需要注意什么？\", \"抬头写错了，能重新开具吗？\"",
+    "image": null
+  },
+  {
+    "id": 22,
+    "question": "\"我收到商品后，发现商品有瑕疵，但是已经使用过了，能售后吗？\", \"换货还是只能维修？\"",
+    "image": null
+  },
+  {
+    "id": 23,
+    "question": "\"我想取消订单，但是订单已经付款了，能全额退款吗？\"",
+    "image": null
+  },
+  {
+    "id": 24,
+    "question": "\"请问你们的商品有售后保障卡吗？\", \"卡丢了，还能享受售后服务吗？\"",
+    "image": null
+  },
+  {
+    "id": 25,
+    "question": "\"请问你们家支持以旧换新服务吗？\"",
+    "image": null
+  },
+  {
+    "id": 26,
+    "question": "\"请问你们的智能客服能解答哪些问题？\", \"智能客服解答不了的问题，怎么办？\"",
+    "image": null
+  },
+  {
+    "id": 33,
+    "question": "\"家支持7天无理由退货吗？\", \"需要满足什么条件？\"",
+    "image": null
+  },
+  {
+    "id": 34,
+    "question": "\"我购买的商品，收到后发现少发了一件，怎么办？\", \"什么时候能补寄？需要我承担运费吗？\"",
+    "image": null
+  },
+  {
+    "id": 35,
+    "question": "\"想换成其他款式，能换货吗？\"",
+    "image": null
+  },
+  {
+    "id": 36,
+    "question": "\"请问商品的生产日期是什么时候？\"",
+    "image": null
+  },
+  {
+    "id": 37,
+    "question": "\"请问你们的商品能提供上门安装服务吗？\"",
+    "image": null
+  },
+  {
+    "id": 38,
+    "question": "\"请问你们的商品能提供试用装吗？\"",
+    "image": null
+  },
+  {
+    "id": 39,
+    "question": "\"我购买的商品，使用一段时间后出现质量问题，还能售后吗？\"",
+    "image": null
+  },
+  {
+    "id": 40,
+    "question": "\"我想给商品更换成更大的尺寸，能换吗？\", \"尺寸差价怎么处理？\"",
+    "image": null
+  },
+  {
+    "id": 41,
+    "question": "\"快递丢失了，怎么办？\"， \"这种情况你们会怎么赔偿？多久能解决？\"",
+    "image": null
+  },
+  {
+    "id": 42,
+    "question": "\"我购买的商品，想申请退款，但是已经使用过了，能退吗？\"",
+    "image": null
+  },
+  {
+    "id": 43,
+    "question": "\"我购买的商品，快递送达时，我不在家，怎么办？\"",
+    "image": null
+  },
+  {
+    "id": 44,
+    "question": "\"请问你们的优惠券能用于所有商品吗？\"",
+    "image": null
+  },
+  {
+    "id": 45,
+    "question": "\"请问你们的商品能提供终身维修服务吗？\"",
+    "image": null
+  },
+  {
+    "id": 46,
+    "question": "\"我上个月购买的家电，使用不到一个月就出现故障，联系售后寄回维修，现在已经维修15天了，还没收到，而且我发现商品是翻新机，并非全新，要求退货退款并赔偿，请问该怎么处理？\"",
+    "image": null
+  },
+  {
+    "id": 47,
+    "question": "\"我在你们平台批量购买了100件商品用于企业采购，收到货后发现有20件存在质量问题，15件少发，而且发票开错了抬头，需要重新开具，同时想申请质量问题商品的换货和少发商品的补寄，请问流程是什么？\",",
+    "image": null
+  },
+  {
+    "id": 48,
+    "question": "\"我购买的食品类商品，收到后发现生产日期临近过期，而且包装破损，部分商品受潮无法食用，我要求退货退款并赔偿，同时担心食用了受潮商品影响健康，请问能提供相关保障吗？\"",
+    "image": null
+  },
+  {
+    "id": 49,
+    "question": "\"我购买的商品包装破损，商品出现损坏，而且快递员拒绝承认是运输问题，同时我已经签收商品，请问还能申请售后吗？\"",
+    "image": null
+  },
+  {
+    "id": 50,
+    "question": "\"我购买的大家电需要上门安装，但是安装人员上门后说需要额外收取配件费，而且安装服务原本应该是免费的，同时安装人员操作不规范，导致家电出现轻微损坏，请问该怎么处理？\"",
+    "image": null
+  },
+  {
+    "id": 51,
+    "question": "\"我购买的商品在质保期内出现质量问题，寄回维修后，维修人员说需要更换配件，而且要收取配件费，但是质保期内应该免费维修，同时维修时间已经超过承诺的7天，请问该怎么处理？\",",
+    "image": null
+  },
+  {
+    "id": 52,
+    "question": "\"我购买的大型设备需要上门检修，但是检修人员上门后说设备故障无法现场修复，需要拉回仓库维修，而且维修时间不确定，同时我担心设备拉回过程中出现损坏，请问该怎么处理？\"",
+    "image": null
+  },
+  {
+    "id": 53,
+    "question": "\"我想试用商品，但是试用期间商品出现故障，而且不是人为操作导致的，同时我想延长试用期限，请问可以吗？另外故障商品能更换吗？\"",
+    "image": null
+  },
+  {
+    "id": 54,
+    "question": "\"我购买的商品，收到后发现是临期商品（还有15天过期），但下单时页面未标注临期，而且商品包装上也没有临期提示，我要求退货退款并赔偿，请问可以吗？\"",
+    "image": null
+  },
+  {
+    "id": 55,
+    "question": "\"我购买的商品，收到后发现商品的颜色和详情页描述的不一致，详情页是深红色，实际收到的是浅红色，而且商品有轻微的异味，想申请换货\"",
+    "image": null
+  },
+  {
+    "id": 57,
+    "question": "\"我购买的商品，快递寄到后，我拆开包装发现商品损坏，但是快递员已经离开，没有当场验货，请问还能申请售后吗？\"",
+    "image": null
+  },
+  {
+    "id": 58,
+    "question": "\"我购买的商品，使用时发现商品的功能和详情页描述的不一致，详情页说支持无线充电，实际不支持，而且商品的续航时间也比描述的短很多，要求退货退款并赔偿，请问可以吗？\",",
+    "image": null
+  },
+  {
+    "id": 64,
+    "question": "\"使用吹风机时，人员需要佩戴哪些防护装备？\"",
+    "image": null
+  },
+  {
+    "id": 65,
+    "question": "\"操作吹风机时，人员需要注意哪些安全要点？\"",
+    "image": null
+  },
+  {
+    "id": 66,
+    "question": "\"使用吹风机时，如何调节化油器？\"",
+    "image": null
+  },
+  {
+    "id": 67,
+    "question": "\"吹风机冷机时，该如何启动？\"",
+    "image": null
+  },
+  {
+    "id": 68,
+    "question": "\"吹风机热机时，该如何启动？\"",
+    "image": null
+  },
+  {
+    "id": 69,
+    "question": "\"该如何关闭吹风机？\"",
+    "image": null
+  },
+  {
+    "id": 70,
+    "question": "\"空调的重要组成部件有哪些？\"",
+    "image": null
+  },
+  {
+    "id": 71,
+    "question": "\"如何找到空调遥控器的按键？\"",
+    "image": null
+  },
+  {
+    "id": 72,
+    "question": "\"如何给空调遥控器安装电池？\"",
+    "image": null
+  },
+  {
+    "id": 73,
+    "question": "\"如何安装空调遥控器支架？\"",
+    "image": null
+  },
+  {
+    "id": 74,
+    "question": "\"如何用空调快速调节室内温度？\"",
+    "image": null
+  },
+  {
+    "id": 75,
+    "question": "\"如何使用空调的自清洁运行功能？\"",
+    "image": null
+  },
+  {
+    "id": 76,
+    "question": "\"如何使用空调的等离子净化功能？\"",
+    "image": null
+  },
+  {
+    "id": 77,
+    "question": "\"单冷型空调如何开启自动运行模式？\"",
+    "image": null
+  },
+  {
+    "id": 78,
+    "question": "\"如何使用空调的自动转换运行功能？\"",
+    "image": null
+  },
+  {
+    "id": 79,
+    "question": "\"如何开启空调的节能制冷模式？\"",
+    "image": null
+  },
+  {
+    "id": 80,
+    "question": "\"无遥控器时如何操作空调？\"",
+    "image": null
+  },
+  {
+    "id": 81,
+    "question": "\"如何让空调实现自动重启？\"",
+    "image": null
+  },
+  {
+    "id": 82,
+    "question": "\"不同型号空调的清洁频率是多少？\"",
+    "image": null
+  },
+  {
+    "id": 83,
+    "question": "\"如何清洁空调的空气滤网？\"",
+    "image": null
+  },
+  {
+    "id": 84,
+    "question": "\"如何清洁空调的3M多重防护滤网？\"",
+    "image": null
+  },
+  {
+    "id": 85,
+    "question": "\"如何清洁空调的等离子滤网？\"",
+    "image": null
+  },
+  {
+    "id": 86,
+    "question": "\"如何快速组装蒸汽清洁机？\"",
+    "image": null
+  },
+  {
+    "id": 87,
+    "question": "\"蒸汽清洁机有哪些实用的产品功能？如何快速上手使用？\"",
+    "image": null
+  },
+  {
+    "id": 88,
+    "question": "\"如何使用蒸汽清洁机清洁硬质地面？\"",
+    "image": null
+  },
+  {
+    "id": 89,
+    "question": "\"组装人体工学椅涉及哪些部件？\"",
+    "image": null
+  },
+  {
+    "id": 90,
+    "question": "\"椅子的扶手使用一段时间后为什么会松动？\"",
+    "image": null
+  },
+  {
+    "id": 91,
+    "question": "\"这款椅子有哪些功能？\"",
+    "image": null
+  },
+  {
+    "id": 92,
+    "question": "\"洗碗机的部件有哪些？\"",
+    "image": null
+  },
+  {
+    "id": 93,
+    "question": "\"首次使用时，如何将洗碗机连接到排水口？\"",
+    "image": null
+  },
+  {
+    "id": 94,
+    "question": "\"使用前如何为洗碗机添加专用盐？\"",
+    "image": null
+  },
+  {
+    "id": 95,
+    "question": "\"如何为洗碗机添加洗涤剂？\"",
+    "image": null
+  },
+  {
+    "id": 96,
+    "question": "\"如何为洗碗机添加洗涤块？\"",
+    "image": null
+  },
+  {
+    "id": 97,
+    "question": "\"如何在洗碗机中添加和使用亮碟剂以获得更好的洗涤效果？\"",
+    "image": null
+  },
+  {
+    "id": 98,
+    "question": "\"哪些物品不适合在洗碗机中清洗？\"",
+    "image": null
+  },
+  {
+    "id": 99,
+    "question": "\"如何根据洗碗机型号安装餐具篮？\"",
+    "image": null
+  },
+  {
+    "id": 100,
+    "question": "\"使用洗碗机前如何安装可折叠下层篮架？\"",
+    "image": null
+  },
+  {
+    "id": 101,
+    "question": "\"如何调节洗碗机满载时上下碗篮的高度？\"",
+    "image": null
+  },
+  {
+    "id": 102,
+    "question": "\"如何清洁洗碗机的进水管滤网？\"",
+    "image": null
+  },
+  {
+    "id": 103,
+    "question": "\"如何清洁洗碗机的上层喷淋臂？\"",
+    "image": null
+  },
+  {
+    "id": 104,
+    "question": "\"如何拆除空气净化器滤网的塑料包装？\"",
+    "image": null
+  },
+  {
+    "id": 105,
+    "question": "\"如何安装空气净化器的脚轮？\"",
+    "image": null
+  },
+  {
+    "id": 106,
+    "question": "\"空气净化器通常有哪些模式？如何设置？这些模式有什么特点？\"",
+    "image": null
+  },
+  {
+    "id": 107,
+    "question": "\"空气净化器的室内空气质量指示灯是什么？\"",
+    "image": null
+  },
+  {
+    "id": 108,
+    "question": "\"如何清洁空气净化器的设备内外？\"",
+    "image": null
+  },
+  {
+    "id": 109,
+    "question": "\"如何清洁空气净化器的滤网？\"",
+    "image": null
+  },
+  {
+    "id": 110,
+    "question": "\"如何更换空气净化器的滤网？\"",
+    "image": null
+  },
+  {
+    "id": 111,
+    "question": "\"如何清洁空气净化器的灰尘传感器？\"",
+    "image": null
+  },
+  {
+    "id": 112,
+    "question": "\"空气净化器需要长期存放时该怎么做？\"",
+    "image": null
+  },
+  {
+    "id": 113,
+    "question": "\"如何了解这款健身单车的技术规格？\"",
+    "image": null
+  },
+  {
+    "id": 114,
+    "question": "\"启动健身单车前，我需要做什么？\"",
+    "image": null
+  },
+  {
+    "id": 115,
+    "question": "\"我听说买的这款健身单车配有控制台和显示功能，能为我介绍一下吗？\"",
+    "image": null
+  },
+  {
+    "id": 116,
+    "question": "\"在健身单车上运动前，我需要调整什么来保证运动的舒适度？\"",
+    "image": null
+  },
+  {
+    "id": 117,
+    "question": "\"使用健身单车的轻松骑行类别时，我能体验到哪些预设运动程序？\"",
+    "image": null
+  },
+  {
+    "id": 118,
+    "question": "\"使用健身单车的山地类别时，我能体验到哪些预设运动程序？\"",
+    "image": null
+  },
+  {
+    "id": 119,
+    "question": "\"挑战健身单车的最高难度类别时，我能体验到哪些预设运动程序？\"",
+    "image": null
+  },
+  {
+    "id": 120,
+    "question": "\"如果我想编辑健身单车的用户档案，需要遵循哪些步骤？\"",
+    "image": null
+  },
+  {
+    "id": 121,
+    "question": "\"我想在使用健身单车时设置心率目标，能否根据我的年龄为我推荐合适的目标心率？\"",
+    "image": null
+  },
+  {
+    "id": 122,
+    "question": "\"我听说这款健身单车有体能测试程序，这是什么功能？\"",
+    "image": null
+  },
+  {
+    "id": 123,
+    "question": "\"如果要给电钻充电，需要遵循哪些步骤？\"",
+    "image": null
+  },
+  {
+    "id": 124,
+    "question": "\"我的DCB101型号电钻指示灯闪烁时，这些闪烁标识代表什么含义？\"",
+    "image": null
+  },
+  {
+    "id": 126,
+    "question": "\"使用电钻时，如何安装单套无键夹头？\"",
+    "image": null
+  },
+  {
+    "id": 127,
+    "question": "\"如果要安装和拆卸电钻的电池组，需要遵循什么步骤？\"",
+    "image": null
+  },
+  {
+    "id": 128,
+    "question": "\"使用电钻的腰带挂钩和批头夹时，需要特别注意什么？\"",
+    "image": null
+  },
+  {
+    "id": 129,
+    "question": "\"购买电钻后，应配备哪些附件？\"",
+    "image": null
+  },
+  {
+    "id": 130,
+    "question": "\"电钻的三年有限保修包含哪些内容？\"",
+    "image": null
+  },
+  {
+    "id": 131,
+    "question": "\"购买健身追踪器后，包装盒里应该有什么？\"",
+    "image": null
+  },
+  {
+    "id": 132,
+    "question": "\"我刚发现健身追踪器电量低，该如何正确为其充电？\"",
+    "image": null
+  },
+  {
+    "id": 133,
+    "question": "\"为了让健身追踪器性能更佳，日常佩戴和运动时该将其佩戴在什么位置？\"",
+    "image": null
+  },
+  {
+    "id": 134,
+    "question": "\"我的健身追踪器表带太紧了，该如何扣紧表带？\"",
+    "image": null
+  },
+  {
+    "id": 135,
+    "question": "\"我想取下健身追踪器，该如何正确拆卸表带？\"",
+    "image": null
+  },
+  {
+    "id": 136,
+    "question": "\"我听说可以操作健身追踪器的界面，具体该遵循哪些步骤？\"",
+    "image": null
+  },
+  {
+    "id": 137,
+    "question": "\"健身追踪器能对手机的通知实现哪些功能？\"",
+    "image": null
+  },
+  {
+    "id": 138,
+    "question": "\"能告诉我健身追踪器是如何追踪皮肤温度变化的吗？\"",
+    "image": null
+  },
+  {
+    "id": 139,
+    "question": "\"通过运动应用，健身追踪器是如何追踪并分析我的运动情况的？\"",
+    "image": null
+  },
+  {
+    "id": 140,
+    "question": "\"健身追踪器是如何测量我的心率的？\"",
+    "image": null
+  },
+  {
+    "id": 141,
+    "question": "\"我该如何仅使用健身追踪器完成消费支付？\"",
+    "image": null
+  },
+  {
+    "id": 142,
+    "question": "\"使用健身追踪器时，我可能会遇到哪些问题以及该如何解决？\"",
+    "image": null
+  },
+  {
+    "id": 144,
+    "question": "\"我想给健身追踪器设置锁屏，该如何实现？\"",
+    "image": null
+  },
+  {
+    "id": 145,
+    "question": "\"使用冰箱冰柜时需要注意什么？只需告诉我手册中的前五条。\"",
+    "image": null
+  },
+  {
+    "id": 146,
+    "question": "\"给冰箱连接电源时，需要做到哪些注意事项？只需告诉我手册中的前五条。\"",
+    "image": null
+  },
+  {
+    "id": 153,
+    "question": "\"考虑到燃油高度易燃且有毒，使用发电机时我需要注意什么？\"",
+    "image": null
+  },
+  {
+    "id": 154,
+    "question": "\"发电机工作后，发动机和消音器可能会发烫，这种情况下我该如何保证自身安全？\"",
+    "image": null
+  },
+  {
+    "id": 155,
+    "question": "\"日常使用中，如何防止发电机触电事故的发生？\"",
+    "image": null
+  },
+  {
+    "id": 156,
+    "question": "\"需要通过发电机的燃油开关旋钮供油时，我该遵循哪些步骤？\"",
+    "image": null
+  },
+  {
+    "id": 157,
+    "question": "\"使用发电机时，燃油的使用前检查十分重要，该如何操作？\"",
+    "image": null
+  },
+  {
+    "id": 158,
+    "question": "\"启动发电机发动机的前两个步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 159,
+    "question": "\"我需要给发电机连接交流电，该过程中如何保证自身安全？\"",
+    "image": null
+  },
+  {
+    "id": 160,
+    "question": "\"我注意到发电机上有两种不同的开关，请为我介绍一下。\"",
+    "image": null
+  },
+  {
+    "id": 161,
+    "question": "\"我该在哪里查找并记录发电机的标识信息？\"",
+    "image": null
+  },
+  {
+    "id": 162,
+    "question": "\"使用发电机的直流保护器时，我需要注意什么？\"",
+    "image": null
+  },
+  {
+    "id": 163,
+    "question": "\"使用发电机前，对发动机机油进行使用前检查十分重要，正确的步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 164,
+    "question": "\"根据手册说明，启动发电机发动机的最后三个步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 165,
+    "question": "\"发电机的电池电量不足了，该如何正确充电？\"",
+    "image": null
+  },
+  {
+    "id": 166,
+    "question": "\"我需要让发电机的发动机停机，告诉我该如何操作。\"",
+    "image": null
+  },
+  {
+    "id": 167,
+    "question": "\"根据手册的建议，使用发电机时该如何检查火花塞？\"",
+    "image": null
+  },
+  {
+    "id": 168,
+    "question": "\"为了正确更换发电机的发动机机油，我需要遵循的前六个步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 169,
+    "question": "\"我在操作发电机空气滤清器时出现了失误，请告诉我正确的步骤。\"",
+    "image": null
+  },
+  {
+    "id": 170,
+    "question": "\"如果发电机的发动机无法启动，我该怎么办？\"",
+    "image": null
+  },
+  {
+    "id": 171,
+    "question": "\"我需要将发电机的燃油排空，该如何正确操作？\"",
+    "image": null
+  },
+  {
+    "id": 172,
+    "question": "\"使用该发电机为对电压敏感的精密设备供电前，我需要做什么？\"",
+    "image": null
+  },
+  {
+    "id": 173,
+    "question": "\"在划船或钓鱼的场景中，拖曳速度、半滑航速度和滑航速度分别指什么，它们在技巧和应用上有何不同？\"",
+    "image": null
+  },
+  {
+    "id": 174,
+    "question": "\"如何在深水中登上并平衡摩托艇，确保操作的安全性和稳定性？\"",
+    "image": null
+  },
+  {
+    "id": 175,
+    "question": "\"在滑航速度下驾驶摩托艇转弯时，有哪些技巧能在急转弯时保证稳定性和操控性？\"",
+    "image": null
+  },
+  {
+    "id": 176,
+    "question": "\"驾驶摩托艇时，有哪些技巧能在完成大椭圆转弯、绕圈和8字行驶动作的同时，保持操控性和稳定性？\"",
+    "image": null
+  },
+  {
+    "id": 177,
+    "question": "\"在驾驶摩托艇进行中低速转弯时，如何控制油门并保持行驶的稳定性和操控性？\"",
+    "image": null
+  },
+  {
+    "id": 178,
+    "question": "\"如何驾驶摩托艇以拖曳速度直行和转弯，保证操作的平顺性和操控性？\"",
+    "image": null
+  },
+  {
+    "id": 179,
+    "question": "\"摩托艇全加速行驶时，如何安全平稳地将其停稳？\"",
+    "image": null
+  },
+  {
+    "id": 180,
+    "question": "\"驾驶摩托艇时，如何避免发生碰撞事故，保障自身和水上其他人员的安全？\"",
+    "image": null
+  },
+  {
+    "id": 181,
+    "question": "\"水泵发动机安全停机的正确步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 182,
+    "question": "\"水泵的核心部件有哪些？\"",
+    "image": null
+  },
+  {
+    "id": 183,
+    "question": "\"清洗油箱滤网的详细步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 184,
+    "question": "\"水泵安全排放燃油的正确步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 185,
+    "question": "\"水泵无法抽水的潜在原因有哪些，该如何有效诊断并解决这些问题？\"",
+    "image": null
+  },
+  {
+    "id": 186,
+    "question": "\"如何为温控器设置日期和时间，以实现精准的日程和温度控制？\"",
+    "image": null
+  },
+  {
+    "id": 187,
+    "question": "\"如何调整温控器的系统和风扇运行设置，以优化供暖和制冷效果？\"",
+    "image": null
+  },
+  {
+    "id": 188,
+    "question": "\"如何调整温控器的程序日程，以实现高效的能源利用和温度控制？\"",
+    "image": null
+  },
+  {
+    "id": 189,
+    "question": "\"如何在不影响已编程日程的情况下，临时更改温控器的温度设置？\"",
+    "image": null
+  },
+  {
+    "id": 190,
+    "question": "\"当设备或系统出现警报界面时，应采取哪些操作？\"",
+    "image": null
+  },
+  {
+    "id": 191,
+    "question": "\"针对热泵应如何修改接线，以确保连接正确且功能正常？\"",
+    "image": null
+  },
+  {
+    "id": 192,
+    "question": "\"如何安全更换温控器的电池，确保更换后设备功能正常？\"",
+    "image": null
+  },
+  {
+    "id": 193,
+    "question": "\"当标签与端子不匹配时，应如何正确为温控器重新接线，确保连接无误？\"",
+    "image": null
+  },
+  {
+    "id": 194,
+    "question": "\"遇到温控器故障时，可采用哪些故障排除解决方案？\"",
+    "image": null
+  },
+  {
+    "id": 195,
+    "question": "\"设备或系统中构成处理器单元的关键组件或部件有哪些？\"",
+    "image": null
+  },
+  {
+    "id": 196,
+    "question": "\"耳机有哪些类型，以及如何更换耳塞？\"",
+    "image": null
+  },
+  {
+    "id": 197,
+    "question": "\"为保持遮光罩的清晰度和功能性，正确的清洁步骤是什么？\"",
+    "image": null
+  },
+  {
+    "id": 198,
+    "question": "\"为确保安全且最佳的使用效果，游玩区域的推荐尺寸是多少？\"",
+    "image": null
+  },
+  {
+    "id": 199,
+    "question": "\"使用和操作VR头显时应采取哪些安全预防措施，以确保用户安全和设备使用寿命？\"",
+    "image": null
+  },
+  {
+    "id": 200,
+    "question": "\"功能键盘的保修政策通常包含哪些内容，又不包含哪些内容？\"",
+    "image": null
+  },
+  {
+    "id": 201,
+    "question": "\"功能键盘的保修政策中，损害赔偿的除外责任或免责声明通常是什么？\"",
+    "image": null
+  },
+  {
+    "id": 202,
+    "question": "\"如何设置功能键盘？\"",
+    "image": null
+  },
+  {
+    "id": 203,
+    "question": "\"如何拆卸和重新安装功能键盘的轴体？\"",
+    "image": null
+  },
+  {
+    "id": 204,
+    "question": "\"如何将功能键盘搭配CAM软件使用？\"",
+    "image": null
+  },
+  {
+    "id": 205,
+    "question": "\"如何在硬件模式下使用功能键盘？\"",
+    "image": null
+  },
+  {
+    "id": 206,
+    "question": "\"如何安装儿童电动摩托车的挡泥板？\"",
+    "image": null
+  },
+  {
+    "id": 207,
+    "question": "\"如何安装儿童电动摩托车的前轮？\"",
+    "image": null
+  },
+  {
+    "id": 208,
+    "question": "\"如何为蓝牙激光鼠标安装电池？\"",
+    "image": null
+  },
+  {
+    "id": 209,
+    "question": "\"如何为蓝牙激光鼠标安装WIDCOMM蓝牙驱动程序？\"",
+    "image": null
+  },
+  {
+    "id": 210,
+    "question": "\"如何为蓝牙激光鼠标卸载WIDCOMM蓝牙驱动程序？\"",
+    "image": null
+  },
+  {
+    "id": 211,
+    "question": "\"如何在Windows系统中为蓝牙激光鼠标设置快速配对？\"",
+    "image": null
+  },
+  {
+    "id": 212,
+    "question": "\"如何通过WIDCOMM蓝牙驱动程序为蓝牙激光鼠标设置配对？\"",
+    "image": null
+  },
+  {
+    "id": 213,
+    "question": "\"如何查看蓝牙激光鼠标的电量状态？\"",
+    "image": null
+  },
+  {
+    "id": 214,
+    "question": "\"如何首次为蓝牙激光鼠标使用该驱动程序？\"",
+    "image": null
+  },
+  {
+    "id": 215,
+    "question": "\"如何将蓝牙激光鼠标与其他人机接口设备相连接？\"",
+    "image": null
+  },
+  {
+    "id": 216,
+    "question": "\"如何拆卸烤箱门？\"",
+    "image": null
+  },
+  {
+    "id": 217,
+    "question": "\"如何安装烤箱门？\"",
+    "image": null
+  },
+  {
+    "id": 218,
+    "question": "\"如何移动烤箱的顶部加热元件（仅限部分型号）？\"",
+    "image": null
+  },
+  {
+    "id": 219,
+    "question": "\"如何更换烤箱的后部灯（如有）？\"",
+    "image": null
+  },
+  {
+    "id": 220,
+    "question": "\"如何使用烤箱的接油盘？\"",
+    "image": null
+  },
+  {
+    "id": 221,
+    "question": "\"如何清洁烤箱外部？\"",
+    "image": null
+  },
+  {
+    "id": 222,
+    "question": "\"如何使用烤箱的烤架？\"",
+    "image": null
+  },
+  {
+    "id": 223,
+    "question": "\"烤箱的催化侧面板有什么作用？\"",
+    "image": null
+  },
+  {
+    "id": 224,
+    "question": "\"如何使用烤箱的烤盘？\"",
+    "image": null
+  },
+  {
+    "id": 225,
+    "question": "\"如何使用烤箱的烤架烤盘套装？\"",
+    "image": null
+  },
+  {
+    "id": 226,
+    "question": "\"如何使用烤箱的油脂过滤器？\"",
+    "image": null
+  },
+  {
+    "id": 227,
+    "question": "\"如何使用烤箱的滑动搁架？\"",
+    "image": null
+  },
+  {
+    "id": 228,
+    "question": "\"如何为混合即时相机安装肩带？\"",
+    "image": null
+  },
+  {
+    "id": 229,
+    "question": "\"如何为混合即时相机装入电池？\"",
+    "image": null
+  },
+  {
+    "id": 230,
+    "question": "\"如何为混合即时相机装入相纸盒？\"",
+    "image": null
+  },
+  {
+    "id": 231,
+    "question": "\"如何为混合即时相机取出用完的相纸盒？\"",
+    "image": null
+  },
+  {
+    "id": 232,
+    "question": "\"如何设置混合即时相机的自动打印模式？\"",
+    "image": null
+  },
+  {
+    "id": 233,
+    "question": "\"如何设置混合即时相机的手动打印模式（初始设置）？\"",
+    "image": null
+  },
+  {
+    "id": 234,
+    "question": "\"如何使用混合即时相机拍摄照片？\"",
+    "image": null
+  },
+  {
+    "id": 241,
+    "question": "\"If this is the first time to use airfryer, What should I do before first use?\"",
+    "image": null
+  },
+  {
+    "id": 242,
+    "question": "\"How to find the approval label of emission control certificate of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 243,
+    "question": "\"How do I use the battery conversion feature before sailing?\"",
+    "image": null
+  },
+  {
+    "id": 244,
+    "question": "\"How the ship steers?\"",
+    "image": null
+  },
+  {
+    "id": 245,
+    "question": "\"What should I do if face over temperature warning on the boat?\"",
+    "image": null
+  },
+  {
+    "id": 246,
+    "question": "\"If I want to listen to music on my phone, how do I turn on the sound system?\"",
+    "image": null
+  },
+  {
+    "id": 247,
+    "question": "\"How do I use the storage compartments if I want to store wet items while on board?\"",
+    "image": null
+  },
+  {
+    "id": 248,
+    "question": "\"How to open the battery compartment when manipulating the boat?\"",
+    "image": null
+  },
+  {
+    "id": 249,
+    "question": "\"How to install an anchor light while the boat is moving?\"",
+    "image": null
+  },
+  {
+    "id": 250,
+    "question": "\"How do I use the jet wash function to clean the boat after using it?\"",
+    "image": null
+  },
+  {
+    "id": 251,
+    "question": "\"How do I turn on or off the water supply button on my boat?\"",
+    "image": null
+  },
+  {
+    "id": 252,
+    "question": "\"How to remove the bimini top of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 253,
+    "question": "\"How do I install a bimini top on my boat if I want to use the canopy?\"",
+    "image": null
+  },
+  {
+    "id": 254,
+    "question": "\"How to store the bimini top in the upright position of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 255,
+    "question": "\"When I am sailing, how do I check the engine oil level to ensure continued sailing?\"",
+    "image": null
+  },
+  {
+    "id": 256,
+    "question": "\"How can I use the bilge pump of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 257,
+    "question": "\"How to perform anchor light switch check while sailing?\"",
+    "image": null
+  },
+  {
+    "id": 258,
+    "question": "\"When I want to start the boat, how do I turn on the boat's engine to get the machine started?\"",
+    "image": null
+  },
+  {
+    "id": 259,
+    "question": "\"How do I turn a boat while sailing?\"",
+    "image": null
+  },
+  {
+    "id": 260,
+    "question": "\"How to operate the boat cross wakes and swells?\"",
+    "image": null
+  },
+  {
+    "id": 261,
+    "question": "\"How do I load the boat when the cruise is over?\"",
+    "image": null
+  },
+  {
+    "id": 262,
+    "question": "\"How to flush the cooling system of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 263,
+    "question": "\"How to replace the fuse of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 264,
+    "question": "\"How to check the engine oil level of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 265,
+    "question": "\"How to use the energy saving mode of a coffee machine?\"",
+    "image": null
+  },
+  {
+    "id": 266,
+    "question": "\"How to change the default setting of the energy saving mode?\"",
+    "image": null
+  },
+  {
+    "id": 267,
+    "question": "\"How to program the water valume of a coffee machine?\"",
+    "image": null
+  },
+  {
+    "id": 268,
+    "question": "\"How should I do if I want to empty the system before not in use, for frost protection or before maintenance?\"",
+    "image": null
+  },
+  {
+    "id": 269,
+    "question": "\"How should I do if I want to reset to factory settings of the coffee machine?\"",
+    "image": null
+  },
+  {
+    "id": 270,
+    "question": "\"How should I clean my coffee maker after I use it so that it can last longer?\"",
+    "image": null
+  },
+  {
+    "id": 271,
+    "question": "\"How to open the swim platform of the boat\\uff1f\"",
+    "image": null
+  },
+  {
+    "id": 272,
+    "question": "\"How to open the livewell and add water on the boat?\"",
+    "image": null
+  },
+  {
+    "id": 273,
+    "question": "\"What is the maintenance setting screen of the boat controller?\"",
+    "image": null
+  },
+  {
+    "id": 274,
+    "question": "\"In the boat's steering position, what does the factory reset screen show?\"",
+    "image": null
+  },
+  {
+    "id": 275,
+    "question": "\"What is the trip screen shown?\"",
+    "image": null
+  },
+  {
+    "id": 276,
+    "question": "\"When I am ready to sail, if everything is ready, how do I make the boat move forward?\"",
+    "image": null
+  },
+  {
+    "id": 277,
+    "question": "\"How do I check the boat's steering system when I'm driving it?\"",
+    "image": null
+  },
+  {
+    "id": 278,
+    "question": "\"How should fire extinguishers be stored on board and where should they be placed?\"",
+    "image": null
+  },
+  {
+    "id": 279,
+    "question": "\"How to care the throttle-cable of the boat?\"",
+    "image": null
+  },
+  {
+    "id": 280,
+    "question": "\"How do I charge the camera battery when I'm not using it?\"",
+    "image": null
+  },
+  {
+    "id": 281,
+    "question": "\"How to install the camera battery when another one is power off?\"",
+    "image": null
+  },
+  {
+    "id": 282,
+    "question": "\"How do I connect the camera using a household power socket?\"",
+    "image": null
+  },
+  {
+    "id": 283,
+    "question": "\"How do you mount the lens of a camera when preparing for photography?\"",
+    "image": null
+  },
+  {
+    "id": 284,
+    "question": "\"How do you install the card into a camera before photography?\"",
+    "image": null
+  },
+  {
+    "id": 285,
+    "question": "\"Have you ever wondered how to remove the camera shutter button? Understanding this process can enhance your photography experience and allow for quick repairs!\"",
+    "image": null
+  },
+  {
+    "id": 286,
+    "question": "\"How do I replace the camera's date/time battery?\"",
+    "image": null
+  },
+  {
+    "id": 287,
+    "question": "\"How to set an off-center subject mode of a camera?\"",
+    "image": null
+  },
+  {
+    "id": 288,
+    "question": "\"Before taking photos, we need to know How to use the eyepiece cover of the camera?\"",
+    "image": null
+  },
+  {
+    "id": 289,
+    "question": "\"How do I select the AF Mode when before taking a picture?\"",
+    "image": null
+  },
+  {
+    "id": 290,
+    "question": "\"How to set the camera model to \\\"P\\\" model?\"",
+    "image": null
+  },
+  {
+    "id": 291,
+    "question": "\"After or during shooting, how can I view the camera image on TV for better clarity?\"",
+    "image": null
+  },
+  {
+    "id": 292,
+    "question": "\"How can I delete a single image from my camera if I don't like the photo?\"",
+    "image": null
+  },
+  {
+    "id": 293,
+    "question": "\"How can I erase all images from my camera if I don't like these.\"",
+    "image": null
+  },
+  {
+    "id": 294,
+    "question": "\"How do I print photos using the camera's CP direct method after taking them?\"",
+    "image": null
+  },
+  {
+    "id": 295,
+    "question": "\"How do you set up the camera to fine tune the model when using it?\"",
+    "image": null
+  },
+  {
+    "id": 296,
+    "question": "\"After the earphones is in my hand, what are the components I should have?\"",
+    "image": null
+  },
+  {
+    "id": 297,
+    "question": "\"If the case battery of earphones is low, how can I charge is?\"",
+    "image": null
+  },
+  {
+    "id": 298,
+    "question": "\"When bluetooth are pairing and connecting, what scenarios I might encounter?\"",
+    "image": null
+  },
+  {
+    "id": 299,
+    "question": "\"What are the two main controling functions of earphones?\"",
+    "image": null
+  },
+  {
+    "id": 300,
+    "question": "\"Besides the two main controling functions, what other functions of the earphones can I operate?\"",
+    "image": null
+  },
+  {
+    "id": 301,
+    "question": "\"If my earphones won't work, how can I reset them?\"",
+    "image": null
+  },
+  {
+    "id": 302,
+    "question": "\"What are the maintenance and care policies of the earphones?\"",
+    "image": null
+  },
+  {
+    "id": 303,
+    "question": "\"From three different observing views, what buttons and interfaces should this eReader have?\"",
+    "image": null
+  },
+  {
+    "id": 304,
+    "question": "\"What do the functions of Main Menu and Browser History of the eReader can do?\"",
+    "image": null
+  },
+  {
+    "id": 305,
+    "question": "\"When in eBook mode of this eReader, what will happen after pressing \\\"M\\\" botton?\"",
+    "image": null
+  },
+  {
+    "id": 306,
+    "question": "\"If I want to listen to music using this eReader, what should I do?\"",
+    "image": null
+  },
+  {
+    "id": 307,
+    "question": "\"Can this eReader record voice? If so, how do I operate this feature?\"",
+    "image": null
+  },
+  {
+    "id": 308,
+    "question": "\"I can't find the way to play video using this eReader, can you tell me how to do that?\"",
+    "image": null
+  },
+  {
+    "id": 309,
+    "question": "\"Can this eReader become a photo viewer? If so, how do I operate this feature?\"",
+    "image": null
+  },
+  {
+    "id": 310,
+    "question": "\"When using this eReader, what kinds of trobles might I encounter and how to solve them?\"",
+    "image": null
+  },
+  {
+    "id": 311,
+    "question": "\"When connecting the fax, hwo can I properly finish the procedure?\"",
+    "image": null
+  },
+  {
+    "id": 312,
+    "question": "\"What should I pay attention to in order to ensure my safety when using this fax?\"",
+    "image": null
+  },
+  {
+    "id": 313,
+    "question": "\"In order to keep your fingers safe, what should you pay attention to about the fax?\"",
+    "image": null
+  },
+  {
+    "id": 314,
+    "question": "\"I'm about to move this fax. Is there anything I should pay attention to?\"",
+    "image": null
+  },
+  {
+    "id": 315,
+    "question": "\"Are caution or warning labels inside the fax important? If not, can I remove them?\"",
+    "image": null
+  },
+  {
+    "id": 316,
+    "question": "\"If I'm in Canada, is there any statement of the fax vailable in my country?\"",
+    "image": null
+  },
+  {
+    "id": 317,
+    "question": "\"When using the grill, how to connect regulator to the LP Tank?\"",
+    "image": null
+  },
+  {
+    "id": 318,
+    "question": "\"To engure my safety when using the grill, how to do leak testing on valves, hose and regulatol?\"",
+    "image": null
+  },
+  {
+    "id": 319,
+    "question": "\"What should I pay attention to on ablout indirect cooking using the grill?\"",
+    "image": null
+  },
+  {
+    "id": 320,
+    "question": "\"What are the first three steps in assembly process of the grill according to the manual?\"",
+    "image": null
+  },
+  {
+    "id": 321,
+    "question": "\"Can you share me some safety tips using the grill?\"",
+    "image": null
+  },
+  {
+    "id": 322,
+    "question": "\"What are identification numbers of my jetski? I don't understand that.\"",
+    "image": null
+  },
+  {
+    "id": 323,
+    "question": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+    "image": null
+  },
+  {
+    "id": 324,
+    "question": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+    "image": null
+  },
+  {
+    "id": 325,
+    "question": "\"What are the operation requirements if I want to use my jetski?\"",
+    "image": null
+  },
+  {
+    "id": 326,
+    "question": "\"What kinds of watercraft characteristics does my jetski have?\"",
+    "image": null
+  },
+  {
+    "id": 327,
+    "question": "\"When encountering vessels driving my jetski, what rules should I obey?\"",
+    "image": null
+  },
+  {
+    "id": 328,
+    "question": "\"I'd like to remove and install the seat of my jetski, what steps should I follow?\"",
+    "image": null
+  },
+  {
+    "id": 329,
+    "question": "\"In daily usage, how to open and close the hood of the jetski?\"",
+    "image": null
+  },
+  {
+    "id": 330,
+    "question": "\"I've noticed that there are two different kinds of filler caps on the jetski. How to remove them?\"",
+    "image": null
+  },
+  {
+    "id": 331,
+    "question": "\"If I need to manipulate the two kinds of engine switches on the jetski, what should I do?\"",
+    "image": null
+  },
+  {
+    "id": 332,
+    "question": "\"There are two kinds of levers on the jetski, how to manipulate them?\"",
+    "image": null
+  },
+  {
+    "id": 333,
+    "question": "\"What information should I obtain about Quick Shift Trim System (QSTS) selector when using my jetski\"",
+    "image": null
+  },
+  {
+    "id": 334,
+    "question": "\"What do fuel meter and hour meter on my jetski do?\"",
+    "image": null
+  },
+  {
+    "id": 344,
+    "question": "\"Inspecting fuel filter and fuel tank of my jetski is important. How to do that?\"",
+    "image": null
+  },
+  {
+    "id": 345,
+    "question": "\"How to adjust the adjustable sponson of my jetski if needed?\"",
+    "image": null
+  },
+  {
+    "id": 346,
+    "question": "\"The intake and impeller of my jetski are dirty. How to clean them?\"",
+    "image": null
+  },
+  {
+    "id": 347,
+    "question": "\"How to start my jetski in different situations?\"",
+    "image": null
+  },
+  {
+    "id": 348,
+    "question": "\"What are basic steps to board my jetski with a passenger in deep water?\"",
+    "image": null
+  },
+  {
+    "id": 349,
+    "question": "\"If it is difficult to balance the jetski at a stand still, what should I do?\"",
+    "image": null
+  },
+  {
+    "id": 350,
+    "question": "\"What is the max load of the jetski?\"",
+    "image": null
+  },
+  {
+    "id": 351,
+    "question": "\"What is the overview of the base station of a landline?\"",
+    "image": null
+  },
+  {
+    "id": 352,
+    "question": "\"How can you connect the base station of a landline?\"",
+    "image": null
+  },
+  {
+    "id": 353,
+    "question": "\"How can you install the handset of a landline?\"",
+    "image": null
+  },
+  {
+    "id": 354,
+    "question": "\"How can you check the battery level of a landline?\"",
+    "image": null
+  },
+  {
+    "id": 355,
+    "question": "\"What can you do if your landline is in searching status?\"",
+    "image": null
+  },
+  {
+    "id": 356,
+    "question": "\"How can you know about the current status with different LED indicator behavior on a landline?\"",
+    "image": null
+  },
+  {
+    "id": 357,
+    "question": "\"How can you know about the current status with different LED indicator behavior on the base station of a landline?\"",
+    "image": null
+  },
+  {
+    "id": 358,
+    "question": "\"How can you lower the roll bar of a lawn mower?\"",
+    "image": null
+  },
+  {
+    "id": 359,
+    "question": "\"How can you adjust the rear-shock assemblies for a lawn mower with suspension system only?\"",
+    "image": null
+  },
+  {
+    "id": 360,
+    "question": "\"How can you adjust the height of cut for a lawn mower with an electric deck lift?\"",
+    "image": null
+  },
+  {
+    "id": 361,
+    "question": "\"How can you load a lawn mower?\"",
+    "image": null
+  },
+  {
+    "id": 362,
+    "question": "\"How can you unload a lawn mower?\"",
+    "image": null
+  },
+  {
+    "id": 363,
+    "question": "\"How can you change the engine oil of a lawn mower?\"",
+    "image": null
+  },
+  {
+    "id": 364,
+    "question": "\"How can you remove the filters of a lawn mower?\"",
+    "image": null
+  },
+  {
+    "id": 365,
+    "question": "\"How can you replace the mower belt of a lawn mower?\"",
+    "image": null
+  },
+  {
+    "id": 366,
+    "question": "\"How can you set up control of a over-the-range microwave?\"",
+    "image": null
+  },
+  {
+    "id": 367,
+    "question": "\"How can you set the light timer of a over-the-range microwave?\"",
+    "image": null
+  },
+  {
+    "id": 368,
+    "question": "\"How can you set yout favorite recipe with a over-the-range microwave?\"",
+    "image": null
+  },
+  {
+    "id": 369,
+    "question": "\"How can you reheat food with a over-the-range microwave?\"",
+    "image": null
+  },
+  {
+    "id": 370,
+    "question": "\"How can you use auto defrost of a over-the-range microwave?\"",
+    "image": null
+  },
+  {
+    "id": 371,
+    "question": "\"How can you clean the grease filter of a over-the-range microwave?\"",
+    "image": null
+  },
+  {
+    "id": 372,
+    "question": "\"How can you replace the charcoal filter of a over-the-range microwave? \"",
+    "image": null
+  },
+  {
+    "id": 373,
+    "question": "\"How can you replace the oven light of a over-the-range microwave? \"",
+    "image": null
+  },
+  {
+    "id": 374,
+    "question": "\"How can you set the PCI Express 3.0 x16 slots of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 375,
+    "question": "\"How can you set the jumpers of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 376,
+    "question": "\"How can you set the rear panel connectors of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 377,
+    "question": "\"How can you set the onboard LED of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 378,
+    "question": "\"How can you update the BIOS file of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 379,
+    "question": "\"How can you create RAID of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 380,
+    "question": "\"How can you use SATA ODD & USB devices to install an operating system for a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 381,
+    "question": "\"How can you secure the motherboard to the chassis?\"",
+    "image": null
+  },
+  {
+    "id": 382,
+    "question": "\"How can you prepare the installation of Central Processing Unit (CPU) for a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 383,
+    "question": "\"How do you know about system memory of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 384,
+    "question": "\"How do you know about Serial port connector (10-1 pin COM) of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 385,
+    "question": "\"How do you know about TPM connector (14-1 pin TPM) for a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 386,
+    "question": "\"How do you know about Thermal sensor connector (2-pin T_SENSOR) of a motherboard?\"",
+    "image": null
+  },
+  {
+    "id": 387,
+    "question": "\"How can you set quick release for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 388,
+    "question": "\"How can you set pressure cooking lid for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 389,
+    "question": "\"How can you set float valve for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 390,
+    "question": "\"What do you know about anti-block shield for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 391,
+    "question": "\"How can you set steam release valve for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 392,
+    "question": "\"How can you set anti-block shield for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 393,
+    "question": "\"How can you set silicone cap and float valve for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 394,
+    "question": "\"How can you Install the condensation collector for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 395,
+    "question": "\"How can you install the sealing ring for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 396,
+    "question": "\"How can you remove silicone sealing ring for a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 397,
+    "question": "\"What do you know about sealing ring of a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 398,
+    "question": "\"What do you know about steam release valve of a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 399,
+    "question": "\"What do you know about quick release button of a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 400,
+    "question": "\"What can you know about natural release(NRorNPR) of a multi-use pressure cooker and air fryer?\"",
+    "image": null
+  },
+  {
+    "id": 401,
+    "question": "\"What is the robot anatomy of the vacuum?\"",
+    "image": null
+  },
+  {
+    "id": 402,
+    "question": "\"What are the two primary modes available on a vacuum cleaner that can be used to tailor its performance to meet different home cleaning needs?\"",
+    "image": null
+  },
+  {
+    "id": 403,
+    "question": "\"What is the proper procedure for emptying the vacuum cleaner's bin?\"",
+    "image": null
+  },
+  {
+    "id": 404,
+    "question": "\"What is the correct procedure for cleaning the vacuum cleaner filter?\"",
+    "image": null
+  },
+  {
+    "id": 405,
+    "question": "\"What is the proper procedure for cleaning the full bin sensors on a vacuum cleaner?\"",
+    "image": null
+  },
+  {
+    "id": 406,
+    "question": "\"What is the correct procedure for cleaning the extractors (brushes or rollers) on a vacuum cleaner?\"",
+    "image": null
+  },
+  {
+    "id": 407,
+    "question": "\"What is the proper procedure for cleaning the sensors and charging contacts on a vacuum cleaner?\"",
+    "image": null
+  },
+  {
+    "id": 408,
+    "question": "\"What is the correct procedure for positioning the home base of a vacuum cleaner?\"",
+    "image": null
+  },
+  {
+    "id": 409,
+    "question": "\"What is the proper procedure for cleaning the front caster wheel of a vacuum cleaner?\"",
+    "image": null
+  },
+  {
+    "id": 410,
+    "question": "\"What is the correct procedure for cleaning the side brush of a vacuum cleaner?\"",
+    "image": null
+  },
+  {
+    "id": 411,
+    "question": "\"What is the function of the dual-mode virtual wall barrier on a vacuum cleaner?\"",
+    "image": null
+  },
+  {
+    "id": 412,
+    "question": "\"What are the troubleshooting steps if the vacuum indicates a problem?\"",
+    "image": null
+  },
+  {
+    "id": 413,
+    "question": "\"What are the detailed instructions for T-rail mounting of a camera or equipment?\"",
+    "image": null
+  },
+  {
+    "id": 414,
+    "question": "\"What are the steps to power the camera?\"",
+    "image": null
+  },
+  {
+    "id": 415,
+    "question": "\"What is the proper way to use the brake lever and brake button?\"",
+    "image": null
+  },
+  {
+    "id": 416,
+    "question": "\"What are the essential preparation checks to perform before using a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 417,
+    "question": "\"What are the detailed steps to start the engine of a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 418,
+    "question": "\"What is a V-BeltHolder?\"",
+    "image": null
+  },
+  {
+    "id": 419,
+    "question": "\"What are the steps to adjust the throttle cable on a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 420,
+    "question": "\"What is the proper way to use the steering system on a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 421,
+    "question": "\"What are the correct steps to turn using a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 422,
+    "question": "\"What are the proper techniques for riding uphill on a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 423,
+    "question": "\"What are the proper techniques for riding downhill on a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 424,
+    "question": "\"What are the correct techniques for crossing a slope on a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 425,
+    "question": "\"What are the steps to inspect the spark plug on a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 426,
+    "question": "\"What are the steps to clean a snowmobile?\"",
+    "image": null
+  },
+  {
+    "id": 427,
+    "question": "\"What are the best methods for memorizing communication channels using a manual program?\"",
+    "image": null
+  },
+  {
+    "id": 428,
+    "question": "\"What are the common causes and conditions that can lead to poor reception in television or radio signals?\"",
+    "image": null
+  },
+  {
+    "id": 429,
+    "question": "\"What are the steps to enable and customize captions and on-screen text settings on a television?\"",
+    "image": null
+  },
+  {
+    "id": 430,
+    "question": "\"What are the steps to properly connect and set up an outdoor antenna for optimal signal reception?\"",
+    "image": null
+  },
+  {
+    "id": 431,
+    "question": "\"What are the steps to properly connect a DVD player to a television or audio system for optimal performance?\"",
+    "image": null
+  },
+  {
+    "id": 432,
+    "question": "\"What are the key factors to check when troubleshooting technical issues or malfunctions?\"",
+    "image": null
+  },
+  {
+    "id": 433,
+    "question": "\"What safety precautions should be followed to ensure safe operation during this process?\"",
+    "image": null
+  },
+  {
+    "id": 434,
+    "question": "\"How do you adjust the intensity settings on an electric toothbrush to suit your oral care needs?\"",
+    "image": null
+  },
+  {
+    "id": 435,
+    "question": "\"What are the steps to activate and deactivate the various features on an electric toothbrush for customized usage?\"",
+    "image": null
+  },
+  {
+    "id": 436,
+    "question": "\"What are the steps to charge an electric toothbrush when it is inside a travel case, and how do you ensure it charges properly?\"",
+    "image": null
+  }
+]

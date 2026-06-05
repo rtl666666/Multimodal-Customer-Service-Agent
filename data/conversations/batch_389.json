@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_389",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set float valve for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:22.717973",
+      "sub_queries": [
+        "\"How can you set float valve for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:22.717973",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "水泵手册_5",
+        "汇总英文手册_5",
+        "洗碗机手册_28",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_12",
+        "汇总英文手册_17",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "洗碗机手册_29",
+        "水泵手册_4",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set float valve for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:00.275458",
+      "sub_queries": [
+        "\"How can you set float valve for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:00.275458",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_3",
+        "洗碗机手册_28",
+        "洗碗机手册_29",
+        "发电机手册_35",
+        "汇总英文手册_2",
+        "水泵手册_5",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "水泵手册_4",
+        "汇总英文手册_12",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set float valve for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:30:55.725060",
+      "sub_queries": [
+        "\"How can you set float valve for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n根据现有资料，关于\"multi-use pressure cooker and air fryer\"的浮阀设置步骤**暂未找到明确说明**。在汇总英文手册.txt第13页提到的\"Pressure cooking 101\"和\"Releasing pressure\"章节中，仅涉及压力释放和基本安全操作，未提及浮阀的具体调节方法。  \n\n**2. 延伸提醒**  \n⚠️ **重要提示**：  \n- 手册明确要求使用前必须完整阅读《Owner's Instructions》（资料2），但未提供浮阀操作细节。  \n- 若涉及压力调节，请优先参考设备内置的\"Control panel\"和\"Pressure control features\"功能（资料1第13-16页），但具体浮阀设置需联系官方售后。  \n\n**解决方案**：  \n由于资料中未包含浮阀设置的具体指引，建议直接联系产品售后部门获取专业指导。  \n\n---\n\n**注**：所有检索资料均未提供浮阀调节的图文或文字步骤，因此无法进一步展开。",
+      "timestamp": "2026-05-04T16:30:55.725060",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_5",
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "汇总英文手册_17",
+        "洗碗机手册_29",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "洗碗机手册_28",
+        "发电机手册_35",
+        "汇总英文手册_12",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "水泵手册_4",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:18.347879"
+}

@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_328",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"I'd like to remove and install the seat of my jetski, what steps should I follow?\"",
+      "timestamp": "2026-05-03T20:47:20.890065",
+      "sub_queries": [
+        "\"I'd like to remove and install the seat of my jetski, what steps should I follow?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:20.890065",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_7",
+        "儿童电动摩托车手册_7",
+        "汇总英文手册_5",
+        "儿童电动摩托车手册_6",
+        "汇总英文手册_10",
+        "健身单车手册_8",
+        "人体工学椅手册_0",
+        "儿童电动摩托车手册_3",
+        "健身单车手册_6",
+        "人体工学椅手册_2",
+        "儿童电动摩托车手册_2",
+        "人体工学椅手册_1",
+        "洗碗机手册_8",
+        "儿童电动摩托车手册_5",
+        "摩托艇手册_15"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I'd like to remove and install the seat of my jetski, what steps should I follow?\"",
+      "timestamp": "2026-05-04T12:28:58.270040",
+      "sub_queries": [
+        "\"I'd like to remove and install the seat of my jetski, what steps should I follow?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:28:58.270040",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "儿童电动摩托车手册_6",
+        "摩托艇手册_15",
+        "洗碗机手册_8",
+        "人体工学椅手册_2",
+        "儿童电动摩托车手册_5",
+        "儿童电动摩托车手册_2",
+        "健身单车手册_6",
+        "健身单车手册_7",
+        "人体工学椅手册_1",
+        "健身单车手册_8",
+        "儿童电动摩托车手册_7",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "人体工学椅手册_0",
+        "儿童电动摩托车手册_3"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I'd like to remove and install the seat of my jetski, what steps should I follow?\"",
+      "timestamp": "2026-05-04T16:12:12.831440",
+      "sub_queries": [
+        "\"I'd like to remove and install the seat of my jetski, what steps should I follow?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n根据现有资料，关于摩托艇（Jetski）座椅的拆卸与安装步骤暂未找到明确说明。当前提供的资料主要涉及人体工学椅、健身单车等产品的座椅安装，但摩托艇相关手册仅包含设备标识和基础信息（如框架编号、发动机编号等），未提供具体操作流程。  \n\n**2. 延伸提醒**  \n⚠️ **安全警告**：摩托艇座椅可能涉及机械结构或安全固定装置，错误操作可能导致设备损坏或安全隐患。  \n💡 **建议**：  \n- 若需拆装座椅，请参考摩托艇原厂手册中的具体说明（如存在）。  \n- 联系授权售后服务中心或专业技术人员协助操作，避免自行拆卸导致保修失效 [来源: 汇总英文手册.txt 第13页]。  \n\n如需进一步帮助，请提供更具体的设备型号或手册片段，以便精准定位步骤。",
+      "timestamp": "2026-05-04T16:12:12.831440",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_6",
+        "儿童电动摩托车手册_5",
+        "人体工学椅手册_1",
+        "健身单车手册_7",
+        "汇总英文手册_5",
+        "健身单车手册_8",
+        "人体工学椅手册_2",
+        "儿童电动摩托车手册_3",
+        "摩托艇手册_15",
+        "人体工学椅手册_0",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_10",
+        "儿童电动摩托车手册_6",
+        "儿童电动摩托车手册_7",
+        "洗碗机手册_8"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:47:16.571797"
+}

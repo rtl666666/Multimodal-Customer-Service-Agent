@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_404",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is the correct procedure for cleaning the vacuum cleaner filter?\"",
+      "timestamp": "2026-05-03T20:52:32.797324",
+      "sub_queries": [
+        "\"What is the correct procedure for cleaning the vacuum cleaner filter?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:32.797324",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_12",
+        "空调手册_31",
+        "蒸汽清洁机手册_8",
+        "空调手册_33",
+        "蒸汽清洁机手册_11",
+        "蒸汽清洁机手册_5",
+        "洗碗机手册_45",
+        "空调手册_32",
+        "空气净化器手册_3",
+        "空气净化器手册_4",
+        "洗碗机手册_47",
+        "洗碗机手册_46",
+        "空气净化器手册_12",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_12"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the correct procedure for cleaning the vacuum cleaner filter?\"",
+      "timestamp": "2026-05-04T12:34:10.004193",
+      "sub_queries": [
+        "\"What is the correct procedure for cleaning the vacuum cleaner filter?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:34:10.004193",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_11",
+        "空气净化器手册_4",
+        "洗碗机手册_46",
+        "空调手册_32",
+        "空调手册_31",
+        "空气净化器手册_12",
+        "洗碗机手册_45",
+        "蒸汽清洁机手册_14",
+        "空气净化器手册_3",
+        "洗碗机手册_47",
+        "蒸汽清洁机手册_5",
+        "蒸汽清洁机手册_12",
+        "汇总英文手册_12",
+        "空调手册_33"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the correct procedure for cleaning the vacuum cleaner filter?\"",
+      "timestamp": "2026-05-04T16:36:08.911517",
+      "sub_queries": [
+        "\"What is the correct procedure for cleaning the vacuum cleaner filter?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**正确清洁真空吸尘器滤网的步骤暂未在现有资料中找到完整说明。**  \n\n---\n\n### 说明与依据  \n根据提供的资料，所有文本和插图均涉及洗碗机、空调、空气净化器和蒸汽清洁机的滤网清洁，但**未提及真空吸尘器（vacuum cleaner）的滤网清洁流程**。唯一提到“vacuum”的资料（汇总英文手册.txt 第13页）内容不完整，仅包含安全警告片段，无具体操作步骤。  \n\n---\n\n### 相关建议（基于类似产品的通用原则）  \n若需临时参考其他设备的清洁逻辑：  \n1. **通用步骤示例**  \n   - 关闭电源并断开电源线（⚠️安全第一步）。  \n   - 取出滤网：根据机型设计，可能需打开滤网仓盖或拆卸组件（如空调滤网需“握住把手向上提起”[空调手册.txt 第19页]）。  \n   - 清洁方式：  \n     - 用吸尘器清理表面灰尘（如空调滤网处理方式[空调手册.txt 第19页]）。  \n     - 若污垢严重，可用温水冲洗并晾干（参考空气净化器滤网清洁[空气净化器手册.txt 第18页]）。  \n   - 安装滤网并检查密封性。  \n\n2. **注意事项**  \n   - 禁止用水清洗特定类型滤网（如空调的3M滤网[空调手册.txt 第19页]）。  \n   - 彻底晾干后再安装，避免短路或霉菌滋生（空气净化器手册.txt 第18页）。  \n\n---\n\n### 重要提示  \n由于真空吸尘器滤网的具体清洁方法**未在资料中明确说明**，建议直接联系该产品的官方售后或参考其原厂手册。若误操作可能导致设备损坏或安全隐患。",
+      "timestamp": "2026-05-04T16:36:08.911517",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "洗碗机手册_47",
+        "空气净化器手册_12",
+        "蒸汽清洁机手册_11",
+        "空调手册_33",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_8",
+        "洗碗机手册_45",
+        "空调手册_31",
+        "蒸汽清洁机手册_12",
+        "空气净化器手册_4",
+        "汇总英文手册_12",
+        "洗碗机手册_46",
+        "空气净化器手册_3",
+        "蒸汽清洁机手册_5",
+        "空调手册_32"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:28.452680"
+}

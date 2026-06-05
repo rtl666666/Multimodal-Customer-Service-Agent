@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_390",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What do you know about anti-block shield for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:27.359671",
+      "sub_queries": [
+        "\"What do you know about anti-block shield for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:27.359671",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "冰箱手册_1",
+        "水泵手册_23",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "冰箱手册_2",
+        "汇总英文手册_17",
+        "烤箱手册_2",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "VR头显手册_14",
+        "水泵手册_22",
+        "汇总英文手册_3",
+        "烤箱手册_10",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about anti-block shield for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:04.945299",
+      "sub_queries": [
+        "\"What do you know about anti-block shield for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:04.945299",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_2",
+        "汇总英文手册_6",
+        "水泵手册_23",
+        "汇总英文手册_3",
+        "水泵手册_22",
+        "冰箱手册_2",
+        "冰箱手册_1",
+        "汇总英文手册_2",
+        "VR头显手册_14",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "烤箱手册_10",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about anti-block shield for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:31:11.217602",
+      "sub_queries": [
+        "\"What do you know about anti-block shield for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于多功能压力锅和空气炸锅的\"anti-block shield\"（防阻塞盾），根据现有资料暂未找到明确说明。以下是基于检索结果的总结：\n\n**1. 当前资料中的相关信息**  \n- 汇总英文手册.txt第13页提及了多功能压力锅和空气炸锅的使用指南、清洁流程及控制面板功能，但未出现\"anti-block shield\"相关描述。  \n- 其他资料（如烤箱、冰箱、VR设备手册）均未涉及压力锅或空气炸锅的防阻塞设计。\n\n**2. 可能关联的部件或功能**  \n- **压力释放系统**：在\"Pressure cooking 101\"和\"Releasing pressure\"章节中，提到了压力释放流程，但未说明防阻塞具体结构 [来源: 汇总英文手册.txt 第13页]。  \n- **清洁建议**：在\"Care, cleaning and storage\"章节强调需定期清洁内胆和配件，可能间接关联堵塞问题，但未提及特殊防阻设计 [来源: 同上]。\n\n**3. 建议操作**  \n若遇到堵塞问题，可参考以下步骤：  \n- **步骤1**：断电后拆卸内胆，用软布清理食物残渣 📷[无关联图片，资料未提供]。  \n- **步骤2**：检查排气阀是否畅通，用细软刷清理缝隙 [来源: 汇总英文手册.txt 第13页]。  \n\n**4. 信息缺失说明**  \n当前资料库中未收录该产品的防阻塞盾具体设计或功能描述，建议联系官方售后获取详细技术资料。",
+      "timestamp": "2026-05-04T16:31:11.217602",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "冰箱手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "烤箱手册_2",
+        "VR头显手册_14",
+        "烤箱手册_10",
+        "冰箱手册_2",
+        "汇总英文手册_17",
+        "水泵手册_22",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "汇总英文手册_6",
+        "水泵手册_23",
+        "汇总英文手册_2",
+        "汇总英文手册_15"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:23.019732"
+}

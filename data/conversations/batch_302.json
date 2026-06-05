@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_302",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the maintenance and care policies of the earphones?\"",
+      "timestamp": "2026-05-03T20:45:19.859619",
+      "sub_queries": [
+        "\"What are the maintenance and care policies of the earphones?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:45:19.859619",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "VR头显手册_9",
+        "VR头显手册_19",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "汇总英文手册_7",
+        "VR头显手册_22",
+        "汇总英文手册_19",
+        "VR头显手册_8",
+        "电钻手册_14",
+        "电钻手册_47",
+        "功能键盘手册_18",
+        "VR头显手册_20",
+        "功能键盘手册_8",
+        "汇总英文手册_8",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the maintenance and care policies of the earphones?\"",
+      "timestamp": "2026-05-04T12:26:57.171190",
+      "sub_queries": [
+        "\"What are the maintenance and care policies of the earphones?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:26:57.171190",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "VR头显手册_20",
+        "电钻手册_14",
+        "汇总英文手册_6",
+        "VR头显手册_8",
+        "VR头显手册_19",
+        "功能键盘手册_18",
+        "汇总英文手册_2",
+        "VR头显手册_22",
+        "VR头显手册_9",
+        "电钻手册_47",
+        "汇总英文手册_7",
+        "功能键盘手册_8",
+        "汇总英文手册_14",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the maintenance and care policies of the earphones?\"",
+      "timestamp": "2026-05-04T16:01:12.472974",
+      "sub_queries": [
+        "\"What are the maintenance and care policies of the earphones?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**耳机的保养与护理政策如下：**  \n\n### 1. 使用前准备  \n- **耳塞适配与安装**  \n  更换为S号或L号耳塞以确保佩戴稳固，取下耳塞时需旋转后拔下，并确保安装牢固以防止使用中脱落 [来源: VR头显手册.txt 第1页]。  \n\n### 2. 安全警告 ⚠️  \n- **清洁与液体防护**  \n  清洁前务必断开电源及所有线缆，禁止使用溶剂或化学药剂清洁外壳，避免液体或灰尘进入产品内部（如接口、通风口）。若液体渗入，立即停用并断电 [来源: VR头显手册.txt 第1页, 注意资料1 第1页]。  \n- **听力保护**  \n  避免长时间高音量使用，音量过大可能导致永久性听力损伤。若出现耳鸣或听觉模糊，需立即调低音量并就医 [来源: VR头显手册.txt 第1页]。  \n\n### 3. 日常维护建议 💡  \n- **耳塞清洁**  \n  取下耳塞后，用中性洗涤剂手洗，彻底擦干后再装回耳机。镜片仅可用专用柔软干布擦拭，禁止使用纸巾 [来源: VR头显手册.txt 第1页, 汇总英文手册.txt 第13页]。  \n- **外壳与配件维护**  \n  外壳用柔软干布擦拭，遮光罩可拆下水洗并擦干后重新安装。避免橡胶或乙烯基材料长期接触产品，防止外壳老化或变色 [来源: VR头显手册.txt 第1页]。  \n- **废弃处理**  \n  按当地法规通过授权回收设施处理废弃耳机，禁止作为普通生活垃圾丢弃 [来源: VR头显手册.txt 第1页]。  \n\n**注：** 相关清洁步骤图示暂未在资料中找到，建议参考产品手册插图操作。",
+      "timestamp": "2026-05-04T16:01:12.472974",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_2",
+        "汇总英文手册_8",
+        "汇总英文手册_14",
+        "功能键盘手册_18",
+        "汇总英文手册_7",
+        "VR头显手册_9",
+        "功能键盘手册_8",
+        "VR头显手册_8",
+        "VR头显手册_22",
+        "汇总英文手册_19",
+        "电钻手册_47",
+        "汇总英文手册_6",
+        "VR头显手册_20",
+        "电钻手册_14",
+        "VR头显手册_19"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:45:15.527140"
+}

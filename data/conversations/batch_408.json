@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_408",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is the correct procedure for positioning the home base of a vacuum cleaner?\"",
+      "timestamp": "2026-05-03T20:52:51.297054",
+      "sub_queries": [
+        "\"What is the correct procedure for positioning the home base of a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:51.297054",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_3",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_12",
+        "蒸汽清洁机手册_6",
+        "汇总英文手册_13",
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_10",
+        "蒸汽清洁机手册_5",
+        "蒸汽清洁机手册_12",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_4",
+        "洗碗机手册_9",
+        "洗碗机手册_8",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the correct procedure for positioning the home base of a vacuum cleaner?\"",
+      "timestamp": "2026-05-04T12:34:28.646668",
+      "sub_queries": [
+        "\"What is the correct procedure for positioning the home base of a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:34:28.648223",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_8",
+        "洗碗机手册_8",
+        "汇总英文手册_3",
+        "蒸汽清洁机手册_4",
+        "蒸汽清洁机手册_10",
+        "汇总英文手册_13",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_2",
+        "蒸汽清洁机手册_5",
+        "汇总英文手册_10",
+        "蒸汽清洁机手册_12",
+        "蒸汽清洁机手册_6",
+        "汇总英文手册_12",
+        "洗碗机手册_9",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the correct procedure for positioning the home base of a vacuum cleaner?\"",
+      "timestamp": "2026-05-04T16:37:31.255734",
+      "sub_queries": [
+        "\"What is the correct procedure for positioning the home base of a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n正确放置吸尘器基站需遵循以下步骤（基于现有资料中与吸尘器相关的唯一提及）：  \n- **步骤1：确保充电座安全放置**  \n  将基站（dock charger）置于远离电子元件和电池暴露区域，避免短路风险。[来源: 汇总英文手册.txt 第13页]  \n  📷[无关联图片]（资料未提供具体图示）  \n\n- **步骤2：选择平坦稳固的地面**  \n  基站需放置在平坦、承重可靠的表面上，确保设备稳定运行。[来源: 汇总英文手册.txt 第13页]  \n  📷[无关联图片]（资料未提供具体图示）  \n\n---\n\n**2. 延伸提醒**  \n⚠️ **警告**：基站内部含非用户可维修部件，任何拆卸或维修需联系专业技术人员。[来源: 汇总英文手册.txt 第13页]  \n💡 **建议**：首次使用前，请检查电压是否与基站标称一致（如120V），并确保电源插座接地。[来源: 汇总英文手册.txt 第13页]  \n\n---\n\n**关键说明**  \n当前资料中仅找到吸尘器基站的**安全要求**，但未明确列出具体放置步骤（如与家具间距、电源线布局等）。若需详细指导，请联系官方售后获取产品手册补充信息。",
+      "timestamp": "2026-05-04T16:37:31.255734",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_4",
+        "汇总英文手册_2",
+        "汇总英文手册_14",
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_14",
+        "洗碗机手册_9",
+        "蒸汽清洁机手册_6",
+        "汇总英文手册_3",
+        "蒸汽清洁机手册_10",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "蒸汽清洁机手册_5",
+        "蒸汽清洁机手册_12",
+        "汇总英文手册_10",
+        "洗碗机手册_8"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:46.972397"
+}

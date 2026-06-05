@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_293",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can I erase all images from my camera if I don't like these.\"",
+      "timestamp": "2026-05-03T20:44:38.103599",
+      "sub_queries": [
+        "\"How can I erase all images from my camera if I don't like these.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:44:38.103599",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_40",
+        "相机手册_24",
+        "相机手册_51",
+        "相机手册_34",
+        "相机手册_18",
+        "相机手册_26",
+        "汇总英文手册_1",
+        "相机手册_41",
+        "相机手册_36",
+        "相机手册_39",
+        "汇总英文手册_0",
+        "相机手册_43",
+        "相机手册_42",
+        "相机手册_37",
+        "相机手册_19"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can I erase all images from my camera if I don't like these.\"",
+      "timestamp": "2026-05-04T12:26:15.463288",
+      "sub_queries": [
+        "\"How can I erase all images from my camera if I don't like these.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:26:15.464277",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_26",
+        "相机手册_39",
+        "相机手册_24",
+        "相机手册_41",
+        "相机手册_42",
+        "相机手册_37",
+        "相机手册_51",
+        "汇总英文手册_0",
+        "相机手册_36",
+        "相机手册_34",
+        "相机手册_43",
+        "相机手册_18",
+        "汇总英文手册_1",
+        "相机手册_40",
+        "相机手册_19"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can I erase all images from my camera if I don't like these.\"",
+      "timestamp": "2026-05-04T15:57:52.317783",
+      "sub_queries": [
+        "\"How can I erase all images from my camera if I don't like these.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**操作指引类**  \n**1. 操作步骤**  \n1. **进入回放模式**  \n   按下相机背面的「回放」按钮，屏幕将显示已拍摄的图像列表。  \n   📷[img_0030.png] [来源: 相机手册.txt 第17页]  \n\n2. **打开回放菜单**  \n   在回放画面中，按下「MENU/OK」按钮，进入回放菜单设置界面。  \n   📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n\n3. **选择「删除」并执行全部删除**  \n   在菜单中找到「删除」选项，选择「全部」模式，确认后系统将删除所有图像。  \n   📷[img_0032.png] [来源: 相机手册.txt 第17页]  \n\n**2. 延伸提醒**  \n- 💡 **备份重要图像**：删除前建议将重要图像备份至存储卡、硬盘或光盘（如CD-R/DVD-R），避免数据丢失 [来源: 相机手册.txt 第17页]。  \n- ⚠️ **避免操作中断**：删除过程中勿关闭相机或拔出存储卡，否则可能导致数据损坏 [来源: 相机手册.txt 第17页]。  \n- 💡 **格式化替代方案**：若需彻底清除内存或存储卡，可通过「格式化」功能初始化设备（此操作不可逆，所有数据将被删除） [来源: 相机手册.txt 第17页]。",
+      "timestamp": "2026-05-04T15:57:52.317783",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_37",
+        "相机手册_41",
+        "相机手册_19",
+        "相机手册_36",
+        "相机手册_39",
+        "汇总英文手册_1",
+        "相机手册_26",
+        "相机手册_24",
+        "相机手册_40",
+        "汇总英文手册_0",
+        "相机手册_34",
+        "相机手册_43",
+        "相机手册_42",
+        "相机手册_51",
+        "相机手册_18"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:44:33.777262"
+}

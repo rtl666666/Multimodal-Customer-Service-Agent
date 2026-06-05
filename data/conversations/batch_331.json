@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_331",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"If I need to manipulate the two kinds of engine switches on the jetski, what should I do?\"",
+      "timestamp": "2026-05-03T20:47:34.919440",
+      "sub_queries": [
+        "\"If I need to manipulate the two kinds of engine switches on the jetski, what should I do?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:34.919440",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_10",
+        "摩托艇手册_13",
+        "摩托艇手册_24",
+        "儿童电动摩托车手册_3",
+        "摩托艇手册_14",
+        "摩托艇手册_9",
+        "汇总英文手册_4",
+        "摩托艇手册_5",
+        "摩托艇手册_18",
+        "摩托艇手册_22",
+        "电钻手册_36"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"If I need to manipulate the two kinds of engine switches on the jetski, what should I do?\"",
+      "timestamp": "2026-05-04T12:29:12.292368",
+      "sub_queries": [
+        "\"If I need to manipulate the two kinds of engine switches on the jetski, what should I do?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:29:12.292368",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_10",
+        "电钻手册_36",
+        "汇总英文手册_4",
+        "摩托艇手册_4",
+        "摩托艇手册_14",
+        "摩托艇手册_16",
+        "摩托艇手册_13",
+        "摩托艇手册_9",
+        "摩托艇手册_18",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_22",
+        "摩托艇手册_5",
+        "儿童电动摩托车手册_3",
+        "摩托艇手册_24"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"If I need to manipulate the two kinds of engine switches on the jetski, what should I do?\"",
+      "timestamp": "2026-05-04T16:13:09.841266",
+      "sub_queries": [
+        "\"If I need to manipulate the two kinds of engine switches on the jetski, what should I do?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n摩托艇的两种发动机开关为**油门手柄**和**RiDE手柄**，操作需遵循以下步骤：  \n\n- **步骤1：油门手柄操作（加速/减速）**  \n  油门手柄控制发动机转速与推力。握紧右侧油门手柄并向前推以加速，完全松开可降至怠速（最小推力）。转向时需保持一定油门，否则艇体无法响应转向 [来源: 摩托艇手册.txt 第11页]。  \n  📷[img_0022.png] 如图所示，油门手柄位于右侧握把，操作时需配合转向。  \n\n- **步骤2：RiDE手柄操作（倒挡/空挡）**  \n  左侧RiDE手柄控制喷射推力方向。向后拉可切换至倒挡，向前推至中立位为“空挡”模式，用于停靠或低速操控。使用时需保持发动机运转，不可依赖其紧急制动 [来源: 摩托艇手册.txt 第11页]。  \n  📷[img_0023.png] 如图所示，RiDE手柄位于左侧，操作时需与油门配合控制方向。  \n\n---\n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：在开阔水域练习，熟悉两种开关的联动效果。例如，倒挡时需同时松开油门至怠速，避免失控。  \n- ⚠️ **安全警告**：转向需保持油门动力（不可完全松开），急转弯可能导致侧滑或减速，需及时调整车把角度 [来源: 摩托艇手册.txt 第11页]。  \n\n---\n\n**注意事项**  \n若资料中未明确提及的其他开关类型（如双速变速器），当前信息暂未找到相关操作说明。建议参考《用户/操作手册》或联系售后获取详细指导。",
+      "timestamp": "2026-05-04T16:13:09.841266",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_9",
+        "摩托艇手册_18",
+        "摩托艇手册_10",
+        "摩托艇手册_4",
+        "摩托艇手册_13",
+        "电钻手册_36",
+        "摩托艇手册_22",
+        "摩托艇手册_24",
+        "儿童电动摩托车手册_3",
+        "摩托艇手册_5",
+        "汇总英文手册_4",
+        "摩托艇手册_14",
+        "摩托艇手册_16",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:47:30.582490"
+}

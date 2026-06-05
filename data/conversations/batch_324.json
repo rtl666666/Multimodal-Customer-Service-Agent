@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_324",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+      "timestamp": "2026-05-03T20:47:02.277823",
+      "sub_queries": [
+        "\"I've heard that my jetski has cruising limitations. Please introduce them.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:02.277823",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_4",
+        "汇总英文手册_5",
+        "健身单车手册_9",
+        "摩托艇手册_19",
+        "摩托艇手册_29",
+        "摩托艇手册_7",
+        "摩托艇手册_24",
+        "摩托艇手册_27",
+        "汇总英文手册_4",
+        "摩托艇手册_28",
+        "摩托艇手册_26",
+        "摩托艇手册_22",
+        "摩托艇手册_8",
+        "健身单车手册_1",
+        "摩托艇手册_25"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+      "timestamp": "2026-05-04T12:28:39.700893",
+      "sub_queries": [
+        "\"I've heard that my jetski has cruising limitations. Please introduce them.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:28:39.700893",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_27",
+        "摩托艇手册_26",
+        "摩托艇手册_29",
+        "汇总英文手册_4",
+        "摩托艇手册_19",
+        "摩托艇手册_4",
+        "健身单车手册_1",
+        "摩托艇手册_25",
+        "汇总英文手册_5",
+        "摩托艇手册_8",
+        "摩托艇手册_22",
+        "摩托艇手册_7",
+        "健身单车手册_9",
+        "摩托艇手册_24",
+        "摩托艇手册_28"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+      "timestamp": "2026-05-04T16:10:09.831962",
+      "sub_queries": [
+        "\"I've heard that my jetski has cruising limitations. Please introduce them.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**摩托艇巡航限制说明**  \n以下是基于手册的摩托艇巡航限制及安全操作要求：  \n\n---\n\n### **1. 使用前准备**  \n- **最大载重限制**：摩托艇总重量（含人员、货物）不得超过 **220千克（485磅）**，超重会增加平衡难度并影响操控 [来源: 摩托艇手册.txt 第11页]。  \n- **乘客安全姿势**：所有乘客需双脚放在脚坑内并紧握前方人员或扶手，驾驶者需确认乘客就位后方可启动 [来源: 摩托艇手册.txt 第11页] 📷[img_0022.png]。  \n\n---\n\n### **2. 安全警告 ⚠️**  \n- **恶劣环境禁止驾驶**：  \n  - 禁止在恶劣天气（如强风、暴雨）或恶劣水域（如存在水下障碍物、浅水区）驾驶 [来源: 摩托艇手册.txt 第11页]。  \n  - 穿越多道尾流或浪涌时需减速，并以斜切角度（如45°）通过以减少冲击 [来源: 摩托艇手册.txt 第11页] 📷[img_0023.png]。  \n\n- **速度与停车距离**：  \n  - 速度越快，停车距离越长。全速松开油门后，完全停止距离约为 **90米（300英尺）**，受载重、风向等因素影响 [来源: 摩托艇手册.txt 第11页] 📷[img_0024.png]。  \n  - 紧急避让时，若无法及时停车，需立即加油门转向避开障碍物 [来源: 摩托艇手册.txt 第11页]。  \n\n- **操作限制**：  \n  - 禁止急转弯或突然减速（如强力握紧RiDE手柄），此类操作可能让他人难以避让 [来源: 摩托艇手册.txt 第11页]。  \n  - 避免紧跟其他船只，禁止向他人喷溅水花 [来源: 摩托艇手册.txt 第11页]。  \n\n---\n\n### **3. 日常维护建议 💡**  \n- **定期检查载重与平衡**：每次出航前确认总重量未超限，并均匀分配乘客/货物重量以保持稳定 [来源: 摩托艇手册.txt 第11页]。  \n- **熟悉水域环境**：出航前观察水面状况及周围船只，规划安全路线 [来源: 摩托艇手册.txt 第11页] 📷[img_0025.png]。  \n\n---\n\n**注**：若超出上述限制仍无法解决操控问题，建议联系售后技术支持。",
+      "timestamp": "2026-05-04T16:10:09.831962",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_27",
+        "摩托艇手册_25",
+        "健身单车手册_1",
+        "摩托艇手册_4",
+        "摩托艇手册_26",
+        "摩托艇手册_22",
+        "摩托艇手册_29",
+        "摩托艇手册_24",
+        "摩托艇手册_7",
+        "健身单车手册_9",
+        "摩托艇手册_8",
+        "摩托艇手册_19",
+        "摩托艇手册_28",
+        "汇总英文手册_4",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:57.973116"
+}

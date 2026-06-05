@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_311",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"When connecting the fax, hwo can I properly finish the procedure?\"",
+      "timestamp": "2026-05-03T20:46:01.656518",
+      "sub_queries": [
+        "\"When connecting the fax, hwo can I properly finish the procedure?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:01.656518",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_11",
+        "电钻手册_39",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "汇总英文手册_12",
+        "汇总英文手册_17",
+        "汇总英文手册_1",
+        "吹风机手册_19",
+        "汇总英文手册_7",
+        "吹风机手册_20",
+        "汇总英文手册_0",
+        "汇总英文手册_14",
+        "相机手册_5",
+        "汇总英文手册_18",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"When connecting the fax, hwo can I properly finish the procedure?\"",
+      "timestamp": "2026-05-04T12:27:39.074007",
+      "sub_queries": [
+        "\"When connecting the fax, hwo can I properly finish the procedure?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:27:39.074007",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "汇总英文手册_19",
+        "电钻手册_39",
+        "吹风机手册_19",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "汇总英文手册_11",
+        "吹风机手册_20",
+        "汇总英文手册_7",
+        "汇总英文手册_12",
+        "相机手册_5",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"When connecting the fax, hwo can I properly finish the procedure?\"",
+      "timestamp": "2026-05-04T16:04:42.930718",
+      "sub_queries": [
+        "\"When connecting the fax, hwo can I properly finish the procedure?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于传真机连接的正确操作流程，目前资料库中暂未找到具体说明。以下是基于现有资料的有限建议：\n\n**操作指引类问题处理**\n1. **操作步骤**\n   - 根据汇总英文手册.txt第13页提到的\"Product Safety Guide\"，建议先阅读产品附带的安全指南，确保遵循所有标记警告 [来源: 汇总英文手册.txt 第13页]。\n   - 若设备包含电池组件，需参考类似相机手册.txt第17页的电池安装规范，确保电源连接正确 [来源: 相机手册.txt 第17页]。\n\n2. **延伸提醒**\n   - ⚠️ 特别注意：所有电气设备连接前必须断开电源，参照电钻手册.txt第16页的安全警告原则 [来源: 电钻手册.txt 第16页]。\n   - 💡 建议首次使用前检查所有配件完整性，如汇总英文手册.txt第13页提到的\"Item Check List\"所示 [来源: 汇总英文手册.txt 第13页]。\n\n由于传真机具体连接步骤的资料暂未找到，请联系品牌官方客服获取详细指导。如需其他设备操作帮助，可提供具体产品名称查询相关手册。",
+      "timestamp": "2026-05-04T16:04:42.930718",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_11",
+        "汇总英文手册_14",
+        "汇总英文手册_7",
+        "电钻手册_39",
+        "汇总英文手册_1",
+        "相机手册_5",
+        "吹风机手册_19",
+        "汇总英文手册_17",
+        "汇总英文手册_19",
+        "汇总英文手册_0",
+        "汇总英文手册_18",
+        "吹风机手册_20",
+        "汇总英文手册_6",
+        "汇总英文手册_12",
+        "汇总英文手册_2"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:45:57.249773"
+}

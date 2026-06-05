@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_348",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are basic steps to board my jetski with a passenger in deep water?\"",
+      "timestamp": "2026-05-03T20:48:12.136860",
+      "sub_queries": [
+        "\"What are basic steps to board my jetski with a passenger in deep water?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:48:12.136860",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_23",
+        "摩托艇手册_10",
+        "摩托艇手册_29",
+        "摩托艇手册_1",
+        "摩托艇手册_7",
+        "摩托艇手册_2",
+        "摩托艇手册_14",
+        "摩托艇手册_24",
+        "摩托艇手册_27",
+        "汇总英文手册_4",
+        "摩托艇手册_28",
+        "摩托艇手册_22",
+        "摩托艇手册_15"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are basic steps to board my jetski with a passenger in deep water?\"",
+      "timestamp": "2026-05-04T12:29:49.521521",
+      "sub_queries": [
+        "\"What are basic steps to board my jetski with a passenger in deep water?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:29:49.521521",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_10",
+        "摩托艇手册_15",
+        "摩托艇手册_27",
+        "摩托艇手册_23",
+        "摩托艇手册_29",
+        "汇总英文手册_4",
+        "摩托艇手册_1",
+        "摩托艇手册_14",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_2",
+        "摩托艇手册_22",
+        "摩托艇手册_7",
+        "摩托艇手册_24",
+        "摩托艇手册_28"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are basic steps to board my jetski with a passenger in deep water?\"",
+      "timestamp": "2026-05-04T16:15:45.585074",
+      "sub_queries": [
+        "\"What are basic steps to board my jetski with a passenger in deep water?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**操作指引类**  \n**1. 操作步骤**  \n**1.1 驾驶者先行登艇**  \n- 游至摩托艇尾部，双手抓住登艇平台及扶手，单手支撑身体呈跪姿，再移动至座位跨坐。  \n- 将熄火绳系在左手腕，并确保卡扣牢固连接熄火开关。  \n- 双手紧握车把，双脚置于脚坑底板以保持平衡。  \n📌 **图示** 📷[img_0022.png] [来源:摩托艇手册.txt 第11页]  \n\n**1.2 乘客依次登艇**  \n- 乘客模仿驾驶者动作，从艇尾游至平台，按相同步骤跨坐座位。  \n- 多名乘客需按顺序登艇，确保每人双脚固定在脚坑，双手紧握前方乘客或扶手。  \n- 驾驶者需全程观察乘客就座状态，确认安全后再启动。  \n📌 **图示** 📷[img_0023.png] [来源:摩托艇手册.txt 第11页]  \n\n**1.3 启动前安全检查**  \n- 确认所有人员系好熄火绳，熄火开关卡扣正确安装。  \n- 启动发动机前环顾四周，缓慢加速离开，避免急加速导致失衡。  \n📌 **图示** 📷[img_0024.png] [来源:摩托艇手册.txt 第11页]  \n\n**2. 延伸提醒**  \n⚠️ **安全警告**  \n- **总载重限制**：驾驶者与乘客总重量不得超过220千克（485磅），否则可能影响平衡或损坏设备 [来源:摩托艇手册.txt 第11页]。  \n- **熄火绳必须佩戴**：未系熄火绳可能导致突发熄火，引发危险。  \n\n💡 **操作建议**  \n- **分阶段练习**：首次登艇应在近岸浅水区（水深至少齐胸）进行，熟练后再转至深水区。  \n- **平衡训练**：登艇后可先关闭发动机，练习静止状态下的身体平衡，避免因晃动导致落水。  \n\n**注**：所有步骤均基于《摩托艇手册》第11页内容，未提及的细节（如恶劣天气操作）需参考完整手册。",
+      "timestamp": "2026-05-04T16:15:45.585074",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_27",
+        "摩托艇手册_10",
+        "摩托艇手册_23",
+        "摩托艇手册_22",
+        "摩托艇手册_29",
+        "摩托艇手册_24",
+        "摩托艇手册_15",
+        "摩托艇手册_7",
+        "摩托艇手册_28",
+        "汇总英文手册_4",
+        "摩托艇手册_14",
+        "摩托艇手册_2",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_1"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:48:07.793679"
+}

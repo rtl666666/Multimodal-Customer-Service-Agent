@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_362",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you unload a lawn mower?\"",
+      "timestamp": "2026-05-03T20:49:17.254174",
+      "sub_queries": [
+        "\"How can you unload a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:49:17.254174",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "洗碗机手册_28",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "电钻手册_42",
+        "蒸汽清洁机手册_6",
+        "发电机手册_12",
+        "洗碗机手册_27",
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_9",
+        "发电机手册_41",
+        "汇总英文手册_9",
+        "儿童电动摩托车手册_2",
+        "健身单车手册_9",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you unload a lawn mower?\"",
+      "timestamp": "2026-05-04T12:30:54.497972",
+      "sub_queries": [
+        "\"How can you unload a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:30:54.497972",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "发电机手册_12",
+        "蒸汽清洁机手册_8",
+        "洗碗机手册_28",
+        "儿童电动摩托车手册_2",
+        "发电机手册_41",
+        "电钻手册_42",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_9",
+        "汇总英文手册_2",
+        "洗碗机手册_27",
+        "汇总英文手册_10",
+        "蒸汽清洁机手册_6",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "健身单车手册_9"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you unload a lawn mower?\"",
+      "timestamp": "2026-05-04T16:20:33.159989",
+      "sub_queries": [
+        "\"How can you unload a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n根据现有资料，关于“卸载割草机（unload a lawn mower）”的具体步骤暂未找到明确指引。所有检索到的文本资料涉及蒸汽清洁机、洗碗机、发电机等设备的操作说明，但未包含割草机的卸载流程。  \n\n**2. 延伸提醒**  \n⚠️ 若需操作割草机，请参考以下通用安全建议：  \n- 发电机手册提到“存放时必须保持直立”[来源: 发电机手册.txt 第8页]，若割草机涉及类似部件，需注意存放姿势。  \n- 电钻手册强调“拆卸电池时需按下释放按钮平稳取出”[来源: 电钻手册.txt 第16页]，若割草机有电池组件，可参考类似操作逻辑。  \n\n建议联系割草机制造商或查阅其专用手册获取准确指导。",
+      "timestamp": "2026-05-04T16:20:33.159989",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_2",
+        "汇总英文手册_14",
+        "发电机手册_12",
+        "电钻手册_42",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_6",
+        "发电机手册_41",
+        "汇总英文手册_9",
+        "健身单车手册_9",
+        "洗碗机手册_28",
+        "蒸汽清洁机手册_9",
+        "蒸汽清洁机手册_8",
+        "洗碗机手册_27",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_10"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:49:12.930831"
+}

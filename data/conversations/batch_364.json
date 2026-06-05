@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_364",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you remove the filters of a lawn mower?\"",
+      "timestamp": "2026-05-03T20:49:26.457392",
+      "sub_queries": [
+        "\"How can you remove the filters of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:49:26.457392",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_31",
+        "空气净化器手册_13",
+        "蒸汽清洁机手册_8",
+        "空调手册_33",
+        "洗碗机手册_45",
+        "空调手册_32",
+        "空气净化器手册_3",
+        "洗碗机手册_47",
+        "空气净化器手册_4",
+        "洗碗机手册_46",
+        "空气净化器手册_12",
+        "蒸汽清洁机手册_14",
+        "发电机手册_35",
+        "蒸汽清洁机手册_12",
+        "空调手册_30"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you remove the filters of a lawn mower?\"",
+      "timestamp": "2026-05-04T12:31:03.660164",
+      "sub_queries": [
+        "\"How can you remove the filters of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:31:03.660164",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_8",
+        "空气净化器手册_4",
+        "洗碗机手册_46",
+        "空调手册_32",
+        "空调手册_31",
+        "发电机手册_35",
+        "空气净化器手册_12",
+        "洗碗机手册_45",
+        "蒸汽清洁机手册_14",
+        "空调手册_30",
+        "空气净化器手册_3",
+        "洗碗机手册_47",
+        "蒸汽清洁机手册_12",
+        "空气净化器手册_13",
+        "空调手册_33"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you remove the filters of a lawn mower?\"",
+      "timestamp": "2026-05-04T16:21:14.875821",
+      "sub_queries": [
+        "\"How can you remove the filters of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于割草机滤芯的拆卸方法，目前提供的资料中暂未找到相关产品信息。以下是基于现有资料的说明：\n\n**1. 当前资料限制**  \n根据空调、空气净化器、洗碗机及发电机手册内容，均未涉及割草机滤芯的拆卸步骤。发电机手册第8页虽提及消音器滤网拆卸（见步骤4），但该操作专用于发电机维护，与割草机无直接关联。\n\n**2. 建议操作路径**  \n- 若需处理类似空气滤清器，请参考发电机滤网拆卸步骤（仅供参考，非割草机专用）：  \n  1. 取下设备盖板 📷[img_0110.png] [来源: 发电机手册.txt 第8页]  \n  2. 拆下消音器滤网并清除积碳 [来源同上]  \n- **⚠️ 注意**：此步骤可能不适用于割草机，强行操作可能导致设备损坏。\n\n**3. 后续建议**  \n请联系割草机制造商或查阅其官方手册获取准确指引。若需其他设备（如空调/洗碗机）的滤网清洁方法，可提供具体产品名称进一步协助。",
+      "timestamp": "2026-05-04T16:21:14.875821",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "洗碗机手册_47",
+        "空气净化器手册_12",
+        "空调手册_33",
+        "蒸汽清洁机手册_14",
+        "空调手册_30",
+        "洗碗机手册_45",
+        "空调手册_31",
+        "发电机手册_35",
+        "蒸汽清洁机手册_12",
+        "空气净化器手册_13",
+        "空调手册_32",
+        "空气净化器手册_4",
+        "蒸汽清洁机手册_8",
+        "空气净化器手册_3",
+        "洗碗机手册_46"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:49:22.175858"
+}

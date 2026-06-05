@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_277",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do I check the boat's steering system when I'm driving it?\"",
+      "timestamp": "2026-05-03T20:43:23.732086",
+      "sub_queries": [
+        "\"How do I check the boat's steering system when I'm driving it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:43:23.732086",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_10",
+        "摩托艇手册_29",
+        "摩托艇手册_1",
+        "摩托艇手册_7",
+        "摩托艇手册_27",
+        "摩托艇手册_9",
+        "汇总英文手册_4",
+        "摩托艇手册_5",
+        "摩托艇手册_28",
+        "摩托艇手册_8",
+        "摩托艇手册_22",
+        "摩托艇手册_15"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I check the boat's steering system when I'm driving it?\"",
+      "timestamp": "2026-05-04T12:25:01.426855",
+      "sub_queries": [
+        "\"How do I check the boat's steering system when I'm driving it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:25:01.426855",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_10",
+        "摩托艇手册_15",
+        "摩托艇手册_27",
+        "摩托艇手册_1",
+        "摩托艇手册_29",
+        "汇总英文手册_4",
+        "摩托艇手册_4",
+        "摩托艇手册_16",
+        "摩托艇手册_9",
+        "汇总英文手册_5",
+        "摩托艇手册_5",
+        "摩托艇手册_22",
+        "摩托艇手册_7",
+        "摩托艇手册_8",
+        "摩托艇手册_28"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I check the boat's steering system when I'm driving it?\"",
+      "timestamp": "2026-05-04T15:52:13.432674",
+      "sub_queries": [
+        "\"How do I check the boat's steering system when I'm driving it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 如何在驾驶时检查摩托艇的转向系统**  \n在驾驶摩托艇时，需通过系统性操作确认转向系统的响应性与安全性，具体步骤如下：  \n\n---\n\n### **1. 操作步骤**  \n**1.1 驾驶前检查转向装置**  \n- 在陆地关闭发动机状态下，确认转向操控杆/手柄无松动或卡顿，并测试其全行程移动是否顺畅。  \n- 📷[img_0022.png] [来源: 摩托艇手册.txt 第11页]  \n\n**1.2 测试转向响应与油门联动**  \n- 加速至滑航速度后松开油门，观察艇体是否仅在拖曳速度（最低操控速度）下仍能通过转向手把调整方向。  \n- 📷[img_0023.png] [来源: 摩托艇手册.txt 第11页]  \n\n**1.3 确认油门与转向的协同性**  \n- 在不同速度下（如半滑航、滑航速度）重复转向操作，确保转向动作始终需要油门动力支持（松开油门可能导致转向失效）。  \n- 📷[img_0024.png] [来源: 摩托艇手册.txt 第11页]  \n\n**1.4 检查RiDE系统（如适用）**  \n- 对EX或EX Deluxe型号，测试左侧RiDE手柄是否能平稳切换倒挡、空挡及调整喷射推力方向，确保低速操控辅助功能正常。  \n- 📷[img_0025.png] [来源: 摩托艇手册.txt 第11页]  \n\n---\n\n### **2. 延伸提醒**  \n**⚠️ 安全警告**  \n- 避免急转弯或突然减速，此类操作可能让他人难以避让，且转向需依赖油门动力，松开油门可能导致失控。  \n- 保持与障碍物、其他船只及人员的安全距离，摩托艇无刹车装置，需提前预判。  \n\n**💡 日常维护建议**  \n- 定期检查转向系统部件（如连接杆、手柄）的紧固状态，防止因震动导致松动。  \n- 驾驶前务必阅读《用户/操作手册》，确认所有操控装置功能正常。  \n\n---\n\n**若以上步骤无法解决问题，建议联系售后技术支持。**",
+      "timestamp": "2026-05-04T15:52:13.432674",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_9",
+        "摩托艇手册_27",
+        "摩托艇手册_10",
+        "摩托艇手册_4",
+        "摩托艇手册_22",
+        "摩托艇手册_29",
+        "摩托艇手册_7",
+        "摩托艇手册_15",
+        "摩托艇手册_8",
+        "摩托艇手册_5",
+        "摩托艇手册_28",
+        "汇总英文手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_1"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:43:19.397810"
+}

@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_377",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set the onboard LED of a motherboard?\"",
+      "timestamp": "2026-05-03T20:50:26.828410",
+      "sub_queries": [
+        "\"How can you set the onboard LED of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:50:26.828410",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_11",
+        "VR头显手册_18",
+        "汇总英文手册_3",
+        "VR头显手册_19",
+        "汇总英文手册_17",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "VR头显手册_14",
+        "功能键盘手册_7",
+        "汇总英文手册_0",
+        "VR头显手册_15",
+        "蓝牙激光鼠标手册_7",
+        "功能键盘手册_6",
+        "汇总英文手册_18",
+        "汇总英文手册_8"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set the onboard LED of a motherboard?\"",
+      "timestamp": "2026-05-04T12:32:04.012520",
+      "sub_queries": [
+        "\"How can you set the onboard LED of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:32:04.012520",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "VR头显手册_18",
+        "汇总英文手册_8",
+        "蓝牙激光鼠标手册_7",
+        "汇总英文手册_18",
+        "功能键盘手册_7",
+        "汇总英文手册_3",
+        "VR头显手册_19",
+        "功能键盘手册_6",
+        "VR头显手册_15",
+        "汇总英文手册_0",
+        "汇总英文手册_11",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "VR头显手册_14",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set the onboard LED of a motherboard?\"",
+      "timestamp": "2026-05-04T16:27:04.657534",
+      "sub_queries": [
+        "\"How can you set the onboard LED of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n设置主板板载LED需通过键盘的灯光配置功能完成，具体步骤如下：  \n\n- **步骤1：切换预设灯光模式**  \n  按下键盘的 `FN键 + F1/F2/F3/F4`，可快速切换预设的4种灯光模式（如呼吸、波浪等）。  \n  📷[img_0133.png] [来源: 功能键盘手册.txt 第7页]  \n\n- **步骤2：自定义灯光设置**  \n  通过 **CAM软件** 进入键盘/灯光设置界面，逐键调整LED颜色及效果，并将配置保存至板载的1-4号配置文件中。  \n  📷[img_0134.png] [来源: 功能键盘手册.txt 第7页]  \n\n- **步骤3：应用自定义配置**  \n  保存后，再次使用 `FN键 + 对应F键` 即可调用自定义灯光模式。  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：建议先恢复默认设置再尝试自定义，避免配置冲突。  \n- ⚠️ **注意事项**：修改灯光设置需依赖CAM软件，且配置文件仅存储于键盘板载内存，更换设备时需重新设置。  \n\n**说明**：当前资料仅提供键盘板载LED的设置方法，未找到主板本身的LED配置指引。若需主板特定功能，请联系售后确认型号支持情况。",
+      "timestamp": "2026-05-04T16:27:04.657534",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "VR头显手册_15",
+        "功能键盘手册_7",
+        "汇总英文手册_11",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "VR头显手册_14",
+        "功能键盘手册_6",
+        "VR头显手册_18",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_3",
+        "蓝牙激光鼠标手册_7",
+        "汇总英文手册_18",
+        "VR头显手册_19"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:50:22.484249"
+}

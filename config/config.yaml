@@ -1,0 +1,15 @@
+data:
+  raw_dir: "data/raw"
+  manuals_dir: "data/raw/manuals"      # txt 说明书目录
+  images_dir: "data/raw/images"        # 插图目录
+  processed_dir: "data/processed"
+  processed_images_dir: "data/processed/images"
+  chunks_file: "data/processed/chunks.jsonl"
+  images_meta_file: "data/processed/images_meta.jsonl"
+
+chunking:
+  chunk_size: 400
+  chunk_overlap: 50
+
+logging:
+  level: INFO

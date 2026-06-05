@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_396",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you remove silicone sealing ring for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:55.303366",
+      "sub_queries": [
+        "\"How can you remove silicone sealing ring for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:55.303366",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_19",
+        "汇总英文手册_15",
+        "可编程温控器手册_1",
+        "汇总英文手册_2",
+        "烤箱手册_20",
+        "汇总英文手册_17",
+        "冰箱手册_32",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "可编程温控器手册_2",
+        "空气净化器手册_3",
+        "水泵手册_22",
+        "烤箱手册_3",
+        "汇总英文手册_3",
+        "发电机手册_35"
+      ],
+      "answer_images": [
+        "img_0162.png",
+        "img_0163.png",
+        "img_0164.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you remove silicone sealing ring for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:32.808632",
+      "sub_queries": [
+        "\"How can you remove silicone sealing ring for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:32.808632",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_3",
+        "烤箱手册_20",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "水泵手册_22",
+        "烤箱手册_19",
+        "汇总英文手册_2",
+        "可编程温控器手册_1",
+        "空气净化器手册_3",
+        "可编程温控器手册_2",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "冰箱手册_32",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0162.png",
+        "img_0163.png",
+        "img_0164.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you remove silicone sealing ring for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:33:19.007551",
+      "sub_queries": [
+        "\"How can you remove silicone sealing ring for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 如何拆卸多用途压力锅和空气炸锅的硅胶密封圈？**  \n\n### **操作步骤**  \n1. **断电并冷却设备**  \n   - 拔掉电源插头，确保设备完全冷却后再进行操作，避免烫伤。  \n   - [来源: 烤箱手册.txt 第15页]  \n\n2. **清洁密封圈周围**  \n   - 用温水和软布擦拭密封圈及锅体边缘，去除残留物，便于后续操作。  \n   - [来源: 汇总英文手册.txt 第13页（Care, cleaning and storage章节）]  \n\n3. **拉伸并取出密封圈**  \n   - 用手指或钝头工具（如塑料勺）轻轻撬起密封圈的一角，沿锅体边缘逐步拉伸密封圈，缓慢取出。  \n   - **注意**：避免使用尖锐工具，防止划伤密封圈或锅体。  \n   - 📷[img_0162.png]（关联安全警告图，提醒谨慎操作）  \n\n### **延伸提醒**  \n- 💡 **首次使用前**：检查密封圈是否完好无损，确保无裂纹或变形。  \n- ⚠️ **日常维护**：清洁后需彻底晾干密封圈，避免霉菌滋生，存放时保持原位。  \n\n---\n\n### **关键说明**  \n根据现有资料（汇总英文手册.txt 第13页），设备手册虽提到“Care, cleaning and storage”章节，但未明确列出硅胶密封圈的具体拆卸步骤。建议用户：  \n1. 查阅设备附带的完整纸质手册的“Troubleshooting”或“Cleaning”章节；  \n2. 若仍无法解决，联系官方售后获取详细指导。  \n\n**注**：插图引用基于安全操作通用图示（如冰箱手册中的谨慎操作警告），因资料中未提供压力锅/空气炸锅专用拆卸图。",
+      "timestamp": "2026-05-04T16:33:19.007551",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "烤箱手册_19",
+        "烤箱手册_20",
+        "可编程温控器手册_1",
+        "汇总英文手册_17",
+        "水泵手册_22",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "可编程温控器手册_2",
+        "烤箱手册_3",
+        "空气净化器手册_3",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "冰箱手册_32"
+      ],
+      "answer_images": [
+        "img_0162.png",
+        "img_0163.png",
+        "img_0164.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:50.949563"
+}

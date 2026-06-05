@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_418",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is a V-BeltHolder?\"",
+      "timestamp": "2026-05-03T20:53:37.887667",
+      "sub_queries": [
+        "\"What is a V-BeltHolder?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:53:37.887667",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_5",
+        "VR头显手册_7",
+        "汇总英文手册_10",
+        "VR头显手册_9",
+        "VR头显手册_16",
+        "VR头显手册_19",
+        "汇总英文手册_12",
+        "汇总英文手册_13",
+        "VR头显手册_1",
+        "VR头显手册_11",
+        "汇总英文手册_7",
+        "健身追踪器手册_5",
+        "VR头显手册_8",
+        "VR头显手册_20",
+        "汇总英文手册_8"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is a V-BeltHolder?\"",
+      "timestamp": "2026-05-04T12:35:15.113510",
+      "sub_queries": [
+        "\"What is a V-BeltHolder?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:35:15.113510",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "VR头显手册_20",
+        "VR头显手册_8",
+        "VR头显手册_19",
+        "汇总英文手册_13",
+        "VR头显手册_9",
+        "VR头显手册_7",
+        "汇总英文手册_7",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "健身追踪器手册_5",
+        "VR头显手册_16",
+        "汇总英文手册_12",
+        "VR头显手册_1",
+        "VR头显手册_11"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is a V-BeltHolder?\"",
+      "timestamp": "2026-05-04T16:40:33.583296",
+      "sub_queries": [
+        "\"What is a V-BeltHolder?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，关于\"V-BeltHolder\"的信息暂未找到。以下是基于现有资料的说明：\n\n**1. 问题解答**  \nV-BeltHolder的具体定义和用途在当前可检索的资料中未明确提及。现有文档主要涉及VR头显、健身追踪器及摩托艇等设备的使用说明，未包含与机械传动部件相关的V型带固定装置描述。\n\n**2. 可能关联信息**  \n若该术语与以下设备相关，请提供更多上下文：  \n- 摩托艇（2005 WaveRunner手册提及发动机编号，可能涉及传动系统）  \n- 真空设备（汇总手册第13页提及真空装置，但未涉及皮带组件）  \n\n**3. 后续建议**  \n请确认术语拼写或提供更多产品背景信息，以便进一步定位相关资料。如涉及机械传动部件，建议参考发动机或工业设备专用手册。  \n\n[来源: 所有检索资料均未匹配该关键词]",
+      "timestamp": "2026-05-04T16:40:33.583296",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "VR头显手册_1",
+        "汇总英文手册_7",
+        "VR头显手册_7",
+        "VR头显手册_9",
+        "VR头显手册_19",
+        "VR头显手册_8",
+        "VR头显手册_16",
+        "健身追踪器手册_5",
+        "VR头显手册_11",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "VR头显手册_20",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:53:33.630822"
+}

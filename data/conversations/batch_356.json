@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_356",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you know about the current status with different LED indicator behavior on a landline?\"",
+      "timestamp": "2026-05-03T20:48:49.347472",
+      "sub_queries": [
+        "\"How can you know about the current status with different LED indicator behavior on a landline?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:48:49.347472",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_12",
+        "汇总英文手册_11",
+        "健身追踪器手册_15",
+        "蓝牙激光鼠标手册_10",
+        "健身追踪器手册_42",
+        "汇总英文手册_6",
+        "汇总英文手册_13",
+        "汇总英文手册_7",
+        "空调手册_16",
+        "健身追踪器手册_16",
+        "汇总英文手册_14",
+        "健身追踪器手册_36",
+        "汇总英文手册_3",
+        "汇总英文手册_8",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0158.png",
+        "img_0159.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you know about the current status with different LED indicator behavior on a landline?\"",
+      "timestamp": "2026-05-04T12:30:26.713741",
+      "sub_queries": [
+        "\"How can you know about the current status with different LED indicator behavior on a landline?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:30:26.713741",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "空调手册_16",
+        "健身追踪器手册_16",
+        "汇总英文手册_6",
+        "蓝牙激光鼠标手册_10",
+        "健身追踪器手册_36",
+        "汇总英文手册_3",
+        "健身追踪器手册_12",
+        "健身追踪器手册_15",
+        "汇总英文手册_11",
+        "汇总英文手册_13",
+        "健身追踪器手册_42",
+        "汇总英文手册_7",
+        "汇总英文手册_14",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0158.png",
+        "img_0159.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you know about the current status with different LED indicator behavior on a landline?\"",
+      "timestamp": "2026-05-04T16:18:55.343382",
+      "sub_queries": [
+        "\"How can you know about the current status with different LED indicator behavior on a landline?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，关于座机（landline）的LED指示灯行为与当前状态的关联信息**暂未找到**。以下是基于现有资料的说明：\n\n---\n\n### **故障排查类（座机LED指示灯状态）**\n#### **1. 可能原因**\n- **资料缺失**：所有检索到的文本资料（空调、健身追踪器、蓝牙鼠标、耳机、电视等）均未涉及座机LED指示灯的行为说明。  \n  [来源：汇总英文手册.txt 第13页等，未明确提及]\n\n#### **2. 排查步骤**\n- **无具体步骤**：由于资料中缺乏座机相关LED指示灯的描述，无法提供针对性排查流程。  \n  [来源：资料中未找到对应内容]\n\n#### **3. 解决方案**\n- **建议联系售后**：若需了解座机LED指示灯的具体含义，请直接联系设备制造商或查阅完整版座机用户手册。  \n  [来源：资料限制]\n\n---\n\n### **补充说明**\n若您提到的“landline”实际指其他设备（如耳机、摄像头等），请进一步说明。当前资料仅覆盖以下设备的LED指示灯信息：  \n- **蓝牙鼠标**：红/白/绿图标对应接收器状态（见资料4）。  \n- **无线耳机**：电池电量LED指示（见汇总英文手册.txt 第13页资料2）。  \n但均与座机无关。",
+      "timestamp": "2026-05-04T16:18:55.343382",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_11",
+        "汇总英文手册_14",
+        "空调手册_16",
+        "汇总英文手册_8",
+        "汇总英文手册_7",
+        "汇总英文手册_19",
+        "健身追踪器手册_36",
+        "汇总英文手册_3",
+        "蓝牙激光鼠标手册_10",
+        "汇总英文手册_13",
+        "健身追踪器手册_15",
+        "健身追踪器手册_16",
+        "汇总英文手册_6",
+        "健身追踪器手册_42",
+        "健身追踪器手册_12"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0158.png",
+        "img_0159.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:48:45.035668"
+}

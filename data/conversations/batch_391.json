@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_391",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set steam release valve for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:31.954298",
+      "sub_queries": [
+        "\"How can you set steam release valve for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:31.954298",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_12",
+        "汇总英文手册_17",
+        "健身单车手册_5",
+        "汇总英文手册_1",
+        "可编程温控器手册_14",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "汇总英文手册_0",
+        "水泵手册_22",
+        "汇总英文手册_3",
+        "汇总英文手册_18",
+        "发电机手册_35"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0169.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set steam release valve for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:09.532604",
+      "sub_queries": [
+        "\"How can you set steam release valve for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:09.532604",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_18",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "水泵手册_22",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "可编程温控器手册_14",
+        "汇总英文手册_10",
+        "健身单车手册_5",
+        "汇总英文手册_12",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0169.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set steam release valve for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:31:30.382076",
+      "sub_queries": [
+        "\"How can you set steam release valve for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**设置蒸汽释放阀的步骤（仅针对压力锅部分）**  \n1. **确认压力释放模式**  \n   根据《汇总英文手册.txt》第13页目录指引，压力释放相关操作位于第14页，但具体步骤未在当前资料片段中完整呈现。建议参考设备手册\"Releasing pressure\"章节，选择自然压力释放（待压力自行下降）或快速释放（手动操作阀门）。  \n   📷[暂无关联插图] [来源: 汇总英文手册.txt 第13页]  \n\n2. **操作前的安全检查**  \n   确保蒸汽释放阀未被食物残渣堵塞，保持阀体清洁通畅。  \n   📷[暂无关联插图] [来源: 同上]  \n\n**关于空气炸锅部分**  \n空气炸锅通常不配备蒸汽释放阀，该功能属于压力烹饪模块。若设备为二合一机型，仅需按上述步骤操作压力锅组件。  \n\n**2. 延伸提醒**  \n⚠️ **重要警告**  \n- 压力释放前请勿强行开盖，高温蒸汽可能导致烫伤 [来源: 同上]。  \n- 若蒸汽阀无法正常运作，立即停止使用并联系售后（资料未提供自行维修步骤）。  \n\n💡 **补充说明**  \n当前资料未包含蒸汽阀的具体物理操作图示及详细步骤，建议参考设备完整手册第14页或联系官方客服获取可视化指导。  \n\n---  \n**跨产品对比说明**  \n空气炸锅与压力锅的蒸汽释放机制无关联，此处仅针对压力锅部分解答。",
+      "timestamp": "2026-05-04T16:31:30.382076",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_5",
+        "汇总英文手册_16",
+        "可编程温控器手册_14",
+        "汇总英文手册_1",
+        "汇总英文手册_17",
+        "水泵手册_22",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "汇总英文手册_0",
+        "汇总英文手册_12",
+        "汇总英文手册_18",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "汇总英文手册_10"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0169.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:27.661351"
+}

@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_330",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"I've noticed that there are two different kinds of filler caps on the jetski. How to remove them?\"",
+      "timestamp": "2026-05-03T20:47:30.280472",
+      "sub_queries": [
+        "\"I've noticed that there are two different kinds of filler caps on the jetski. How to remove them?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:30.280472",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "汇总英文手册_5",
+        "VR头显手册_22",
+        "汇总英文手册_1",
+        "水泵手册_12",
+        "汇总英文手册_4",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_16",
+        "汇总英文手册_0",
+        "电钻手册_14",
+        "水泵手册_22",
+        "水泵手册_17",
+        "发电机手册_34",
+        "汇总英文手册_3",
+        "VR头显手册_20"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I've noticed that there are two different kinds of filler caps on the jetski. How to remove them?\"",
+      "timestamp": "2026-05-04T12:29:07.635283",
+      "sub_queries": [
+        "\"I've noticed that there are two different kinds of filler caps on the jetski. How to remove them?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:29:07.635283",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "发电机手册_34",
+        "VR头显手册_20",
+        "电钻手册_14",
+        "汇总英文手册_3",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_4",
+        "汇总英文手册_16",
+        "水泵手册_22",
+        "汇总英文手册_0",
+        "VR头显手册_22",
+        "汇总英文手册_5",
+        "汇总英文手册_15",
+        "水泵手册_12",
+        "汇总英文手册_1",
+        "水泵手册_17"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I've noticed that there are two different kinds of filler caps on the jetski. How to remove them?\"",
+      "timestamp": "2026-05-04T16:12:44.830065",
+      "sub_queries": [
+        "\"I've noticed that there are two different kinds of filler caps on the jetski. How to remove them?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于摩托艇两种填充盖的拆卸方法，根据现有资料暂未找到具体操作说明。以下是基于资料的整理和建议：\n\n**1. 当前资料限制**  \n目前提供的手册中仅包含水泵、电钻、VR头显等设备的维护说明，未发现针对摩托艇（Jetski）两种填充盖（如油箱盖、冷却液加注口盖）的拆卸步骤或图示 [来源: 汇总英文手册.txt 第13页]。\n\n**2. 推荐解决方案**  \n- **联系授权经销商**：建议直接咨询雅马哈（WaveRunner品牌所属公司）授权服务点，提供具体型号以获取官方拆卸指导。  \n- **安全提示**：若自行操作，请先关闭发动机并断开电源/燃料供应，避免误触危险部件 ⚠️ [来源: 水泵手册.txt 第12页]。\n\n**3. 相关通用原则**  \n若需参考类似设备的操作逻辑：  \n- **常规盖体拆卸**：可能需使用螺丝刀或专用工具松开固定螺钉，部分盖体设计支持直接旋转拔出（参考VR头显耳塞取下方式） [来源: VR头显手册.txt 第1页]。  \n- **化学清洁注意**：若涉及清洁残留物，禁止使用溶剂或化学药剂，仅可用干布擦拭 [来源: VR头显手册.txt 第1页]。\n\n请务必以官方手册或专业人员指导为准，避免因操作不当引发安全隐患。",
+      "timestamp": "2026-05-04T16:12:44.830065",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "汇总英文手册_1",
+        "水泵手册_17",
+        "水泵手册_12",
+        "水泵手册_22",
+        "汇总英文手册_0",
+        "汇总英文手册_3",
+        "VR头显手册_22",
+        "发电机手册_34",
+        "电钻手册_14",
+        "汇总英文手册_4",
+        "VR头显手册_20",
+        "汇总英文手册_15",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:47:25.910283"
+}

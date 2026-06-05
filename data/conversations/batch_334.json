@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_334",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What do fuel meter and hour meter on my jetski do?\"",
+      "timestamp": "2026-05-03T20:47:48.892089",
+      "sub_queries": [
+        "\"What do fuel meter and hour meter on my jetski do?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:48.892089",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_12",
+        "健身单车手册_40",
+        "汇总英文手册_5",
+        "健身单车手册_46",
+        "健身追踪器手册_42",
+        "水泵手册_12",
+        "汇总英文手册_4",
+        "健身追踪器手册_29",
+        "健身追踪器手册_3",
+        "健身单车手册_15",
+        "健身单车手册_41",
+        "健身追踪器手册_30",
+        "健身单车手册_16",
+        "汇总英文手册_3",
+        "健身追踪器手册_41"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0158.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do fuel meter and hour meter on my jetski do?\"",
+      "timestamp": "2026-05-04T12:29:26.345816",
+      "sub_queries": [
+        "\"What do fuel meter and hour meter on my jetski do?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:29:26.345816",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_3",
+        "健身追踪器手册_30",
+        "汇总英文手册_3",
+        "汇总英文手册_4",
+        "健身追踪器手册_12",
+        "健身单车手册_16",
+        "健身单车手册_41",
+        "健身单车手册_46",
+        "健身追踪器手册_42",
+        "健身追踪器手册_41",
+        "汇总英文手册_5",
+        "健身单车手册_15",
+        "健身单车手册_40",
+        "水泵手册_12",
+        "健身追踪器手册_29"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0158.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do fuel meter and hour meter on my jetski do?\"",
+      "timestamp": "2026-05-04T16:13:57.981391",
+      "sub_queries": [
+        "\"What do fuel meter and hour meter on my jetski do?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**摩托艇的燃油表和小时表功能如下：**  \n\n### 1. 燃油表（Fuel Meter）  \n- **作用**：显示摩托艇燃油箱内的剩余燃油量，帮助用户了解当前油量是否充足，避免航行中因燃油耗尽而发生危险。  \n- **来源**：根据“汇总英文手册.txt”第13页提到的摩托艇操作手册框架，燃油表属于常规仪表功能，但具体说明暂未在资料中找到详细描述。  \n\n### 2. 小时表（Hour Meter）  \n- **作用**：记录摩托艇发动机的累计运行时间，用于跟踪使用频率和计划保养周期，确保按时进行维护以延长设备寿命。  \n- **来源**：同上，小时表作为发动机监控功能被提及，但具体操作细节未在现有资料中展开。  \n\n### 3. 注意事项  \n⚠️ **建议**：  \n- 若需详细操作或维护指引，请参考完整版《Owner’s/Operator’s Manual》（见资料来源中的摩托艇手册条目）。  \n- 如仪表显示异常或无法读取数据，建议联系授权经销商或售后支持。  \n\n**说明**：当前提供的资料中未包含摩托艇燃油表和小时表的具体技术参数或使用步骤，以上信息基于手册目录及通用功能推断，无法提供进一步细节。",
+      "timestamp": "2026-05-04T16:13:57.981391",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_16",
+        "健身单车手册_15",
+        "健身单车手册_40",
+        "健身单车手册_46",
+        "水泵手册_12",
+        "汇总英文手册_3",
+        "健身追踪器手册_41",
+        "健身追踪器手册_30",
+        "健身追踪器手册_3",
+        "汇总英文手册_4",
+        "健身单车手册_41",
+        "健身追踪器手册_42",
+        "健身追踪器手册_12",
+        "健身追踪器手册_29",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0158.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:47:44.579071"
+}

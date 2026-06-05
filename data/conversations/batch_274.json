@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_274",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"In the boat's steering position, what does the factory reset screen show?\"",
+      "timestamp": "2026-05-03T20:43:09.723937",
+      "sub_queries": [
+        "\"In the boat's steering position, what does the factory reset screen show?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:43:09.723937",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "水泵手册_23",
+        "汇总英文手册_10",
+        "摩托艇手册_23",
+        "摩托艇手册_24",
+        "摩托艇手册_25",
+        "汇总英文手册_4",
+        "摩托艇手册_9",
+        "摩托艇手册_5",
+        "汇总英文手册_3",
+        "摩托艇手册_22",
+        "摩托艇手册_15",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"In the boat's steering position, what does the factory reset screen show?\"",
+      "timestamp": "2026-05-04T12:24:47.580184",
+      "sub_queries": [
+        "\"In the boat's steering position, what does the factory reset screen show?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:24:47.580184",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_23",
+        "水泵手册_23",
+        "摩托艇手册_15",
+        "汇总英文手册_3",
+        "汇总英文手册_4",
+        "摩托艇手册_4",
+        "摩托艇手册_16",
+        "摩托艇手册_25",
+        "摩托艇手册_9",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_5",
+        "摩托艇手册_22",
+        "汇总英文手册_14",
+        "摩托艇手册_24"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"In the boat's steering position, what does the factory reset screen show?\"",
+      "timestamp": "2026-05-04T15:51:14.209927",
+      "sub_queries": [
+        "\"In the boat's steering position, what does the factory reset screen show?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，摩托艇手册中未提及\"factory reset screen（工厂重置屏幕）\"相关内容。以下是详细说明：\n\n**1. 信息确认**  \n摩托艇操作界面主要由物理操控装置（如油门手柄、RiDE系统手柄）和警示标识组成，未配备电子显示屏。手册第11页详细描述了转向操作逻辑、RiDE系统功能及安全规范，但均未涉及屏幕显示相关内容。\n\n**2. 关联信息补充**  \n根据摩托艇操控原理：  \n- 转向完全依赖车把角度与油门配合 [来源: 摩托艇手册.txt 第11页]  \n- RiDE系统仅提供推力方向控制，无电子重置功能 [来源: 摩托艇手册.txt 第11页]  \n- 所有操作提示通过物理训练步骤和警示标识呈现 📷[img_0022.png] [来源: 摩托艇手册.txt 第11页]\n\n**3. 后续建议**  \n若设备存在显示屏相关功能，请检查：  \n- 《用户/操作手册》中\"Machine Identification\"章节（第13页）  \n- 联系售后确认是否为特定型号附加功能 [来源: 汇总英文手册.txt 第13页]\n\n注：提供的资料未包含与\"factory reset screen\"相关的技术说明或操作指引。",
+      "timestamp": "2026-05-04T15:51:14.209927",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_9",
+        "摩托艇手册_25",
+        "汇总英文手册_14",
+        "摩托艇手册_4",
+        "水泵手册_23",
+        "摩托艇手册_23",
+        "摩托艇手册_22",
+        "汇总英文手册_10",
+        "摩托艇手册_24",
+        "摩托艇手册_15",
+        "汇总英文手册_3",
+        "摩托艇手册_5",
+        "汇总英文手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:43:05.403370"
+}

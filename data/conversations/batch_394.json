@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_394",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you Install the condensation collector for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:45.950387",
+      "sub_queries": [
+        "\"How can you Install the condensation collector for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:45.950387",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "空气净化器手册_2",
+        "可编程温控器手册_4",
+        "汇总英文手册_2",
+        "汇总英文手册_13",
+        "健身单车手册_5",
+        "汇总英文手册_17",
+        "蒸汽清洁机手册_10",
+        "健身单车手册_4",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "可编程温控器手册_5",
+        "汇总英文手册_3",
+        "空气净化器手册_1",
+        "发电机手册_35"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0169.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you Install the condensation collector for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:23.546081",
+      "sub_queries": [
+        "\"How can you Install the condensation collector for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:23.546081",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_4",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "蒸汽清洁机手册_10",
+        "空气净化器手册_1",
+        "汇总英文手册_13",
+        "汇总英文手册_2",
+        "空气净化器手册_2",
+        "可编程温控器手册_5",
+        "健身单车手册_5",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "可编程温控器手册_4",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0169.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you Install the condensation collector for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:32:29.898072",
+      "sub_queries": [
+        "\"How can you Install the condensation collector for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n目前暂未找到关于\"multi-use pressure cooker and air fryer\"安装冷凝水收集器的明确操作指引。根据检索到的汇总英文手册.txt第13页内容，该设备的《Care, cleaning and storage》章节未提及冷凝水收集器的安装细节。  \n\n**2. 延伸提醒**  \n⚠️ 根据设备安全规范，若需进行任何内部组件安装，请严格遵循以下原则：  \n- 在首次使用前务必通读完整版用户手册（Full Manual）第8-12页的《Pressure cooking 101》和《Releasing pressure》章节 [来源: 汇总英文手册.txt 第13页]  \n- 所有维护操作前需断开电源，并按照《Before first use》章节要求进行安全检查 [来源: 汇总英文手册.txt 第13页]  \n\n注：因当前资料库中未包含该设备的冷凝水收集器安装说明，建议直接联系官方客服获取最新版安装指南。",
+      "timestamp": "2026-05-04T16:32:29.898072",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_5",
+        "汇总英文手册_16",
+        "空气净化器手册_2",
+        "空气净化器手册_1",
+        "汇总英文手册_17",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "可编程温控器手册_5",
+        "蒸汽清洁机手册_10",
+        "汇总英文手册_13",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "可编程温控器手册_4",
+        "健身单车手册_4"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0169.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:41.607893"
+}

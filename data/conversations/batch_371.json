@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_371",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you clean the grease filter of a over-the-range microwave?\"",
+      "timestamp": "2026-05-03T20:49:58.893275",
+      "sub_queries": [
+        "\"How can you clean the grease filter of a over-the-range microwave?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:49:58.893275",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_19",
+        "汇总英文手册_2",
+        "汇总英文手册_17",
+        "空调手册_31",
+        "空气净化器手册_13",
+        "空调手册_33",
+        "水泵手册_16",
+        "汇总英文手册_9",
+        "洗碗机手册_45",
+        "空调手册_32",
+        "空气净化器手册_3",
+        "水泵手册_17",
+        "洗碗机手册_46",
+        "汇总英文手册_3",
+        "发电机手册_35"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you clean the grease filter of a over-the-range microwave?\"",
+      "timestamp": "2026-05-04T12:31:36.169073",
+      "sub_queries": [
+        "\"How can you clean the grease filter of a over-the-range microwave?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:31:36.169073",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_3",
+        "空调手册_32",
+        "空调手册_31",
+        "发电机手册_35",
+        "洗碗机手册_46",
+        "洗碗机手册_45",
+        "烤箱手册_19",
+        "汇总英文手册_2",
+        "空气净化器手册_3",
+        "水泵手册_16",
+        "汇总英文手册_9",
+        "空气净化器手册_13",
+        "空调手册_33",
+        "水泵手册_17",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you clean the grease filter of a over-the-range microwave?\"",
+      "timestamp": "2026-05-04T16:24:56.152271",
+      "sub_queries": [
+        "\"How can you clean the grease filter of a over-the-range microwave?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**清洁顶式微波炉的油网滤网方法如下：**  \n1. **断电并取下滤网**  \n   关闭电源并拔掉插头，打开前盖板或滤网盖，根据机型设计取出油网滤网。部分机型需先清洁空气滤网再取下目标滤网。  \n   📷[img_0001.png] [来源: 空调手册.txt 第19页]  \n\n2. **选择清洁方式**  \n   - 若滤网为普通油网：可用吸尘器清理表面油垢，或用温水加中性清洁剂浸泡后冲洗。  \n   - 若为特殊材质（如3M滤网）：仅能用吸尘器清理，**严禁水洗**，避免损坏结构。  \n   📷[img_0001.png] [来源: 空调手册.txt 第19页]  \n\n3. **彻底干燥后安装**  \n   将滤网置于阴凉处自然晾干，确保完全干燥后再装回原位，避免短路或霉菌滋生。  \n   📷[img_0001.png] [来源: 空调手册.txt 第19页]  \n\n**2. 延伸提醒**  \n⚠️ **注意事项**：  \n- 部分顶式微波炉的油网滤网可能与空调或空气净化器设计类似，但具体操作需以产品手册为准。  \n- 若滤网难以拆卸或清洁后效果不佳，建议联系官方售后，因资料中未明确提供顶式微波炉的专用清洁步骤 [来源: 汇总英文手册.txt 第13页]。  \n\n💡 **维护建议**：  \n- 每月至少清洁一次，避免油垢堆积影响排烟效果。  \n- 避免使用 abrasive（研磨性）清洁剂，以防滤网表面受损。",
+      "timestamp": "2026-05-04T16:24:56.152271",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_2",
+        "烤箱手册_19",
+        "空调手册_33",
+        "洗碗机手册_45",
+        "水泵手册_17",
+        "空调手册_31",
+        "汇总英文手册_17",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "发电机手册_35",
+        "水泵手册_16",
+        "空气净化器手册_13",
+        "洗碗机手册_46",
+        "空气净化器手册_3",
+        "空调手册_32"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:49:54.593876"
+}

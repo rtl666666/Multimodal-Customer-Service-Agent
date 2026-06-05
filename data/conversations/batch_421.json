@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_421",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the correct steps to turn using a snowmobile?\"",
+      "timestamp": "2026-05-03T20:53:51.794077",
+      "sub_queries": [
+        "\"What are the correct steps to turn using a snowmobile?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:53:51.794077",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_17",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_23",
+        "汇总英文手册_10",
+        "摩托艇手册_20",
+        "儿童电动摩托车手册_3",
+        "摩托艇手册_24",
+        "摩托艇手册_25",
+        "汇总英文手册_1",
+        "儿童电动摩托车手册_2",
+        "儿童电动摩托车手册_9",
+        "儿童电动摩托车手册_10",
+        "摩托艇手册_22",
+        "摩托艇手册_21"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the correct steps to turn using a snowmobile?\"",
+      "timestamp": "2026-05-04T12:35:29.033346",
+      "sub_queries": [
+        "\"What are the correct steps to turn using a snowmobile?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:35:29.033346",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_21",
+        "儿童电动摩托车手册_10",
+        "摩托艇手册_23",
+        "儿童电动摩托车手册_2",
+        "摩托艇手册_16",
+        "儿童电动摩托车手册_9",
+        "摩托艇手册_25",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_22",
+        "摩托艇手册_17",
+        "摩托艇手册_20",
+        "汇总英文手册_1",
+        "儿童电动摩托车手册_3",
+        "摩托艇手册_24"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the correct steps to turn using a snowmobile?\"",
+      "timestamp": "2026-05-04T16:41:25.470355",
+      "sub_queries": [
+        "\"What are the correct steps to turn using a snowmobile?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**正确操作雪地摩托转弯的步骤暂未在现有资料中找到完整说明。**\n\n---\n\n### **操作指引类（雪地摩托转弯步骤）**\n根据提供的资料，目前仅包含摩托艇（如WaveRunner）和儿童电动摩托车的操作指南，未发现与雪地摩托（snowmobile）直接相关的转向操作说明。以下是基于资料中可参考内容的整理及说明：\n\n---\n\n#### **1. 操作步骤**\n- **无雪地摩托专用步骤**：现有资料中所有提及转向的内容均针对摩托艇（如滑航速度转向、油门控制）或儿童电动摩托车（如切换方向需先停车），与雪地摩托的雪地环境、转向机制无直接关联。  \n  [来源：摩托艇手册.txt 第11页、儿童电动摩托车手册.txt 第5页]\n\n#### **2. 延伸提醒**\n- **⚠️ 安全风险**：摩托艇转向依赖油门和水面滑行特性（如侧滑控制），而雪地摩托需结合雪地摩擦力、重心转移等技巧，二者操作逻辑不同，不可直接类推。  \n  [来源：摩托艇手册.txt 第11页]\n- **💡 建议**：若需雪地摩托操作指导，请参考其专属用户手册或联系售后获取专业培训资料。  \n\n---\n\n### **注意事项**\n- **资料限制**：当前提供的资料仅涵盖摩托艇和儿童电动摩托车，雪地摩托相关内容暂未收录。  \n  [来源：汇总英文手册.txt 第13页]\n\n如需进一步帮助，请提供雪地摩托型号或联系官方售后渠道。",
+      "timestamp": "2026-05-04T16:41:25.470355",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_25",
+        "儿童电动摩托车手册_9",
+        "摩托艇手册_20",
+        "儿童电动摩托车手册_10",
+        "摩托艇手册_21",
+        "摩托艇手册_23",
+        "汇总英文手册_1",
+        "摩托艇手册_22",
+        "摩托艇手册_24",
+        "儿童电动摩托车手册_3",
+        "摩托艇手册_17",
+        "摩托艇手册_16",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:53:47.479921"
+}

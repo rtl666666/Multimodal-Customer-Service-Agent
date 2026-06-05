@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_398",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What do you know about steam release valve of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:52:04.607413",
+      "sub_queries": [
+        "\"What do you know about steam release valve of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:04.607413",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_12",
+        "汇总英文手册_15",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "汇总英文手册_12",
+        "汇总英文手册_17",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "水泵手册_22",
+        "汇总英文手册_3",
+        "空调手册_30",
+        "汇总英文手册_18",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about steam release valve of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:42.091067",
+      "sub_queries": [
+        "\"What do you know about steam release valve of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:42.091067",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "汇总英文手册_3",
+        "水泵手册_22",
+        "汇总英文手册_2",
+        "空调手册_30",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "汇总英文手册_12",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "空调手册_12",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about steam release valve of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:34:01.555156",
+      "sub_queries": [
+        "\"What do you know about steam release valve of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于多功能压力锅和空气炸锅的蒸汽释放阀，根据现有资料暂未找到具体说明。以下是基于资料的整理结论：\n\n---\n\n### **1. 现有资料中的相关信息**\n- **压力释放功能提及**：在「汇总英文手册.txt 第13页」中，提到「Pressure cooking 101」和「Releasing pressure」章节标题，但未展开具体操作或结构说明 [来源: 汇总英文手册.txt 第13页]。\n- **安全警告**：同文件提到使用前需阅读手册，并强调安全操作，但未涉及蒸汽释放阀的具体风险或维护细节 [来源: 汇总英文手册.txt 第13页]。\n\n---\n\n### **2. 缺失信息说明**\n- 蒸汽释放阀的结构、操作步骤、故障排查或维护方法等关键内容，在提供的资料中均未明确描述。  \n- 若需具体指导，建议参考产品完整手册或联系官方售后。\n\n---\n\n### **3. 相关建议**\n💡 **操作前准备**：  \n- 严格遵循产品手册中的安全指南，尤其涉及压力释放功能时。  \n⚠️ **注意事项**：  \n- 若蒸汽释放阀出现异常（如泄漏、堵塞），立即停止使用并联系售后，避免潜在危险。\n\n---\n\n**注**：当前资料库中仅包含该产品的目录及部分非核心章节，具体功能细节需补充完整手册后方可解答。",
+      "timestamp": "2026-05-04T16:34:01.555156",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_12",
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "空调手册_30",
+        "汇总英文手册_17",
+        "水泵手册_22",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "汇总英文手册_12",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:00.281693"
+}

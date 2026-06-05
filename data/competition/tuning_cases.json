@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T01",
+    "question": "空调怎么开机？",
+    "expected_product": "空调",
+    "expected_sub_queries": 1,
+    "must_include": ["开/关键", "前盖板"],
+    "must_cite": true,
+    "max_images": 3,
+    "category": "单问题_操作步骤"
+  },
+  {
+    "id": "T02",
+    "question": "空调怎么开机以及怎么调温度？",
+    "expected_product": "空调",
+    "expected_sub_queries": 2,
+    "must_include": ["开/关键", "温度"],
+    "must_cite": true,
+    "max_images": 5,
+    "category": "一题多问_操作+参数"
+  },
+  {
+    "id": "T03",
+    "question": "冰箱不制冷怎么办？",
+    "expected_product": "冰箱",
+    "expected_sub_queries": 1,
+    "must_include": ["故障", "排查"],
+    "must_cite": true,
+    "max_images": 3,
+    "category": "故障排查_负面场景"
+  },
+  {
+    "id": "T04",
+    "question": "电钻功率多大？支持多少度？",
+    "expected_product": "电钻",
+    "expected_sub_queries": 2,
+    "must_include": [],
+    "must_cite": true,
+    "max_images": 3,
+    "category": "参数查询_可能资料缺失"
+  },
+  {
+    "id": "T05",
+    "question": "空气炸锅和烤箱有什么区别？",
+    "expected_product": "空气炸锅",
+    "expected_sub_queries": 1,
+    "must_include": [],
+    "must_cite": true,
+    "max_images": 3,
+    "category": "跨产品对比_防幻觉"
+  },
+  {
+    "id": "T06",
+    "question": "这个怎么修？",
+    "expected_product": "",
+    "expected_sub_queries": 0,
+    "must_include": ["具体指的是"],
+    "must_cite": false,
+    "max_images": 0,
+    "category": "模糊指代_必须澄清"
+  },
+  {
+    "id": "T07",
+    "question": "吹风机使用时需要注意什么？",
+    "expected_product": "吹风机",
+    "expected_sub_queries": 1,
+    "must_include": ["注意", "警告"],
+    "must_cite": true,
+    "max_images": 3,
+    "category": "注意事项_安全警告"
+  },
+  {
+    "id": "T08",
+    "question": "VR头显怎么连接电脑以及怎么设置游玩区域？",
+    "expected_product": "VR",
+    "expected_sub_queries": 2,
+    "must_include": ["连接", "游玩区域"],
+    "must_cite": true,
+    "max_images": 5,
+    "category": "复杂一题多问_多步骤"
+  }
+]

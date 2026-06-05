@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_290",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How to set the camera model to \\\"P\\\" model?\"",
+      "timestamp": "2026-05-03T20:44:24.125778",
+      "sub_queries": [
+        "\"How to set the camera model to \\\"P\\\" model?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:44:24.125778",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_40",
+        "相机手册_3",
+        "相机手册_24",
+        "相机手册_2",
+        "相机手册_26",
+        "汇总英文手册_1",
+        "相机手册_17",
+        "相机手册_41",
+        "相机手册_39",
+        "汇总英文手册_0",
+        "相机手册_42",
+        "相机手册_9",
+        "相机手册_1",
+        "相机手册_31",
+        "相机手册_38"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How to set the camera model to \\\"P\\\" model?\"",
+      "timestamp": "2026-05-04T12:26:01.581582",
+      "sub_queries": [
+        "\"How to set the camera model to \\\"P\\\" model?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:26:01.581582",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_38",
+        "相机手册_26",
+        "相机手册_39",
+        "相机手册_24",
+        "相机手册_17",
+        "相机手册_41",
+        "相机手册_1",
+        "相机手册_42",
+        "相机手册_3",
+        "汇总英文手册_0",
+        "相机手册_9",
+        "相机手册_2",
+        "相机手册_31",
+        "汇总英文手册_1",
+        "相机手册_40"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How to set the camera model to \\\"P\\\" model?\"",
+      "timestamp": "2026-05-04T15:56:35.902487",
+      "sub_queries": [
+        "\"How to set the camera model to \\\"P\\\" model?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 如何将相机设置为\"P\"模式？**  \n**总结**：通过拍摄菜单选择“标准模式”即可设置为P模式（程序自动模式）。  \n\n---\n\n### **操作指引类**  \n**1. 操作步骤**  \n- **步骤1：进入拍摄菜单**  \n  在拍摄画面按下`MENU/OK`按钮，进入菜单界面。  \n  📷[img_0030.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤2：选择“拍摄模式”**  \n  在菜单中找到“拍摄模式”选项，使用方向键或拨盘高亮选择。  \n  📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤3：选择“标准模式”（即P模式）**  \n  按下`MENU/OK`或`$\\\\blacktriangleright$`键确认，选择“标准模式”（对应P模式）。  \n  📷[img_0032.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤4：返回拍摄界面**  \n  按下“返回”按钮，LCD屏将回到拍摄画面，设置生效。  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：若需其他模式（如长时间曝光），可直接在拍摄菜单中切换。  \n- ⚠️ **注意事项**：暗光环境下P模式可能自动触发闪光灯，需提前检查闪光灯设置（第56页）。  \n\n---\n\n**说明**：资料中未明确标注“P”字母标识，但根据标准模式（Standard Mode）的描述及通用相机术语，“标准模式”即对应P（Program Auto）模式。若问题中的“P model”指其他含义（如特定机型型号），请补充说明。",
+      "timestamp": "2026-05-04T15:56:35.902487",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_41",
+        "相机手册_9",
+        "相机手册_38",
+        "相机手册_26",
+        "相机手册_1",
+        "汇总英文手册_1",
+        "相机手册_24",
+        "相机手册_2",
+        "汇总英文手册_0",
+        "相机手册_40",
+        "相机手册_17",
+        "相机手册_3",
+        "相机手册_39",
+        "相机手册_31",
+        "相机手册_42"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:44:19.762276"
+}

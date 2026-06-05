@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_433",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What safety precautions should be followed to ensure safe operation during this process?\"",
+      "timestamp": "2026-05-03T20:54:47.791045",
+      "sub_queries": [
+        "\"What safety precautions should be followed to ensure safe operation during this process?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:54:47.791045",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "健身单车手册_0",
+        "汇总英文手册_5",
+        "汇总英文手册_3",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "烤箱手册_2",
+        "电钻手册_11",
+        "水泵手册_2",
+        "水泵手册_3",
+        "吹风机手册_5",
+        "汇总英文手册_16",
+        "健身单车手册_1",
+        "烤箱手册_1",
+        "电钻手册_12"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What safety precautions should be followed to ensure safe operation during this process?\"",
+      "timestamp": "2026-05-04T12:36:24.933910",
+      "sub_queries": [
+        "\"What safety precautions should be followed to ensure safe operation during this process?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:36:24.933910",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "吹风机手册_5",
+        "水泵手册_3",
+        "烤箱手册_1",
+        "汇总英文手册_6",
+        "汇总英文手册_3",
+        "健身单车手册_0",
+        "健身单车手册_1",
+        "汇总英文手册_2",
+        "电钻手册_11",
+        "电钻手册_12",
+        "汇总英文手册_5",
+        "汇总英文手册_15",
+        "水泵手册_2",
+        "汇总英文手册_16",
+        "烤箱手册_2"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What safety precautions should be followed to ensure safe operation during this process?\"",
+      "timestamp": "2026-05-04T16:45:52.568931",
+      "sub_queries": [
+        "\"What safety precautions should be followed to ensure safe operation during this process?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**安全操作需严格遵守以下预防措施：**  \n\n### **1. 使用前准备**  \n- **断电检查**：任何安装或维修前，必须先断开设备电源（烤箱/电钻等）[来源: 烤箱手册.txt 第15页]。  \n- **环境安全**：确保操作区域远离儿童、行人及潮湿环境（健身单车/水泵等）[来源: 健身单车手册.txt 第3页]。  \n- **防护装备**：佩戴安全眼镜、手套及防尘口罩（电钻/吹风机等）[来源: 电钻手册.txt 第16页]。  \n\n### **2. 安全警告 ⚠️**  \n- **禁止改装**：不得擅自更改设备设计或功能，仅使用原厂配件（健身单车/水泵）[来源: 健身单车手册.txt 第3页]。  \n- **高温/高压风险**：操作高温设备（如吹风机/烤箱）时，避免接触发热部件，防止烫伤或火灾[来源: 吹风机手册.txt 第10页]。  \n- **机械伤害防范**：  \n  - 运动部件区域禁止触碰，远离宽松衣物或长发（电钻/吹风机）[来源: 电钻手册.txt 第16页] 📷[img_0115.png]。  \n  - 重物搬运需两人协作，避免姿势不当导致受伤（健身单车）[来源: 健身单车手册.txt 第3页]。  \n- **燃料与电气安全**：  \n  - 加油前关闭发动机，远离明火（水泵）[来源: 水泵手册.txt 第12页]。  \n  - 电源线不得拉扯或使用延长线（烤箱）[来源: 烤箱手册.txt 第15页]。  \n\n### **3. 日常维护建议 💡**  \n- **定期检查**：  \n  - 防护装置缺失时立即停用（吹风机）[来源: 吹风机手册.txt 第10页]。  \n  - 按手册周期清洁滤清器、更换机油（水泵/电钻）[来源: 水泵手册.txt 第12页]。  \n- **存放规范**：  \n  - 设备放置于坚固水平面，远离易燃物（健身单车/水泵）[来源: 健身单车手册.txt 第3页]。  \n  - 未使用时断电并妥善保管（烤箱/电钻）[来源: 烤箱手册.txt 第15页]。  \n\n**注**：以上措施基于现有资料整理，若涉及未提及设备，请参考对应产品手册。",
+      "timestamp": "2026-05-04T16:45:52.568931",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "健身单车手册_1",
+        "烤箱手册_2",
+        "水泵手册_3",
+        "烤箱手册_1",
+        "水泵手册_2",
+        "电钻手册_12",
+        "吹风机手册_5",
+        "汇总英文手册_3",
+        "健身单车手册_0",
+        "汇总英文手册_6",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "电钻手册_11",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:54:43.420305"
+}

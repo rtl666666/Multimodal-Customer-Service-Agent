@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_273",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is the maintenance setting screen of the boat controller?\"",
+      "timestamp": "2026-05-03T20:43:05.101599",
+      "sub_queries": [
+        "\"What is the maintenance setting screen of the boat controller?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:43:05.101599",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_1",
+        "摩托艇手册_29",
+        "汇总英文手册_13",
+        "空气净化器手册_13",
+        "摩托艇手册_9",
+        "汇总英文手册_4",
+        "摩托艇手册_5",
+        "摩托艇手册_8",
+        "水泵手册_4",
+        "汇总英文手册_3",
+        "洗碗机手册_2",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the maintenance setting screen of the boat controller?\"",
+      "timestamp": "2026-05-04T12:24:42.971932",
+      "sub_queries": [
+        "\"What is the maintenance setting screen of the boat controller?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:24:42.971932",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_1",
+        "摩托艇手册_29",
+        "汇总英文手册_3",
+        "汇总英文手册_4",
+        "摩托艇手册_4",
+        "摩托艇手册_16",
+        "洗碗机手册_2",
+        "摩托艇手册_9",
+        "汇总英文手册_13",
+        "汇总英文手册_5",
+        "水泵手册_4",
+        "摩托艇手册_5",
+        "空气净化器手册_13",
+        "汇总英文手册_14",
+        "摩托艇手册_8"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the maintenance setting screen of the boat controller?\"",
+      "timestamp": "2026-05-04T15:51:00.109365",
+      "sub_queries": [
+        "\"What is the maintenance setting screen of the boat controller?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 维护设置屏幕概述**  \n摩托艇控制器的维护设置屏幕是用于查看和调整设备维护相关参数的界面，但根据现有资料，该具体功能的详细说明暂未找到。以下是与维护相关的已知信息：  \n\n---\n\n### **关键信息整理**  \n**1. 控制器关联功能说明**  \n- **RiDE系统控制**：位于左侧握把的RiDE手柄可调节喷射推力方向，支持倒挡和空挡操作，需定期检查其功能状态 [来源: 摩托艇手册.txt 第11页]。  \n- **发动机维护提示**：手册强调需定期检查油门、转向装置及发动机开关是否正常，但未提及屏幕显示的具体维护设置 [来源: 摩托艇手册.txt 第11页]。  \n\n**2. 维护操作指引**  \n- **驾驶前检查**：需确认所有操控装置（如油门手柄、发动机开关）工作正常，并熟悉其位置 [来源: 摩托艇手册.txt 第11页] 📷[img_0022.png]。  \n- **清洁与保养**：未提及屏幕清洁步骤，但建议避免使用腐蚀性化学剂接触电子部件 [来源: 空气净化器手册.txt 第18页]。  \n\n**3. 信息缺失说明**  \n关于“maintenance setting screen”的具体界面、菜单选项或设置步骤，当前资料中未提供相关描述。建议参考完整版《用户/操作手册》或联系官方售后获取详细信息。  \n\n---\n\n### **建议行动**  \n若需进一步操作：  \n1. 查阅摩托艇附带的完整纸质手册，重点关注“Maintenance”或“Settings”章节。  \n2. 如屏幕出现异常提示，执行基础排查：检查电源连接并重启控制器（步骤详情暂未收录）。  \n\n⚠️ **安全提醒**：所有维护操作前需关闭发动机并断开电源，避免误触引发危险。",
+      "timestamp": "2026-05-04T15:51:00.109365",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_9",
+        "汇总英文手册_14",
+        "摩托艇手册_4",
+        "摩托艇手册_29",
+        "洗碗机手册_2",
+        "汇总英文手册_3",
+        "摩托艇手册_8",
+        "空气净化器手册_13",
+        "摩托艇手册_5",
+        "汇总英文手册_13",
+        "汇总英文手册_4",
+        "水泵手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_1"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:43:00.778972"
+}

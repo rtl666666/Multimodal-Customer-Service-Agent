@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_365",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you replace the mower belt of a lawn mower?\"",
+      "timestamp": "2026-05-03T20:49:31.086288",
+      "sub_queries": [
+        "\"How can you replace the mower belt of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:49:31.086288",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "洗碗机手册_13",
+        "汇总英文手册_10",
+        "洗碗机手册_12",
+        "电钻手册_48",
+        "发电机手册_32",
+        "电钻手册_42",
+        "电钻手册_41",
+        "蒸汽清洁机手册_8",
+        "空调手册_33",
+        "汇总英文手册_9",
+        "空调手册_32",
+        "电钻手册_47",
+        "吹风机手册_31",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0018.png",
+        "img_0019.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you replace the mower belt of a lawn mower?\"",
+      "timestamp": "2026-05-04T12:31:08.279516",
+      "sub_queries": [
+        "\"How can you replace the mower belt of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:31:08.279516",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_8",
+        "洗碗机手册_12",
+        "电钻手册_41",
+        "空调手册_32",
+        "发电机手册_32",
+        "洗碗机手册_13",
+        "电钻手册_48",
+        "电钻手册_42",
+        "蒸汽清洁机手册_14",
+        "吹风机手册_31",
+        "汇总英文手册_10",
+        "电钻手册_47",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "空调手册_33"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0018.png",
+        "img_0019.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you replace the mower belt of a lawn mower?\"",
+      "timestamp": "2026-05-04T16:21:40.210685",
+      "sub_queries": [
+        "\"How can you replace the mower belt of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**更换割草机皮带的步骤暂未找到相关资料**  \n\n根据提供的所有手册和技术文档，目前没有关于“割草机（lawn mower）皮带更换”的具体操作指南或故障排查信息。以下是基于现有资料的说明：  \n\n---\n\n### **1. 可能原因（若涉及故障排查）**  \n由于资料中未提及割草机皮带问题，无法提供具体原因分析。  \n\n---\n\n### **2. 排查/操作步骤**  \n**关键信息缺失**：所有检索到的资料（蒸汽清洁机、电钻、空调、发电机等）均未包含割草机皮带更换的步骤或相关插图。  \n\n---\n\n### **3. 解决方案**  \n**建议联系售后支持**：  \n- 若割草机属于资料未覆盖的品牌或型号，请参考设备附带的说明书。  \n- 如无说明书，建议联系购买渠道或制造商的售后服务获取专业指导。  \n\n---\n\n**注意事项**：  \n⚠️ 切勿根据其他设备的维护方法推测操作，以免造成设备损坏或安全隐患。  \n\n（注：所有资料均未涉及割草机相关内容，故无法进一步展开。）",
+      "timestamp": "2026-05-04T16:21:40.210685",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_14",
+        "电钻手册_41",
+        "吹风机手册_31",
+        "洗碗机手册_13",
+        "空调手册_33",
+        "电钻手册_42",
+        "蒸汽清洁机手册_14",
+        "电钻手册_48",
+        "洗碗机手册_12",
+        "汇总英文手册_9",
+        "空调手册_32",
+        "电钻手册_47",
+        "蒸汽清洁机手册_8",
+        "汇总英文手册_10",
+        "发电机手册_32"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0018.png",
+        "img_0019.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:49:26.758567"
+}

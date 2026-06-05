@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_428",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the common causes and conditions that can lead to poor reception in television or radio signals?\"",
+      "timestamp": "2026-05-03T20:54:24.446328",
+      "sub_queries": [
+        "\"What are the common causes and conditions that can lead to poor reception in television or radio signals?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:54:24.446328",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蓝牙激光鼠标手册_14",
+        "汇总英文手册_11",
+        "VR头显手册_9",
+        "健身追踪器手册_59",
+        "汇总英文手册_6",
+        "相机手册_49",
+        "汇总英文手册_13",
+        "相机手册_48",
+        "健身单车手册_18",
+        "冰箱手册_5",
+        "空调手册_16",
+        "蓝牙激光鼠标手册_12",
+        "VR头显手册_8",
+        "蓝牙激光鼠标手册_13",
+        "健身单车手册_19"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0030.png",
+        "img_0031.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the common causes and conditions that can lead to poor reception in television or radio signals?\"",
+      "timestamp": "2026-05-04T12:36:01.542011",
+      "sub_queries": [
+        "\"What are the common causes and conditions that can lead to poor reception in television or radio signals?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:36:01.542011",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_16",
+        "相机手册_49",
+        "汇总英文手册_6",
+        "相机手册_48",
+        "VR头显手册_8",
+        "健身单车手册_18",
+        "蓝牙激光鼠标手册_14",
+        "汇总英文手册_11",
+        "汇总英文手册_13",
+        "VR头显手册_9",
+        "健身单车手册_19",
+        "蓝牙激光鼠标手册_13",
+        "冰箱手册_5",
+        "健身追踪器手册_59",
+        "蓝牙激光鼠标手册_12"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0030.png",
+        "img_0031.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the common causes and conditions that can lead to poor reception in television or radio signals?\"",
+      "timestamp": "2026-05-04T16:44:14.384776",
+      "sub_queries": [
+        "\"What are the common causes and conditions that can lead to poor reception in television or radio signals?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**导致电视或无线电信号接收不良的常见原因及解决方法如下：**  \n\n---\n\n### **1. 可能原因**  \n**射频干扰与设备位置不当是主要因素：**  \n- **射频干扰**：电子设备（如蓝牙鼠标、相机等）可能产生射频能量，干扰电视/无线电信号接收 [来源: 蓝牙激光鼠标手册.txt 第21页, 相机手册.txt 第17页]。  \n- **天线调整不当**：天线方向或位置未优化，导致信号捕捉不足。  \n- **设备间距过近**：干扰源设备（如路由器、微波炉）与接收器距离过近，或共用同一电路插座 [来源: 相机手册.txt 第17页]。  \n- **环境障碍物**：高楼、树木等物理障碍可能阻挡卫星或无线信号（如GPS信号丢失的类似原理） [来源: 健身追踪器手册.txt 第4页]。  \n\n---\n\n### **2. 排查步骤**  \n**按以下顺序逐步排查并尝试解决：**  \n1. **调整接收天线**  \n   - 尝试重新定向或移动天线，以优化信号接收角度。  \n   📷[img_0030.png] [来源: 相机手册.txt 第17页]  \n2. **增加设备间距**  \n   - 将干扰源设备（如鼠标、相机）与电视/收音机间隔至少1米，并避免共用同一电源插座。  \n   📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n3. **检查电路与电源**  \n   - 确保干扰设备连接至与电视/收音机不同的电路插座。  \n   📷[img_0032.png] [来源: 相机手册.txt 第17页]  \n4. **排除环境干扰**  \n   - 移除天线附近的金属物体或障碍物，确保信号路径畅通。  \n\n---\n\n### **3. 解决方案**  \n**若上述步骤无效：**  \n- 联系售后技术支持，或请专业技术人员检查设备是否存在硬件故障。  \n- 对于持续干扰问题，可咨询当地无线电/电视技术人员进一步协助 [来源: 蓝牙激光鼠标手册.txt 第21页]。  \n\n---\n\n**注意**：未提及的其他原因（如天气、信号源故障）因资料不足暂未列出。",
+      "timestamp": "2026-05-04T16:44:14.384776",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_59",
+        "汇总英文手册_11",
+        "空调手册_16",
+        "冰箱手册_5",
+        "VR头显手册_9",
+        "蓝牙激光鼠标手册_14",
+        "相机手册_49",
+        "蓝牙激光鼠标手册_12",
+        "VR头显手册_8",
+        "相机手册_48",
+        "汇总英文手册_13",
+        "汇总英文手册_6",
+        "蓝牙激光鼠标手册_13",
+        "健身单车手册_18",
+        "健身单车手册_19"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0030.png",
+        "img_0031.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:54:20.104930"
+}

@@ -1,0 +1,23 @@
+{
+  "session_id": "f0399982",
+  "turns": [
+    {
+      "role": "user",
+      "content": "这个怎么修",
+      "timestamp": "2026-05-03T17:41:12.322331",
+      "sub_queries": [],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "您好！您的问题中提到了模糊指代，请问您具体指的是哪款产品？这样我才能为您提供准确的帮助。",
+      "timestamp": "2026-05-03T17:41:12.322331",
+      "sub_queries": [],
+      "retrieved_chunks": [],
+      "answer_images": []
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T17:41:03.900996"
+}

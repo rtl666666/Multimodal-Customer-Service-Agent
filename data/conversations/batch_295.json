@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_295",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do you set up the camera to fine tune the model when using it?\"",
+      "timestamp": "2026-05-03T20:44:47.374946",
+      "sub_queries": [
+        "\"How do you set up the camera to fine tune the model when using it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:44:47.374946",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_24",
+        "相机手册_4",
+        "汇总英文手册_13",
+        "相机手册_26",
+        "汇总英文手册_1",
+        "相机手册_17",
+        "汇总英文手册_12",
+        "相机手册_39",
+        "汇总英文手册_0",
+        "相机手册_42",
+        "相机手册_1",
+        "相机手册_30",
+        "相机手册_0",
+        "相机手册_31",
+        "相机手册_38"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you set up the camera to fine tune the model when using it?\"",
+      "timestamp": "2026-05-04T12:26:24.791932",
+      "sub_queries": [
+        "\"How do you set up the camera to fine tune the model when using it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:26:24.791932",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_38",
+        "相机手册_26",
+        "相机手册_39",
+        "相机手册_24",
+        "相机手册_17",
+        "相机手册_0",
+        "相机手册_1",
+        "相机手册_42",
+        "相机手册_4",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "汇总英文手册_12",
+        "相机手册_31",
+        "汇总英文手册_1",
+        "相机手册_30"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you set up the camera to fine tune the model when using it?\"",
+      "timestamp": "2026-05-04T15:58:31.488968",
+      "sub_queries": [
+        "\"How do you set up the camera to fine tune the model when using it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "### 如何设置相机以微调拍摄模式  \n**1. 操作步骤**  \n- **步骤1：进入拍摄菜单调整模式**  \n  在拍摄画面按下 `MENU/OK` 按钮，进入拍摄菜单。选择「拍摄模式」并使用指令拨盘切换至所需模式（如标准模式、长时间曝光、双重曝光等）。确认后按下 `MENU/OK` 保存设置。  \n  📷[img_0030.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤2：调节图像效果参数**  \n  通过背面的「滤镜」或「亮度」按钮直接调整图像效果。例如：  \n  - 按下「滤镜」按钮选择预设滤镜（如黑白、复古等），通过指令拨盘切换效果。  \n  - 按下「亮度」按钮调节画面明暗，顺时针旋转拨盘增亮，逆时针调暗。  \n  再次按下对应按钮应用设置。  \n  📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：若需复杂调整（如长曝光），建议搭配三脚架稳定相机。  \n- ⚠️ **注意事项**：使用自动对焦辅助灯时，避免直射拍摄对象眼睛，且近距离对焦效果可能不佳。[来源: 相机手册.txt 第17页]  \n\n---  \n**注**：资料中未明确提及「模型（model）」的具体定义（如硬件或软件模型），以上步骤基于相机参数微调的常规操作整理。若需进一步功能调整，请联系售后确认设备支持范围。",
+      "timestamp": "2026-05-04T15:58:31.488968",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_4",
+        "相机手册_38",
+        "相机手册_1",
+        "相机手册_26",
+        "汇总英文手册_1",
+        "相机手册_31",
+        "相机手册_24",
+        "相机手册_30",
+        "汇总英文手册_0",
+        "相机手册_17",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "相机手册_0",
+        "相机手册_39",
+        "相机手册_42"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:44:43.032332"
+}

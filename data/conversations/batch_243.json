@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_243",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do I use the battery conversion feature before sailing?\"",
+      "timestamp": "2026-05-03T20:30:55.474124",
+      "sub_queries": [
+        "\"How do I use the battery conversion feature before sailing?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "在使用摩托艇的电池转换功能前，需要确保电池已充满电，并按照正确的步骤进行操作。\n\n**1. 操作步骤**\n- **步骤1：检查电池电量**  \n  在使用电池转换功能之前，请确保电池已经充满电。可以通过LCD显示屏查看剩余电量。如图所示 📷[img_0022.png] [来源: 相机手册.txt 第17页]\n- **步骤2：安装电池**  \n  将充满电的电池正确安装到摩托艇上。请参考用户/操作手册中的具体步骤。如图所示 📷[img_0023.png] [来源: 汇总英文手册.txt 第13页]\n- **步骤3：启动发动机**  \n  确认电池安装无误后，启动摩托艇的发动机。连续启动时间不要超过5秒，以免耗尽电池电量。如图所示 📷[img_0024.png] [来源: 摩托艇手册.txt 第11页]\n\n**2. 延伸提醒**\n- 💡 首次使用电池转换功能时，建议先在近岸水域进行练习，以熟悉操作流程。\n- ⚠️ 定期检查电池状态，确保其处于良好工作状态，避免因电池问题导致无法启动发动机。",
+      "timestamp": "2026-05-03T20:30:55.474124",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_29",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "摩托艇手册_14",
+        "汇总英文手册_4",
+        "摩托艇手册_28",
+        "汇总英文手册_0",
+        "相机手册_7",
+        "汇总英文手册_8",
+        "汇总英文手册_3",
+        "摩托艇手册_22",
+        "摩托艇手册_15",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I use the battery conversion feature before sailing?\"",
+      "timestamp": "2026-05-04T12:22:23.567892",
+      "sub_queries": [
+        "\"How do I use the battery conversion feature before sailing?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:22:23.567892",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "摩托艇手册_15",
+        "摩托艇手册_29",
+        "汇总英文手册_4",
+        "汇总英文手册_3",
+        "摩托艇手册_14",
+        "摩托艇手册_16",
+        "汇总英文手册_0",
+        "汇总英文手册_5",
+        "摩托艇手册_22",
+        "汇总英文手册_7",
+        "相机手册_7",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "摩托艇手册_28"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I use the battery conversion feature before sailing?\"",
+      "timestamp": "2026-05-04T15:37:18.091752",
+      "sub_queries": [
+        "\"How do I use the battery conversion feature before sailing?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n摩托艇手册中未明确提及\"battery conversion feature\"（电池转换功能），但根据电池相关操作指引，航行前需完成以下基础准备：  \n\n- **步骤1：检查并充满电池电量**  \n  通过LCD显示屏确认电池电量已充满（如图所示 📷[img_0022.png]）。若电量不足，需使用专用充电设备充电，避免通过电脑等不稳定电源 [来源: 汇总英文手册.txt 第18页]。  \n- **步骤2：安装/移除电池（如需更换）**  \n  若需更换电池，先关闭发动机并断开电源，按照手册指引拆卸旧电池并安装新电池（具体步骤见图 📷[img_0023.png]） [来源: 汇总英文手册.txt 第20页]。  \n\n**2. 延伸提醒**  \n⚠️ **警告**：连续启动发动机超过5秒会导致电池快速耗尽，可能影响航行安全 [来源: 摩托艇手册.txt 第11页]。  \n💡 **建议**：首次使用前务必完成电池充电，并参考《用户/操作手册》第18-22页的电源管理指南。  \n\n**总结**：当前资料未明确说明\"battery conversion feature\"的具体操作，建议联系官方售后获取该功能的详细指引。",
+      "timestamp": "2026-05-04T15:37:18.091752",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_7",
+        "汇总英文手册_8",
+        "汇总英文手册_14",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "摩托艇手册_22",
+        "摩托艇手册_29",
+        "汇总英文手册_0",
+        "摩托艇手册_15",
+        "汇总英文手册_3",
+        "摩托艇手册_28",
+        "汇总英文手册_4",
+        "摩托艇手册_14",
+        "摩托艇手册_16",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:30:38.652159"
+}

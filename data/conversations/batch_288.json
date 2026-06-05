@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_288",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"Before taking photos, we need to know How to use the eyepiece cover of the camera?\"",
+      "timestamp": "2026-05-03T20:44:14.837358",
+      "sub_queries": [
+        "\"Before taking photos, we need to know How to use the eyepiece cover of the camera?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:44:14.837358",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_27",
+        "相机手册_52",
+        "儿童电动摩托车手册_7",
+        "相机手册_56",
+        "相机手册_18",
+        "相机手册_4",
+        "相机手册_5",
+        "汇总英文手册_1",
+        "相机手册_17",
+        "相机手册_39",
+        "汇总英文手册_0",
+        "相机手册_1",
+        "相机手册_0",
+        "相机手册_47",
+        "相机手册_30"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"Before taking photos, we need to know How to use the eyepiece cover of the camera?\"",
+      "timestamp": "2026-05-04T12:25:52.304991",
+      "sub_queries": [
+        "\"Before taking photos, we need to know How to use the eyepiece cover of the camera?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:25:52.304991",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_39",
+        "相机手册_17",
+        "相机手册_0",
+        "相机手册_1",
+        "相机手册_4",
+        "相机手册_56",
+        "汇总英文手册_0",
+        "儿童电动摩托车手册_7",
+        "相机手册_27",
+        "相机手册_47",
+        "相机手册_5",
+        "相机手册_18",
+        "汇总英文手册_1",
+        "相机手册_52",
+        "相机手册_30"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"Before taking photos, we need to know How to use the eyepiece cover of the camera?\"",
+      "timestamp": "2026-05-04T15:55:58.784056",
+      "sub_queries": [
+        "\"Before taking photos, we need to know How to use the eyepiece cover of the camera?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**操作指引类**  \n**1. 操作步骤**  \n根据提供的资料，暂未找到关于\"eyepiece cover（取景器盖）\"的具体使用说明或操作步骤。相机手册第17页及关联章节主要涉及电池安装、肩带固定、安全警告等内容，未提及取景器盖的使用方法。  \n\n**2. 延伸提醒**  \n💡 **注意事项**：  \n- 若需使用取景器盖，请参考相机机身标识或取景器盖本身的物理设计（如滑动、扣合等常见操作）。  \n- 取景器使用时需确保镜头前方无遮挡，避免影响取景效果 [来源: 相机手册.txt 第17页]。  \n\n⚠️ **安全提示**：  \n- 操作前请关闭电源并取出电池，防止误触快门 [来源: 相机手册.txt 第17页]。  \n\n---\n\n**补充说明**  \n如需进一步帮助，建议提供取景器盖的实物图片或型号，以便结合其他资料辅助分析。",
+      "timestamp": "2026-05-04T15:55:58.784056",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_52",
+        "相机手册_4",
+        "相机手册_56",
+        "相机手册_1",
+        "汇总英文手册_1",
+        "相机手册_5",
+        "相机手册_30",
+        "汇总英文手册_0",
+        "相机手册_27",
+        "相机手册_47",
+        "相机手册_17",
+        "相机手册_0",
+        "相机手册_39",
+        "儿童电动摩托车手册_7",
+        "相机手册_18"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:44:10.323776"
+}

@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_402",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the two primary modes available on a vacuum cleaner that can be used to tailor its performance to meet different home cleaning needs?\"",
+      "timestamp": "2026-05-03T20:52:23.480941",
+      "sub_queries": [
+        "\"What are the two primary modes available on a vacuum cleaner that can be used to tailor its performance to meet different home cleaning needs?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:23.480941",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_18",
+        "空调手册_24",
+        "汇总英文手册_2",
+        "空调手册_26",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "空气净化器手册_8",
+        "空调手册_22",
+        "空气净化器手册_10",
+        "空调手册_16",
+        "空调手册_17",
+        "空调手册_25",
+        "空调手册_23",
+        "空气净化器手册_7",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the two primary modes available on a vacuum cleaner that can be used to tailor its performance to meet different home cleaning needs?\"",
+      "timestamp": "2026-05-04T12:34:00.634606",
+      "sub_queries": [
+        "\"What are the two primary modes available on a vacuum cleaner that can be used to tailor its performance to meet different home cleaning needs?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:34:00.634606",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_16",
+        "空调手册_18",
+        "空气净化器手册_8",
+        "空调手册_25",
+        "空调手册_26",
+        "汇总英文手册_13",
+        "汇总英文手册_2",
+        "空气净化器手册_7",
+        "空调手册_23",
+        "空调手册_24",
+        "汇总英文手册_12",
+        "空气净化器手册_10",
+        "汇总英文手册_14",
+        "空调手册_17",
+        "空调手册_22"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the two primary modes available on a vacuum cleaner that can be used to tailor its performance to meet different home cleaning needs?\"",
+      "timestamp": "2026-05-04T16:35:05.484190",
+      "sub_queries": [
+        "\"What are the two primary modes available on a vacuum cleaner that can be used to tailor its performance to meet different home cleaning needs?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 吸尘器的两种主要运行模式**  \n根据现有资料，目前暂未找到关于吸尘器具体运行模式的明确说明。提供的文本资料主要涉及空气净化器（如自动模式、常规模式、涡轮模式）和空调（如极速制冷/制热模式、自动转换模式）的功能描述，但未提及吸尘器的相关模式信息。  \n\n**关键依据**：  \n- 所有检索到的资料（如空气净化器手册、空调手册、汇总英文手册）均未明确说明吸尘器的运行模式。  \n- 汇总英文手册中虽提到“VACUUM”词条（来源: 汇总英文手册.txt 第13页），但内容仅包含安全警告和使用前准备，未涉及性能调节模式。  \n\n**建议**：  \n若需进一步帮助，请提供吸尘器型号或具体功能需求，以便查询更精准的资料。  \n\n---\n\n⚠️ **注意事项**  \n因资料限制，无法提供更多细节。若问题涉及其他产品（如空调或空气净化器模式），可重新提问以获取详细解答。",
+      "timestamp": "2026-05-04T16:35:05.484190",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_2",
+        "汇总英文手册_14",
+        "空调手册_17",
+        "空调手册_16",
+        "空调手册_18",
+        "空调手册_26",
+        "空气净化器手册_10",
+        "空调手册_25",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "空调手册_23",
+        "空气净化器手册_7",
+        "空气净化器手册_8",
+        "空调手册_22",
+        "空调手册_24"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:18.981563"
+}

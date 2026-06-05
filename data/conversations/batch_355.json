@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_355",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What can you do if your landline is in searching status?\"",
+      "timestamp": "2026-05-03T20:48:44.733539",
+      "sub_queries": [
+        "\"What can you do if your landline is in searching status?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:48:44.733539",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_3",
+        "汇总英文手册_11",
+        "健身追踪器手册_13",
+        "蓝牙激光鼠标手册_11",
+        "健身追踪器手册_59",
+        "汇总英文手册_6",
+        "汇总英文手册_13",
+        "汇总英文手册_7",
+        "健身追踪器手册_18",
+        "汇总英文手册_4",
+        "健身追踪器手册_16",
+        "健身追踪器手册_17",
+        "健身追踪器手册_60",
+        "汇总英文手册_8",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0158.png",
+        "img_0159.png",
+        "img_0160.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What can you do if your landline is in searching status?\"",
+      "timestamp": "2026-05-04T12:30:22.078856",
+      "sub_queries": [
+        "\"What can you do if your landline is in searching status?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:30:22.078856",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "健身追踪器手册_16",
+        "汇总英文手册_6",
+        "健身追踪器手册_13",
+        "汇总英文手册_4",
+        "汇总英文手册_3",
+        "健身追踪器手册_60",
+        "蓝牙激光鼠标手册_11",
+        "汇总英文手册_13",
+        "汇总英文手册_11",
+        "健身追踪器手册_18",
+        "汇总英文手册_7",
+        "健身追踪器手册_17",
+        "汇总英文手册_19",
+        "健身追踪器手册_59"
+      ],
+      "answer_images": [
+        "img_0158.png",
+        "img_0159.png",
+        "img_0160.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What can you do if your landline is in searching status?\"",
+      "timestamp": "2026-05-04T16:18:38.674056",
+      "sub_queries": [
+        "\"What can you do if your landline is in searching status?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**座机处于“Searching”状态的解决方案如下：**  \n\n### **1. 可能原因**  \n- **基站连接异常**：座机未正确连接至基站或基站未通电 [来源: 汇总英文手册.txt 第13页]。  \n- **电源或配置问题**：设备未正常供电，或国家/地区设置错误（如配置未完成） [来源: 同上]。  \n- **信号干扰**：环境因素（如距离基站过远、障碍物）导致信号不稳定。  \n\n---\n\n### **2. 排查步骤**  \n**步骤1：检查物理连接与电源**  \n确保基站已连接电源并正常工作，座机手柄安装稳固且与基站配对。参考手册中的“Connect the base station”和“Install the handset”指南。  \n**注意**：无对应插图可用，因资料未提供座机相关图片。  \n\n**步骤2：重启设备**  \n1. 断开基站电源，等待2分钟。  \n2. 重新连接电源并开机，观察是否恢复正常。  \n[来源: 类似设备（如健身追踪器）的重启建议可参考第66页，但座机手册未明确说明]。  \n\n**步骤3：验证配置设置**  \n检查是否完成“Configure your phone (country depende)”步骤（如地区或网络设置），确保参数与当地服务兼容。  \n\n---\n\n### **3. 解决方案**  \n若上述步骤无效，建议联系售后支持。座机的详细配置或硬件故障排查需专业人员介入。  \n\n**注意事项**：  \n- 避免在金属表面或电磁干扰强的区域使用，可能影响信号稳定性。  \n- 定期检查设备线缆是否老化或松动。  \n\n（注：部分步骤因资料限制无法提供插图，建议参考纸质手册或联系客服获取可视化指导。）",
+      "timestamp": "2026-05-04T16:18:38.674056",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_59",
+        "汇总英文手册_8",
+        "汇总英文手册_11",
+        "健身追踪器手册_18",
+        "汇总英文手册_7",
+        "汇总英文手册_4",
+        "健身追踪器手册_13",
+        "蓝牙激光鼠标手册_11",
+        "汇总英文手册_19",
+        "汇总英文手册_3",
+        "汇总英文手册_13",
+        "汇总英文手册_6",
+        "健身追踪器手册_16",
+        "健身追踪器手册_60",
+        "健身追踪器手册_17"
+      ],
+      "answer_images": [
+        "img_0158.png",
+        "img_0159.png",
+        "img_0160.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:48:40.389629"
+}

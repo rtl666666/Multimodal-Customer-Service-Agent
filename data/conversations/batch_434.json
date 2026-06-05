@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_434",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do you adjust the intensity settings on an electric toothbrush to suit your oral care needs?\"",
+      "timestamp": "2026-05-03T20:54:52.450347",
+      "sub_queries": [
+        "\"How do you adjust the intensity settings on an electric toothbrush to suit your oral care needs?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:54:52.450347",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_11",
+        "汇总英文手册_15",
+        "汇总英文手册_2",
+        "汇总英文手册_13",
+        "汇总英文手册_7",
+        "汇总英文手册_17",
+        "汇总英文手册_1",
+        "汇总英文手册_19",
+        "汇总英文手册_0",
+        "相机手册_42",
+        "汇总英文手册_3",
+        "汇总英文手册_18",
+        "电钻手册_36",
+        "汇总英文手册_8",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you adjust the intensity settings on an electric toothbrush to suit your oral care needs?\"",
+      "timestamp": "2026-05-04T12:36:29.584194",
+      "sub_queries": [
+        "\"How do you adjust the intensity settings on an electric toothbrush to suit your oral care needs?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:36:29.584194",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "汇总英文手册_18",
+        "电钻手册_36",
+        "汇总英文手册_3",
+        "相机手册_42",
+        "汇总英文手册_19",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "汇总英文手册_11",
+        "汇总英文手册_7",
+        "汇总英文手册_15",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you adjust the intensity settings on an electric toothbrush to suit your oral care needs?\"",
+      "timestamp": "2026-05-04T16:46:03.377583",
+      "sub_queries": [
+        "\"How do you adjust the intensity settings on an electric toothbrush to suit your oral care needs?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n根据现有资料，暂未找到关于如何调整电动牙刷强度设置的具体操作说明。提供的手册内容主要涉及相机、电钻和咖啡机，未包含电动牙刷的详细功能调节步骤。  \n\n**2. 延伸提醒**  \n💡 **建议**：  \n- 若您的电动牙刷支持强度调节功能，请参考设备说明书中的“模式设置”或“强度选项”章节，通常通过物理按钮或配套APP操作。  \n- ⚠️ 定期清洁刷头并检查电池状态，确保设备正常运行。  \n\n**注**：当前资料库中仅存在电动牙刷的简介信息（如汇总英文手册.txt 第13页），未提供具体操作细节，建议联系官方售后获取准确指导。",
+      "timestamp": "2026-05-04T16:46:03.377583",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "汇总英文手册_14",
+        "汇总英文手册_11",
+        "汇总英文手册_7",
+        "汇总英文手册_15",
+        "汇总英文手册_1",
+        "电钻手册_36",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_3",
+        "汇总英文手册_19",
+        "汇总英文手册_13",
+        "汇总英文手册_18",
+        "汇总英文手册_2",
+        "相机手册_42"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:54:48.093137"
+}

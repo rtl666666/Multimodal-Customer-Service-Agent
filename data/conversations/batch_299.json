@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_299",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the two main controling functions of earphones?\"",
+      "timestamp": "2026-05-03T20:45:05.914469",
+      "sub_queries": [
+        "\"What are the two main controling functions of earphones?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:45:05.914469",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_12",
+        "汇总英文手册_11",
+        "VR头显手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_13",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "汇总英文手册_17",
+        "汇总英文手册_19",
+        "汇总英文手册_0",
+        "健身单车手册_12",
+        "汇总英文手册_3",
+        "汇总英文手册_18",
+        "汇总英文手册_8",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the two main controling functions of earphones?\"",
+      "timestamp": "2026-05-04T12:26:43.313233",
+      "sub_queries": [
+        "\"What are the two main controling functions of earphones?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:26:43.313233",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "健身单车手册_12",
+        "汇总英文手册_18",
+        "汇总英文手册_3",
+        "健身追踪器手册_12",
+        "汇总英文手册_11",
+        "汇总英文手册_13",
+        "汇总英文手册_2",
+        "汇总英文手册_0",
+        "VR头显手册_10",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "汇总英文手册_14",
+        "汇总英文手册_19",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the two main controling functions of earphones?\"",
+      "timestamp": "2026-05-04T15:59:52.572959",
+      "sub_queries": [
+        "\"What are the two main controling functions of earphones?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "The two main controlling functions of earphones are **multifunction control** and **battery level display**, as identified from the available documentation.  \n\n---\n\n### 1. Multifunction Button Control  \n**Function**: The multifunction button allows users to manage core operations like play/pause, track skipping, call handling, and activating voice assistants.  \n**Details**:  \n- Located on the earbud (right or left), this button serves multiple purposes depending on the press duration or pattern (e.g., double-tap to pause, long-press to activate voice commands).  \n- Source: [汇总英文手册.txt 第13页]  \n\n---\n\n### 2. Battery Level Display Button  \n**Function**: A dedicated button to check the remaining battery status of the earbuds and charging case.  \n**Details**:  \n- Pressing this button triggers LED indicators or a display that shows battery percentage via status LEDs or connected devices.  \n- Source: [汇总英文手册.txt 第13页]  \n\n---\n\n### Notes  \n⚠️ No specific images of earphone controls were found in the provided资料. The referenced插图are for VR headsets and unrelated to earphone functions. If further details are needed, please consult the device’s official manual.",
+      "timestamp": "2026-05-04T15:59:52.572959",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "汇总英文手册_14",
+        "汇总英文手册_11",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "汇总英文手册_17",
+        "汇总英文手册_19",
+        "汇总英文手册_0",
+        "VR头显手册_10",
+        "汇总英文手册_3",
+        "汇总英文手册_13",
+        "汇总英文手册_18",
+        "汇总英文手册_2",
+        "健身单车手册_12",
+        "健身追踪器手册_12"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:45:01.634847"
+}

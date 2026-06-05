@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_403",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for emptying the vacuum cleaner's bin?\"",
+      "timestamp": "2026-05-03T20:52:28.151260",
+      "sub_queries": [
+        "\"What is the proper procedure for emptying the vacuum cleaner's bin?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:28.151260",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_7",
+        "汇总英文手册_2",
+        "汇总英文手册_12",
+        "冰箱手册_32",
+        "VR头显手册_22",
+        "蒸汽清洁机手册_8",
+        "汇总英文手册_13",
+        "空调手册_33",
+        "洗碗机手册_21",
+        "洗碗机手册_45",
+        "电钻手册_47",
+        "空气净化器手册_3",
+        "电钻手册_14",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for emptying the vacuum cleaner's bin?\"",
+      "timestamp": "2026-05-04T12:34:05.360456",
+      "sub_queries": [
+        "\"What is the proper procedure for emptying the vacuum cleaner's bin?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:34:05.360456",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_7",
+        "电钻手册_14",
+        "洗碗机手册_21",
+        "汇总英文手册_14",
+        "汇总英文手册_13",
+        "洗碗机手册_45",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_2",
+        "空气净化器手册_3",
+        "VR头显手册_22",
+        "电钻手册_47",
+        "汇总英文手册_12",
+        "冰箱手册_32",
+        "空调手册_33"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for emptying the vacuum cleaner's bin?\"",
+      "timestamp": "2026-05-04T16:35:36.899735",
+      "sub_queries": [
+        "\"What is the proper procedure for emptying the vacuum cleaner's bin?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**清空吸尘器集尘盒的正确流程如下：**  \n\n- **步骤1：断开电源并检查安全**  \n  在操作前，务必拔掉吸尘器电源或取下电池，确保设备完全断电。部分型号可能内置电子元件，避免触电风险。  \n  📷[图未找到] [来源: 汇总英文手册.txt 第13页（未明确图示）]  \n\n- **步骤2：定位并打开集尘盒**  \n  根据设备设计，通常通过按压释放扣或滑动开关打开集尘盒。需参考具体型号的物理结构（如图片所示）。  \n  📷[图未找到] [来源: 同上，但未提供详细图示]  \n\n- **步骤3：倒空集尘盒**  \n  将集尘盒倾斜或倒置至垃圾桶上方，轻敲或摇晃以清除内部灰尘和碎屑。部分型号可能需拆卸集尘盒后直接倾倒。  \n  📷[图未找到] [来源: 同上]  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：定期清空集尘盒，避免堵塞影响吸力。  \n- ⚠️ **注意事项**：若集尘盒为密封设计（如HEPA过滤系统），需遵循额外密封操作步骤以防止灰尘扩散，但当前资料未提供具体说明。  \n\n**说明**：当前资料库中仅找到吸尘器（VACUUM）的碎片化安全提示，未包含完整清空集尘盒的图文步骤。建议联系产品售后获取型号专属指南。",
+      "timestamp": "2026-05-04T16:35:36.899735",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_2",
+        "汇总英文手册_14",
+        "空调手册_33",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_7",
+        "洗碗机手册_45",
+        "VR头显手册_22",
+        "电钻手册_47",
+        "汇总英文手册_12",
+        "蒸汽清洁机手册_8",
+        "空气净化器手册_3",
+        "电钻手册_14",
+        "汇总英文手册_13",
+        "洗碗机手册_21",
+        "冰箱手册_32"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:23.782672"
+}

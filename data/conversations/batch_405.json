@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_405",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for cleaning the full bin sensors on a vacuum cleaner?\"",
+      "timestamp": "2026-05-03T20:52:37.433058",
+      "sub_queries": [
+        "\"What is the proper procedure for cleaning the full bin sensors on a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:37.433058",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_4",
+        "汇总英文手册_2",
+        "汇总英文手册_12",
+        "汇总英文手册_13",
+        "空气净化器手册_13",
+        "蒸汽清洁机手册_8",
+        "空调手册_33",
+        "蒸汽清洁机手册_11",
+        "蒸汽清洁机手册_5",
+        "洗碗机手册_45",
+        "电钻手册_47",
+        "空调手册_32",
+        "空气净化器手册_12",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for cleaning the full bin sensors on a vacuum cleaner?\"",
+      "timestamp": "2026-05-04T12:34:14.672468",
+      "sub_queries": [
+        "\"What is the proper procedure for cleaning the full bin sensors on a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:34:14.672468",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_11",
+        "空调手册_32",
+        "蒸汽清洁机手册_4",
+        "空气净化器手册_12",
+        "汇总英文手册_13",
+        "洗碗机手册_45",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_2",
+        "蒸汽清洁机手册_5",
+        "电钻手册_47",
+        "汇总英文手册_12",
+        "空气净化器手册_13",
+        "汇总英文手册_14",
+        "空调手册_33"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for cleaning the full bin sensors on a vacuum cleaner?\"",
+      "timestamp": "2026-05-04T16:36:21.868370",
+      "sub_queries": [
+        "\"What is the proper procedure for cleaning the full bin sensors on a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 清洁吸尘器满桶传感器的步骤**  \n根据现有资料，未找到针对吸尘器（vacuum cleaner）满桶传感器（full bin sensors）的具体清洁指引。以下信息基于空气净化器传感器清洁的类似操作逻辑，但需注意**不适用于吸尘器**：  \n\n---\n\n### **操作步骤（空气净化器传感器清洁示例）**  \n1. **断电并拆卸传感器盖**  \n   - 拔掉电源，双手握住设备上盖向上拉起，拉出背部滤网盖，再拆下传感器盖。  \n   📷[img_0001.png] [来源: 空气净化器手册.txt 第18页]  \n\n2. **清洁传感器镜头**  \n   - 用蘸水棉签轻擦传感器镜头和进风口，随后用干棉签彻底擦干。  \n   📷[img_0001.png] [来源: 同上]  \n\n3. **重新组装设备**  \n   - 装回传感器盖、滤网盖及上盖，确保密封无误。  \n\n---\n\n### **注意事项**  \n⚠️ **警告**：  \n- 禁止使用丙酮、酒精等腐蚀性化学剂清洁传感器，以免损坏部件。  \n- 清洁后需完全干燥，避免短路风险。  \n\n---\n\n### **解决方案**  \n由于吸尘器满桶传感器的清洁流程在资料中未明确提及，建议直接联系产品售后技术支持，提供型号和购买信息以获取专业指导。  \n[售后服务热线：见蒸汽清洁机手册.txt 第20页]  \n\n---\n\n**注**：以上步骤为空气净化器传感器清洁示例，吸尘器传感器操作可能不同，请以官方指引为准。",
+      "timestamp": "2026-05-04T16:36:21.868370",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_4",
+        "汇总英文手册_14",
+        "空气净化器手册_12",
+        "蒸汽清洁机手册_11",
+        "空调手册_33",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_8",
+        "洗碗机手册_45",
+        "空气净化器手册_13",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "电钻手册_47",
+        "汇总英文手册_2",
+        "蒸汽清洁机手册_5",
+        "空调手册_32"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:33.098875"
+}

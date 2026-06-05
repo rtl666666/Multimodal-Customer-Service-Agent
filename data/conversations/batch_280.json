@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_280",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do I charge the camera battery when I'm not using it?\"",
+      "timestamp": "2026-05-03T20:43:37.633330",
+      "sub_queries": [
+        "\"How do I charge the camera battery when I'm not using it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:43:37.633330",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_58",
+        "相机手册_2",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "汇总英文手册_1",
+        "相机手册_59",
+        "相机手册_6",
+        "相机手册_57",
+        "相机手册_9",
+        "汇总英文手册_0",
+        "相机手册_60",
+        "相机手册_7",
+        "相机手册_46",
+        "相机手册_8",
+        "相机手册_5"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I charge the camera battery when I'm not using it?\"",
+      "timestamp": "2026-05-04T12:25:15.314985",
+      "sub_queries": [
+        "\"How do I charge the camera battery when I'm not using it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:25:15.314985",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_58",
+        "汇总英文手册_12",
+        "相机手册_60",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "相机手册_8",
+        "相机手册_9",
+        "相机手册_7",
+        "相机手册_2",
+        "相机手册_5",
+        "相机手册_6",
+        "相机手册_46",
+        "汇总英文手册_1",
+        "相机手册_57",
+        "相机手册_59"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I charge the camera battery when I'm not using it?\"",
+      "timestamp": "2026-05-04T15:53:21.427522",
+      "sub_queries": [
+        "\"How do I charge the camera battery when I'm not using it?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**充电相机电池的流程如下：**  \n1. **连接电源适配器**  \n   使用随附的USB线将相机与交流电源适配器（额定直流5.0V/1000mA）连接，并插入室内电源插座。确保电压与适配器标注一致。  \n   📷[img_0030.png] [来源: 相机手册.txt 第17页]  \n\n2. **正确安装电池**  \n   打开电池盖，将电池按箭头方向装入相机，确保电池上的黄线与相机标记对齐，然后关闭电池盖。  \n   📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n\n3. **控制环境温度**  \n   充电时环境温度需保持在+10℃至+35℃之间。避免在低于+5℃或高于+40℃的环境中充电，否则会延长充电时间或损坏电池。  \n   📷[img_0032.png] [来源: 相机手册.txt 第17页]  \n\n---\n\n**2. 延伸提醒**  \n💡 **注意事项**：  \n- **安全警告** ⚠️  \n  - 充电时若使用电脑连接，需直接连接USB端口，禁止通过键盘或集线器。若电脑进入睡眠模式，充电会中断，需唤醒后重新连接。  \n  - 低温下电池容量下降，可将备用电池预热（避免直接接触暖手宝等加热设备）。  \n  - 充电或使用后电池发热属正常现象，但温度超过40℃需立即停止使用。  \n  [来源: 相机手册.txt 第17页]  \n\n💡 **日常维护建议**  \n- 长期存放电池前需完全放电，存放在15℃-25℃干燥环境中，避免充满电存放以减少损耗。  \n- 电池寿命约300次循环，若续航明显下降需更换。  \n  [来源: 相机手册.txt 第17页]  \n\n---\n\n**总结**  \n当不使用相机时，需通过正确连接电源、安装电池并控制环境温度完成充电，并遵循安全存放和维护建议以延长电池寿命。",
+      "timestamp": "2026-05-04T15:53:21.427522",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_7",
+        "相机手册_57",
+        "相机手册_6",
+        "相机手册_9",
+        "相机手册_59",
+        "相机手册_58",
+        "汇总英文手册_1",
+        "相机手册_5",
+        "相机手册_2",
+        "汇总英文手册_0",
+        "相机手册_60",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "相机手册_8",
+        "相机手册_46"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:43:33.317277"
+}

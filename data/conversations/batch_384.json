@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_384",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do you know about Serial port connector (10-1 pin COM) of a motherboard?\"",
+      "timestamp": "2026-05-03T20:50:59.333651",
+      "sub_queries": [
+        "\"How do you know about Serial port connector (10-1 pin COM) of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:50:59.333651",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_11",
+        "VR头显手册_7",
+        "蓝牙激光鼠标手册_10",
+        "汇总英文手册_6",
+        "汇总英文手册_17",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "VR头显手册_14",
+        "汇总英文手册_0",
+        "汇总英文手册_14",
+        "VR头显手册_15",
+        "洗碗机手册_14",
+        "汇总英文手册_18",
+        "汇总英文手册_8",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you know about Serial port connector (10-1 pin COM) of a motherboard?\"",
+      "timestamp": "2026-05-04T12:32:36.899907",
+      "sub_queries": [
+        "\"How do you know about Serial port connector (10-1 pin COM) of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:32:36.899907",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "蓝牙激光鼠标手册_10",
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "洗碗机手册_14",
+        "汇总英文手册_11",
+        "汇总英文手册_0",
+        "VR头显手册_15",
+        "VR头显手册_7",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "汇总英文手册_14",
+        "汇总英文手册_19",
+        "VR头显手册_14",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you know about Serial port connector (10-1 pin COM) of a motherboard?\"",
+      "timestamp": "2026-05-04T16:29:17.308450",
+      "sub_queries": [
+        "\"How do you know about Serial port connector (10-1 pin COM) of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**关于主板Serial port connector (10-1 pin COM)的信息说明**  \n根据提供的资料库内容，目前暂未找到与主板Serial port connector (10-1 pin COM)相关的技术参数或使用说明。以下是基于现有资料的分析：  \n\n---\n\n### **1. 资料覆盖范围说明**  \n提供的资料主要涉及洗碗机、VR头显、蓝牙鼠标、无线耳机和电视等产品的安全操作、故障排查及维护指南，均未提及主板硬件接口（如COM端口）的技术细节。  \n\n---\n\n### **2. 相关建议**  \n由于资料库中无该部件的说明，建议通过以下方式获取信息：  \n- **联系制造商**：直接咨询主板生产厂商的技术支持部门，获取官方文档。  \n- **查阅主板手册**：查看主板附带的用户手册或官网技术资料，通常包含接口定义和连接规范。  \n- **专业论坛/社区**：在硬件技术论坛（如Tom's Hardware）搜索同类主板用户的讨论。  \n\n---\n\n### **3. 资料来源标注**  \n所有结论基于以下文件检索：  \n- 洗碗机手册.txt（第14页）、VR头显手册.txt（第1页）、蓝牙激光鼠标手册.txt（第21页）  \n- 汇总英文手册.txt（第13页相关段落）  \n\n如需进一步帮助，请提供更多上下文或具体使用场景。",
+      "timestamp": "2026-05-04T16:29:17.308450",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_11",
+        "汇总英文手册_8",
+        "汇总英文手册_14",
+        "VR头显手册_15",
+        "汇总英文手册_7",
+        "VR头显手册_7",
+        "汇总英文手册_1",
+        "VR头显手册_14",
+        "汇总英文手册_17",
+        "汇总英文手册_19",
+        "汇总英文手册_0",
+        "蓝牙激光鼠标手册_10",
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "洗碗机手册_14"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:50:54.998666"
+}

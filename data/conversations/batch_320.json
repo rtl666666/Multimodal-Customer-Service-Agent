@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_320",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the first three steps in assembly process of the grill according to the manual?\"",
+      "timestamp": "2026-05-03T20:46:43.711713",
+      "sub_queries": [
+        "\"What are the first three steps in assembly process of the grill according to the manual?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:43.711713",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_19",
+        "汇总英文手册_15",
+        "烤箱手册_14",
+        "烤箱手册_15",
+        "烤箱手册_5",
+        "汇总英文手册_2",
+        "烤箱手册_17",
+        "烤箱手册_16",
+        "儿童电动摩托车手册_3",
+        "烤箱手册_6",
+        "汇总英文手册_9",
+        "儿童电动摩托车手册_2",
+        "烤箱手册_7",
+        "汇总英文手册_3",
+        "洗碗机手册_8"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the first three steps in assembly process of the grill according to the manual?\"",
+      "timestamp": "2026-05-04T12:28:21.106620",
+      "sub_queries": [
+        "\"What are the first three steps in assembly process of the grill according to the manual?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:28:21.106620",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_6",
+        "烤箱手册_17",
+        "洗碗机手册_8",
+        "汇总英文手册_3",
+        "儿童电动摩托车手册_2",
+        "烤箱手册_14",
+        "烤箱手册_7",
+        "烤箱手册_19",
+        "汇总英文手册_2",
+        "烤箱手册_5",
+        "烤箱手册_16",
+        "烤箱手册_15",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "儿童电动摩托车手册_3"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the first three steps in assembly process of the grill according to the manual?\"",
+      "timestamp": "2026-05-04T16:08:34.655120",
+      "sub_queries": [
+        "\"What are the first three steps in assembly process of the grill according to the manual?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，关于烤架（grill）的组装步骤信息暂未找到。以下是基于现有资料中与组装相关的最接近内容的说明：\n\n---\n\n### **操作指引类 - 组装步骤**\n#### **1. 操作步骤**\n烤架（grill）的具体组装步骤在当前提供的资料中未明确提及。以下为其他设备的组装示例（非烤架）：\n- **步骤1：安装挡泥板**（儿童电动摩托车组装）  \n  将挡泥板侧转并滑入左侧把手管，确保“凸点”卡入2号孔，避开1号孔。  \n  📷[img_0107.png] [来源: 儿童电动摩托车手册.txt 第5页]  \n\n- **步骤2：安装右侧把手管**  \n  拆下固定夹的螺栓和螺母，将把手管穿过固定夹与挡泥板，并用螺栓固定。  \n  📷[img_0108.png] [来源: 儿童电动摩托车手册.txt 第5页]  \n\n- **步骤3：安装前轮**  \n  将前轴穿过把手管及前轮，两侧加装垫片后用螺母固定。  \n  📷[img_0109.png] [来源: 儿童电动摩托车手册.txt 第5页]  \n\n#### **2. 延伸提醒**\n- ⚠️ 烤架组装若涉及电气连接，请务必先阅读安全警告（如烤箱手册中提到的电压确认与电源线更换要求）。  \n- 💡 若需烤架使用指南，请参考“Use and Care Guide”中的户外使用说明及首次使用前的准备步骤。  \n\n---\n\n### **说明**\n当前资料中未明确提供烤架（grill）的组装流程。若需进一步帮助，请确认设备类型或提供更多上下文信息。",
+      "timestamp": "2026-05-04T16:08:34.655120",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_19",
+        "烤箱手册_5",
+        "汇总英文手册_15",
+        "烤箱手册_7",
+        "烤箱手册_6",
+        "儿童电动摩托车手册_3",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "烤箱手册_17",
+        "烤箱手册_16",
+        "汇总英文手册_2",
+        "烤箱手册_15",
+        "儿童电动摩托车手册_2",
+        "烤箱手册_14",
+        "洗碗机手册_8"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:39.380195"
+}

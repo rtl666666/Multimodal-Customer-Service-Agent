@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_296",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"After the earphones is in my hand, what are the components I should have?\"",
+      "timestamp": "2026-05-03T20:44:52.025863",
+      "sub_queries": [
+        "\"After the earphones is in my hand, what are the components I should have?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:44:52.025863",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_0",
+        "VR头显手册_9",
+        "健身追踪器手册_5",
+        "汇总英文手册_2",
+        "相机手册_4",
+        "汇总英文手册_7",
+        "VR头显手册_22",
+        "汇总英文手册_1",
+        "健身单车手册_5",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_0",
+        "VR头显手册_8",
+        "电钻手册_14",
+        "健身单车手册_1",
+        "VR头显手册_20"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"After the earphones is in my hand, what are the components I should have?\"",
+      "timestamp": "2026-05-04T12:26:29.415974",
+      "sub_queries": [
+        "\"After the earphones is in my hand, what are the components I should have?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:26:29.415974",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "VR头显手册_20",
+        "电钻手册_14",
+        "VR头显手册_8",
+        "儿童电动摩托车手册_2",
+        "相机手册_4",
+        "健身单车手册_1",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "VR头显手册_22",
+        "VR头显手册_9",
+        "健身追踪器手册_5",
+        "健身单车手册_5",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "健身追踪器手册_0"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"After the earphones is in my hand, what are the components I should have?\"",
+      "timestamp": "2026-05-04T15:58:56.668768",
+      "sub_queries": [
+        "\"After the earphones is in my hand, what are the components I should have?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 您收到的耳机应包含以下核心组件**  \n根据产品手册，以下是您应拥有的组件清单：  \n\n---\n\n### 1.1 耳机本体组件  \n- **左右耳塞（Right/Left Earbud）**：分别用于左右耳佩戴，支持主动降噪功能。  \n- **多功能按钮（Multifunction Button）**：用于控制播放、接听电话及语音助手操作。  \n- **状态LED指示灯（Status LED Indicators）**：显示耳机连接状态、电量及操作反馈。  \n- **电池电量显示按钮（Battery Level Display Button）**：长按可查看耳机剩余电量。  \n**来源**：汇总英文手册.txt 第13页  \n\n---\n\n### 1.2 充电配件  \n- **充电盒（Charging Case）**：内置电池，通过USB-C接口充电，可为耳塞提供多次续航。  \n- **充电盒电池电量显示**：通过LED指示灯或按钮查看充电盒剩余电量。  \n**来源**：汇总英文手册.txt 第13页  \n\n---\n\n### 1.3 其他附件（若随附）  \n手册未明确列出额外配件（如备用耳塞或充电线），但建议检查包装内是否包含：  \n- **USB-C充电线**（可能需单独购买）  \n- **说明书及保修卡**  \n\n---\n\n**注**：若组件缺失或不符，请核对包装清单或联系售后。  \n（注：因资料未提供耳机组件的插图，故无法插入相关图片。）",
+      "timestamp": "2026-05-04T15:58:56.668768",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_5",
+        "汇总英文手册_2",
+        "相机手册_4",
+        "健身单车手册_1",
+        "汇总英文手册_7",
+        "VR头显手册_9",
+        "汇总英文手册_1",
+        "健身追踪器手册_0",
+        "VR头显手册_8",
+        "VR头显手册_22",
+        "汇总英文手册_0",
+        "健身追踪器手册_5",
+        "VR头显手册_20",
+        "电钻手册_14",
+        "儿童电动摩托车手册_2"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:44:47.676066"
+}

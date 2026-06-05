@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_329",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"In daily usage, how to open and close the hood of the jetski?\"",
+      "timestamp": "2026-05-03T20:47:25.608907",
+      "sub_queries": [
+        "\"In daily usage, how to open and close the hood of the jetski?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:25.608907",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "汇总英文手册_17",
+        "汇总英文手册_1",
+        "汇总英文手册_4",
+        "汇总英文手册_16",
+        "汇总英文手册_0",
+        "汇总英文手册_9",
+        "儿童电动摩托车手册_9",
+        "洗碗机手册_29",
+        "汇总英文手册_3",
+        "摩托艇手册_22",
+        "摩托艇手册_15",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"In daily usage, how to open and close the hood of the jetski?\"",
+      "timestamp": "2026-05-04T12:29:02.952728",
+      "sub_queries": [
+        "\"In daily usage, how to open and close the hood of the jetski?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:29:02.952728",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_15",
+        "汇总英文手册_4",
+        "汇总英文手册_3",
+        "洗碗机手册_29",
+        "汇总英文手册_0",
+        "儿童电动摩托车手册_9",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_22",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"In daily usage, how to open and close the hood of the jetski?\"",
+      "timestamp": "2026-05-04T16:12:27.905039",
+      "sub_queries": [
+        "\"In daily usage, how to open and close the hood of the jetski?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n根据现有资料，暂未找到摩托艇引擎盖（hood）的开启与关闭的具体操作步骤描述。手册中涉及的操作指引主要围绕登艇、油门控制及安全训练，未提及引擎盖相关操作。  \n\n**2. 延伸提醒**  \n⚠️ **重要提示**：  \n- 若需操作引擎盖，请参考完整版《摩托艇手册》中“维护与保养”章节或直接联系售后技术支持。  \n- 根据安全规范，非专业人员勿擅自拆卸或调整发动机舱部件（如熄火绳、油门手柄等），避免损坏设备或引发安全隐患 [来源: 摩托艇手册.txt 第11页]。  \n\n---  \n**说明**：当前资料库中关于引擎盖操作的图文信息缺失，建议通过官方渠道获取详细指南。",
+      "timestamp": "2026-05-04T16:12:27.905039",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "儿童电动摩托车手册_9",
+        "汇总英文手册_1",
+        "摩托艇手册_22",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "摩托艇手册_15",
+        "洗碗机手册_29",
+        "汇总英文手册_4",
+        "汇总英文手册_15",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:47:21.191052"
+}

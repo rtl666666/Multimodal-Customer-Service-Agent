@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_322",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are identification numbers of my jetski? I don't understand that.\"",
+      "timestamp": "2026-05-03T20:46:53.056513",
+      "sub_queries": [
+        "\"What are identification numbers of my jetski? I don't understand that.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:53.056513",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_1",
+        "发电机手册_1",
+        "汇总英文手册_5",
+        "水泵手册_23",
+        "汇总英文手册_10",
+        "摩托艇手册_29",
+        "水泵手册_12",
+        "汇总英文手册_4",
+        "摩托艇手册_9",
+        "洗碗机手册_3",
+        "发电机手册_0",
+        "水泵手册_22",
+        "水泵手册_2",
+        "汇总英文手册_3",
+        "发电机手册_2"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are identification numbers of my jetski? I don't understand that.\"",
+      "timestamp": "2026-05-04T12:28:30.359501",
+      "sub_queries": [
+        "\"What are identification numbers of my jetski? I don't understand that.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:28:30.359501",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_23",
+        "发电机手册_2",
+        "汇总英文手册_4",
+        "摩托艇手册_29",
+        "洗碗机手册_3",
+        "汇总英文手册_3",
+        "发电机手册_1",
+        "健身单车手册_1",
+        "水泵手册_22",
+        "摩托艇手册_9",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "发电机手册_0",
+        "水泵手册_12",
+        "水泵手册_2"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are identification numbers of my jetski? I don't understand that.\"",
+      "timestamp": "2026-05-04T16:09:30.704363",
+      "sub_queries": [
+        "\"What are identification numbers of my jetski? I don't understand that.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**摩托艇识别号码说明**  \n您的摩托艇包含多个重要识别号码，用于产品认证、配件订购及防盗管理。以下是具体信息及查找方法：\n\n---\n\n### **1. 识别号码类型与位置**  \n- **车架号（Frame Number）**：标注在摩托艇框架的指定位置，用于唯一识别车辆身份。  \n- **发动机号（Engine Number）**：作为主要识别号，标注在发动机外壳的显眼处。  \n- **钥匙号（Key Number）**：与启动钥匙关联，确保安全匹配。  \n**来源**：汇总英文手册.txt 第13页 [资料3]  \n\n---\n\n### **2. 查找步骤**  \n**步骤1：定位车架号**  \n- 打开摩托艇的指定铭牌区域（通常位于框架下方或侧边），记录6-8位数字/字母组合。  \n📷[img_0022.png]（如图所示，车架号位置示意图）  \n**来源**：摩托艇手册关联插图 [插图1]  \n\n**步骤2：查找发动机号**  \n- 检查发动机外壳的金属铭牌，编号前三位为型号标识，后续为生产序列号。  \n📷[img_0023.png]（如图所示，发动机铭牌位置）  \n**来源**：汇总英文手册.txt 第13页 [资料3]  \n\n**步骤3：记录钥匙号**  \n- 钥匙上的编码需与发动机号匹配，通常标注在钥匙头部或钥匙链标签上。  \n📷[img_0024.png]（如图所示，钥匙编号示例）  \n**来源**：摩托艇手册关联插图 [插图3]  \n\n---\n\n### **3. 注意事项**  \n- **重要提示**：务必记录所有识别号码并存档，以便后续维修或配件订购。  \n- **安全警告**：若号码缺失或被篡改，请立即联系授权经销商处理，避免保修失效。  \n**来源**：汇总英文手册.txt 第13页 [资料3]  \n\n---\n\n### **4. 其他说明**  \n若摩托艇型号为 **2005 WaveRunner** 或 **210FSH系列**，识别号码位置与上述一致。其他型号的详细信息暂未在资料中找到，建议直接联系制造商确认。",
+      "timestamp": "2026-05-04T16:09:30.704363",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_9",
+        "发电机手册_0",
+        "健身单车手册_1",
+        "发电机手册_2",
+        "水泵手册_23",
+        "摩托艇手册_29",
+        "水泵手册_12",
+        "水泵手册_2",
+        "水泵手册_22",
+        "汇总英文手册_3",
+        "汇总英文手册_4",
+        "汇总英文手册_10",
+        "洗碗机手册_3",
+        "汇总英文手册_5",
+        "发电机手册_1"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:48.709450"
+}

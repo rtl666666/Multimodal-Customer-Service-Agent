@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_400",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What can you know about natural release(NRorNPR) of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:52:13.926983",
+      "sub_queries": [
+        "\"What can you know about natural release(NRorNPR) of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:13.926983",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_12",
+        "汇总英文手册_15",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "汇总英文手册_13",
+        "汇总英文手册_17",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "汇总英文手册_0",
+        "空调手册_13",
+        "汇总英文手册_3",
+        "空调手册_30",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What can you know about natural release(NRorNPR) of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:51.283263",
+      "sub_queries": [
+        "\"What can you know about natural release(NRorNPR) of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:51.283263",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_6",
+        "汇总英文手册_3",
+        "汇总英文手册_1",
+        "汇总英文手册_13",
+        "空调手册_13",
+        "汇总英文手册_2",
+        "空调手册_30",
+        "汇总英文手册_0",
+        "汇总英文手册_10",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "空调手册_12",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What can you know about natural release(NRorNPR) of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:34:32.453052",
+      "sub_queries": [
+        "\"What can you know about natural release(NRorNPR) of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于多功能压力锅和空气炸锅的自然释放（NR或NPR）功能，根据现有资料暂未找到具体说明。以下是基于检索结果的总结：\n\n---\n\n### 1. 现有资料覆盖范围  \n**仅提及压力释放相关章节标题，无具体操作细节**  \n- 在资料1（汇总英文手册.txt 第13页）的目录中，提到\"Pressure cooking 101\"和\"Releasing pressure\"章节，但具体内容未在提供的片段中展示 [来源: 汇总英文手册.txt 第13页]。  \n- 其他资料（如空调手册）未涉及压力锅或空气炸锅功能，主要聚焦于空调安全与维护。\n\n---\n\n### 2. 可能的关联信息缺口  \n**关键缺失点**  \n- 自然释放（NR/NPR）的具体步骤、时间要求或与其他释放方式（如快速释放）的区别未明确说明。  \n- 空气炸锅作为非高压烹饪设备，资料中未提及与压力释放相关的功能 [来源: 汇总英文手册.txt 第13页]。\n\n---\n\n### 3. 建议行动  \n**请用户补充完整手册或联系售后**  \n- 若需详细指导，请参考产品完整手册中\"Releasing pressure\"章节或联系官方客服。  \n- 若设备出现故障（如无法释放压力），请遵循安全操作规范，避免自行拆解 [来源: 汇总英文手册.txt 第13页]。\n\n---\n\n⚠️ 注意：当前资料库中关于该产品的具体操作说明不完整，以上回答基于现有片段推导，可能存在信息遗漏。",
+      "timestamp": "2026-05-04T16:34:32.453052",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_12",
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "空调手册_30",
+        "汇总英文手册_1",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "汇总英文手册_13",
+        "汇总英文手册_6",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "汇总英文手册_10",
+        "空调手册_13"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:09.574818"
+}

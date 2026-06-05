@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_312",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What should I pay attention to in order to ensure my safety when using this fax?\"",
+      "timestamp": "2026-05-03T20:46:06.307828",
+      "sub_queries": [
+        "\"What should I pay attention to in order to ensure my safety when using this fax?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:06.307828",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "健身单车手册_0",
+        "健身单车手册_9",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "洗碗机手册_4",
+        "相机手册_48",
+        "相机手册_44",
+        "汇总英文手册_16",
+        "电钻手册_14",
+        "健身单车手册_1",
+        "烤箱手册_1",
+        "电钻手册_12",
+        "吹风机手册_2",
+        "电钻手册_13"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What should I pay attention to in order to ensure my safety when using this fax?\"",
+      "timestamp": "2026-05-04T12:27:43.672352",
+      "sub_queries": [
+        "\"What should I pay attention to in order to ensure my safety when using this fax?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:27:43.672352",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "电钻手册_14",
+        "汇总英文手册_6",
+        "烤箱手册_1",
+        "电钻手册_13",
+        "相机手册_48",
+        "健身单车手册_0",
+        "汇总英文手册_16",
+        "健身单车手册_1",
+        "汇总英文手册_2",
+        "电钻手册_12",
+        "洗碗机手册_4",
+        "相机手册_44",
+        "汇总英文手册_15",
+        "健身单车手册_9",
+        "吹风机手册_2"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What should I pay attention to in order to ensure my safety when using this fax?\"",
+      "timestamp": "2026-05-04T16:05:08.560719",
+      "sub_queries": [
+        "\"What should I pay attention to in order to ensure my safety when using this fax?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**确保传真机安全使用的注意事项**  \n根据现有资料，以下是使用传真机时需注意的安全事项：  \n\n---\n\n### **1. 使用前准备**  \n- **阅读安全指南与手册**  \n  在操作或维护前，必须仔细阅读并理解《Product Safety Guide》和《Owner's Instructions》中的所有警告及操作说明，确保正确使用设备 [来源: 汇总英文手册.txt 第13页]。  \n- **检查产品标签与标识**  \n  确认设备上的所有安全警告标签清晰可见且未脱落。若标签损坏或缺失，需联系售后更换 [来源: 汇总英文手册.txt 第13页]。  \n\n---\n\n### **2. 安全警告 ⚠️**  \n- **遵循产品特定警告**  \n  传真机可能涉及电气部件或高温组件，务必严格遵守设备上的安全标识（如“高压危险”或“高温警告”）以避免触电或烫伤风险 [来源: 汇总英文手册.txt 第13页]。  \n- **存在疑问时立即联系客服**  \n  若对操作流程或安全提示存疑，切勿自行尝试，应直接联系品牌客服或授权售后人员 [来源: 汇总英文手册.txt 第13页]。  \n\n---\n\n### **3. 日常维护建议 💡**  \n- **定期清洁与检查**  \n  按手册建议清洁设备表面及内部部件（如纸张路径），避免灰尘堆积影响性能或引发故障 [来源: 汇总英文手册.txt 第13页]。  \n- **确保环境安全**  \n  将传真机放置在通风良好、远离水源及易燃物的稳固台面上，避免潮湿或高温环境导致短路或火灾风险 [来源: 汇总英文手册.txt 第13页]。  \n\n---\n\n**注**：关于传真机的具体安全操作细节（如故障排查或特殊功能），当前资料暂未提供完整说明。如需进一步帮助，请参考完整版用户手册或联系官方售后。",
+      "timestamp": "2026-05-04T16:05:08.560719",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "洗碗机手册_4",
+        "汇总英文手册_2",
+        "汇总英文手册_16",
+        "健身单车手册_1",
+        "烤箱手册_1",
+        "电钻手册_13",
+        "电钻手册_12",
+        "吹风机手册_2",
+        "相机手册_48",
+        "健身单车手册_0",
+        "健身单车手册_9",
+        "电钻手册_14",
+        "汇总英文手册_6",
+        "相机手册_44",
+        "汇总英文手册_15"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:01.958019"
+}

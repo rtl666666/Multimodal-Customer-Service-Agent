@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_397",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What do you know about sealing ring of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:59.979318",
+      "sub_queries": [
+        "\"What do you know about sealing ring of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:59.979318",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "烤箱手册_5",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "烤箱手册_2",
+        "汇总英文手册_17",
+        "冰箱手册_2",
+        "汇总英文手册_13",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "烤箱手册_3",
+        "烤箱手册_7",
+        "汇总英文手册_3",
+        "烤箱手册_10",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0162.png",
+        "img_0163.png",
+        "img_0164.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about sealing ring of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:37.498465",
+      "sub_queries": [
+        "\"What do you know about sealing ring of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:37.498465",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_2",
+        "烤箱手册_3",
+        "汇总英文手册_6",
+        "汇总英文手册_3",
+        "冰箱手册_2",
+        "烤箱手册_7",
+        "汇总英文手册_13",
+        "汇总英文手册_2",
+        "烤箱手册_5",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "烤箱手册_10",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0162.png",
+        "img_0163.png",
+        "img_0164.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about sealing ring of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:33:47.871035",
+      "sub_queries": [
+        "\"What do you know about sealing ring of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于多用途压力锅与空气炸锅的密封环，根据现有资料整理如下：\n\n---\n\n### **1. 密封环的基本功能**  \n密封环是压力锅的关键部件，用于确保烹饪时锅体与盖子之间的气密性，防止高压蒸汽泄漏，保障安全烹饪。其材质需耐高温且具备弹性。  \n**来源说明**：资料中虽未直接描述密封环细节，但压力锅工作原理需依赖密封结构（如Pressure cooking 101章节隐含此需求）[来源：汇总英文手册.txt 第13页]。\n\n---\n\n### **2. 密封环的维护与注意事项**  \n#### **使用前准备**  \n- **清洁要求**：首次使用前需彻底清洗密封环，并去除保护涂层或油脂。  \n  **来源**：设备清洁步骤提及需去除防护材料[来源：烤箱手册.txt 第15页]。  \n\n#### **安全警告 ⚠️**  \n- **避免损坏**：勿用尖锐工具触碰密封环，防止划伤或变形导致密封失效。  \n- **定期检查**：若发现老化、裂缝或变形，需立即更换（但具体更换步骤资料未提供）。  \n\n#### **日常维护建议 💡**  \n- **清洁方式**：使用软布和中性清洁剂擦拭，避免高温烘干或浸泡过久。  \n- **存放**：保持干燥，避免阳光直射或接触化学溶剂。  \n\n---\n\n### **3. 常见问题与解决方案**  \n#### **故障排查（若密封环相关）**  \n- **可能原因**：密封不严可能导致压力不足或蒸汽泄漏。  \n- **排查步骤**：  \n  1. 检查密封环是否正确安装，无扭曲或偏移。  \n  2. 观察密封环表面是否清洁，无食物残渣堵塞。  \n  3. 若仍有问题，需联系售后更换密封环（资料未提供自行更换方法）。  \n\n---\n\n### **4. 信息不足说明**  \n关于密封环的具体材质、尺寸或更换流程，当前资料（如汇总英文手册.txt、烤箱手册.txt）中暂未找到完整描述。建议参考设备附带的纸质手册或联系官方客服获取详细信息。  \n\n如需进一步帮助，请提供更具体的使用场景或问题。",
+      "timestamp": "2026-05-04T16:33:47.871035",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "烤箱手册_2",
+        "烤箱手册_5",
+        "烤箱手册_7",
+        "烤箱手册_10",
+        "冰箱手册_2",
+        "汇总英文手册_17",
+        "烤箱手册_3",
+        "汇总英文手册_3",
+        "汇总英文手册_9",
+        "汇总英文手册_13",
+        "汇总英文手册_6",
+        "汇总英文手册_2",
+        "汇总英文手册_15"
+      ],
+      "answer_images": [
+        "img_0162.png",
+        "img_0163.png",
+        "img_0164.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:55.611345"
+}

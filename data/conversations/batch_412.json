@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_412",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the troubleshooting steps if the vacuum indicates a problem?\"",
+      "timestamp": "2026-05-03T20:53:09.971161",
+      "sub_queries": [
+        "\"What are the troubleshooting steps if the vacuum indicates a problem?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:53:09.971161",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_10",
+        "发电机手册_39",
+        "洗碗机手册_49",
+        "汇总英文手册_12",
+        "汇总英文手册_13",
+        "水泵手册_20",
+        "汇总英文手册_1",
+        "可编程温控器手册_21",
+        "空调手册_33",
+        "水泵手册_16",
+        "发电机手册_30",
+        "汇总英文手册_0",
+        "水泵手册_17",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the troubleshooting steps if the vacuum indicates a problem?\"",
+      "timestamp": "2026-05-04T12:34:47.227016",
+      "sub_queries": [
+        "\"What are the troubleshooting steps if the vacuum indicates a problem?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:34:47.227016",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "可编程温控器手册_21",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "蒸汽清洁机手册_14",
+        "发电机手册_39",
+        "水泵手册_20",
+        "洗碗机手册_49",
+        "汇总英文手册_10",
+        "水泵手册_16",
+        "汇总英文手册_12",
+        "发电机手册_30",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "空调手册_33",
+        "水泵手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the troubleshooting steps if the vacuum indicates a problem?\"",
+      "timestamp": "2026-05-04T16:38:44.614057",
+      "sub_queries": [
+        "\"What are the troubleshooting steps if the vacuum indicates a problem?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**吸尘器故障排查步骤如下：**  \n\n### **1. 可能原因**  \n- **电源或电池问题**：未连接电源或电池电量不足 [来源: 汇总英文手册.txt 第13页]。  \n- **电子部件故障**：内部电子元件损坏（用户不可自行维修） [来源: 汇总英文手册.txt 第13页]。  \n\n---\n\n### **2. 排查步骤**  \n**步骤1：检查电源与电池**  \n- 确认电源线已正确插入插座，或电池电量充足并安装到位。  \n  📷[img_0107.png]（注：此图关联洗碗机，但通用电源检查步骤可参考） [来源: 洗碗机手册.txt 第14页]  \n\n**步骤2：查看设备状态与环境**  \n- 确保未暴露设备于潮湿、高温或液体环境中，避免电子部件损坏。  \n  [来源: 汇总英文手册.txt 第13页]  \n\n---\n\n### **3. 解决方案**  \n若上述步骤无效，**请立即联系售后技术支持**：  \n- 提供产品型号和购买日期（保修期内需出示凭证） [来源: 蒸汽清洁机手册.txt 第20页]。  \n- 避免自行拆解设备，内部无用户可维修部件 [来源: 汇总英文手册.txt 第13页]。  \n\n---\n\n**注意事项**：  \n- 吸尘器故障排查的详细步骤资料暂未找到，以上基于现有信息整理。  \n- 长期存放时，请断电并存放在干燥处 [来源: 水泵手册.txt 第12页]。",
+      "timestamp": "2026-05-04T16:38:44.614057",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_20",
+        "汇总英文手册_14",
+        "可编程温控器手册_21",
+        "空调手册_33",
+        "蒸汽清洁机手册_14",
+        "汇总英文手册_1",
+        "洗碗机手册_49",
+        "水泵手册_17",
+        "发电机手册_39",
+        "汇总英文手册_0",
+        "水泵手册_16",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "发电机手册_30",
+        "汇总英文手册_10"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:53:05.587458"
+}

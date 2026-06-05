@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_385",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do you know about TPM connector (14-1 pin TPM) for a motherboard?\"",
+      "timestamp": "2026-05-03T20:51:03.978215",
+      "sub_queries": [
+        "\"How do you know about TPM connector (14-1 pin TPM) for a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:03.978215",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_18",
+        "汇总英文手册_11",
+        "VR头显手册_7",
+        "汇总英文手册_10",
+        "可编程温控器手册_8",
+        "健身单车手册_17",
+        "汇总英文手册_17",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "汇总英文手册_0",
+        "VR头显手册_15",
+        "发电机手册_24",
+        "VR头显手册_14",
+        "汇总英文手册_8",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you know about TPM connector (14-1 pin TPM) for a motherboard?\"",
+      "timestamp": "2026-05-04T12:32:41.585896",
+      "sub_queries": [
+        "\"How do you know about TPM connector (14-1 pin TPM) for a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:32:41.585896",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "发电机手册_24",
+        "汇总英文手册_18",
+        "可编程温控器手册_8",
+        "汇总英文手册_11",
+        "VR头显手册_15",
+        "VR头显手册_7",
+        "汇总英文手册_0",
+        "汇总英文手册_10",
+        "汇总英文手册_7",
+        "健身单车手册_17",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "VR头显手册_14",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you know about TPM connector (14-1 pin TPM) for a motherboard?\"",
+      "timestamp": "2026-05-04T16:29:29.305060",
+      "sub_queries": [
+        "\"How do you know about TPM connector (14-1 pin TPM) for a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于TPM连接器（14-1针）的信息，当前提供的资料中暂未找到相关内容。以下是基于现有资料的说明：\n\n**1. 信息缺失说明**  \nTPM连接器（14-1针）属于主板硬件组件，但当前检索到的资料仅涉及VR头显、发电机、温控器等设备的使用和维护指南，未包含主板或TPM相关技术细节。\n\n**2. 建议解决方案**  \n- 若需了解TPM连接器功能或安装方法，请直接查阅主板说明书或联系主板制造商售后。  \n- 若问题涉及其他设备（如VR头显的连接故障），可提供具体症状后按手册指引排查（如图所示） 📷[img_0133.png] [来源: VR头显手册.txt 第1页]。\n\n**3. 当前资料覆盖范围**  \n现有资料仅能提供以下设备的支持：  \n- VR头显的散热/电源管理（如图） 📷[img_0134.png] [来源: VR头显手册.txt 第1页]  \n- 发电机接线规范 [来源: 发电机手册.txt 第8页]  \n- 温控器安装步骤 [来源: 可编程温控器手册.txt 第9页]  \n\n请明确具体设备型号或问题场景，以便进一步协助。",
+      "timestamp": "2026-05-04T16:29:29.305060",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "汇总英文手册_11",
+        "发电机手册_24",
+        "VR头显手册_15",
+        "汇总英文手册_7",
+        "汇总英文手册_14",
+        "VR头显手册_7",
+        "汇总英文手册_1",
+        "可编程温控器手册_8",
+        "VR头显手册_14",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_18",
+        "健身单车手册_17",
+        "汇总英文手册_10"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:50:59.635242"
+}

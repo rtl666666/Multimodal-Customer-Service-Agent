@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_318",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"To engure my safety when using the grill, how to do leak testing on valves, hose and regulatol?\"",
+      "timestamp": "2026-05-03T20:46:34.329130",
+      "sub_queries": [
+        "\"To engure my safety when using the grill, how to do leak testing on valves, hose and regulatol?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:34.329130",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "洗碗机手册_13",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "汇总英文手册_17",
+        "水泵手册_3",
+        "水泵手册_12",
+        "汇总英文手册_4",
+        "洗碗机手册_4",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "水泵手册_4",
+        "汇总英文手册_3"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"To engure my safety when using the grill, how to do leak testing on valves, hose and regulatol?\"",
+      "timestamp": "2026-05-04T12:28:11.743487",
+      "sub_queries": [
+        "\"To engure my safety when using the grill, how to do leak testing on valves, hose and regulatol?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:28:11.743487",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_3",
+        "汇总英文手册_6",
+        "汇总英文手册_4",
+        "汇总英文手册_3",
+        "洗碗机手册_13",
+        "汇总英文手册_2",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "水泵手册_12",
+        "水泵手册_4",
+        "洗碗机手册_4",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"To engure my safety when using the grill, how to do leak testing on valves, hose and regulatol?\"",
+      "timestamp": "2026-05-04T16:07:51.834071",
+      "sub_queries": [
+        "\"To engure my safety when using the grill, how to do leak testing on valves, hose and regulatol?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**燃气烤架阀门/软管/调节器漏气测试指南**  \n根据现有资料，关于燃气烤架的漏气测试具体步骤**暂未找到**。以下是基于安全规范的通用建议：\n\n---\n\n### **1. 使用前准备**  \n- **关闭燃气源**：操作前确保燃气瓶阀门完全关闭。  \n- **工具准备**：需肥皂水或专用检测液，禁止使用明火检测。  \n\n---\n\n### **2. 安全警告 ⚠️**  \n- **禁止通电/点火状态下操作**：测试前务必断开燃气供应并关闭电源（若适用）[来源: 汇总英文手册.txt 第13页]。  \n- **通风环境**：在户外空旷处进行测试，避免燃气积聚引发爆炸风险[来源: 汇总英文手册.txt 第13页]。  \n\n---\n\n### **3. 日常维护建议 💡**  \n- **定期检查软管**：若发现软管有裂痕、老化或松动，立即联系售后更换[来源: 洗碗机手册.txt 第14页]。  \n- **接口紧固**：确保阀门、软管与调节器连接处无松动，使用前手动轻摇确认牢固。  \n\n---\n\n### **关键缺失说明**  \n当前资料库中未包含燃气烤架漏气测试的具体操作步骤（如肥皂水涂抹检测法、压力测试等），建议参考产品附带的**用户手册**或直接联系授权售后服务中心获取指导。  \n\n如需其他安全操作建议，可提供进一步帮助。",
+      "timestamp": "2026-05-04T16:07:51.834071",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "洗碗机手册_4",
+        "洗碗机手册_13",
+        "水泵手册_3",
+        "水泵手册_12",
+        "汇总英文手册_17",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "汇总英文手册_6",
+        "汇总英文手册_4",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "水泵手册_4",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0107.png",
+        "img_0108.png",
+        "img_0109.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:29.916932"
+}

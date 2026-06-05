@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_287",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How to set an off-center subject mode of a camera?\"",
+      "timestamp": "2026-05-03T20:44:10.017285",
+      "sub_queries": [
+        "\"How to set an off-center subject mode of a camera?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:44:10.017285",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_27",
+        "相机手册_28",
+        "相机手册_24",
+        "相机手册_29",
+        "相机手册_12",
+        "相机手册_26",
+        "汇总英文手册_1",
+        "相机手册_17",
+        "相机手册_11",
+        "相机手册_38",
+        "相机手册_39",
+        "汇总英文手册_0",
+        "相机手册_9",
+        "相机手册_31",
+        "相机手册_30"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How to set an off-center subject mode of a camera?\"",
+      "timestamp": "2026-05-04T12:25:47.697221",
+      "sub_queries": [
+        "\"How to set an off-center subject mode of a camera?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:25:47.697221",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_26",
+        "相机手册_38",
+        "相机手册_39",
+        "相机手册_24",
+        "相机手册_17",
+        "相机手册_11",
+        "汇总英文手册_0",
+        "相机手册_29",
+        "相机手册_27",
+        "相机手册_9",
+        "相机手册_28",
+        "相机手册_12",
+        "相机手册_31",
+        "汇总英文手册_1",
+        "相机手册_30"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How to set an off-center subject mode of a camera?\"",
+      "timestamp": "2026-05-04T15:55:46.442029",
+      "sub_queries": [
+        "\"How to set an off-center subject mode of a camera?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**设置非中心主体模式需通过自动对焦/曝光锁定功能实现，具体步骤如下：**  \n1. **锁定对焦与曝光**  \n   - 将拍摄主体置于画面中心，半按快门按钮锁定当前对焦和曝光参数。  \n   - 保持半按快门状态，重新调整构图使主体移至非中心位置。  \n   - 完全按下快门完成拍摄。  \n   📷[img_0030.png] [来源: 相机手册.txt 第17页]  \n\n2. **适用场景与限制**  \n   - 该功能适用于主体边缘模糊、高对比度或暗光环境（如光滑物体、烟雾、低对比主体等）。  \n   - 若主体过暗或移动过快，建议开启自动对焦辅助灯（菜单中开启）增强对焦效果。  \n   📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n\n---\n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：在复杂场景（如逆光人像）中优先使用此功能，确保主体清晰。  \n- ⚠️ **注意事项**：若主体与背景对比度过低，可能需手动调整曝光补偿或切换拍摄角度。  \n  [来源: 相机手册.txt 第17页]  \n\n---\n\n**注**：未找到“off-center subject mode”的独立菜单设置，所有操作均通过自动对焦/曝光锁定功能实现。如需其他模式（如手动对焦点选择），当前资料暂未提供相关信息。",
+      "timestamp": "2026-05-04T15:55:46.442029",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_9",
+        "相机手册_29",
+        "相机手册_38",
+        "相机手册_26",
+        "汇总英文手册_1",
+        "相机手册_11",
+        "相机手册_24",
+        "相机手册_30",
+        "相机手册_27",
+        "汇总英文手册_0",
+        "相机手册_17",
+        "相机手册_39",
+        "相机手册_31",
+        "相机手册_12",
+        "相机手册_28"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:44:05.685936"
+}

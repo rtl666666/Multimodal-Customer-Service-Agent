@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_367",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set the light timer of a over-the-range microwave?\"",
+      "timestamp": "2026-05-03T20:49:40.343981",
+      "sub_queries": [
+        "\"How can you set the light timer of a over-the-range microwave?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:49:40.343981",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_3",
+        "烤箱手册_23",
+        "可编程温控器手册_17",
+        "汇总英文手册_2",
+        "烤箱手册_20",
+        "汇总英文手册_17",
+        "空调手册_20",
+        "烤箱手册_21",
+        "汇总英文手册_9",
+        "可编程温控器手册_18",
+        "可编程温控器手册_9",
+        "空调手册_21",
+        "烤箱手册_22",
+        "空调手册_15",
+        "相机手册_9"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0030.png",
+        "img_0031.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set the light timer of a over-the-range microwave?\"",
+      "timestamp": "2026-05-04T12:31:17.606117",
+      "sub_queries": [
+        "\"How can you set the light timer of a over-the-range microwave?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:31:17.606117",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_21",
+        "空调手册_20",
+        "烤箱手册_20",
+        "可编程温控器手册_18",
+        "空调手册_21",
+        "汇总英文手册_3",
+        "可编程温控器手册_17",
+        "可编程温控器手册_9",
+        "空调手册_15",
+        "汇总英文手册_2",
+        "烤箱手册_23",
+        "相机手册_9",
+        "烤箱手册_22",
+        "汇总英文手册_9",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0030.png",
+        "img_0031.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set the light timer of a over-the-range microwave?\"",
+      "timestamp": "2026-05-04T16:22:15.473628",
+      "sub_queries": [
+        "\"How can you set the light timer of a over-the-range microwave?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "设置吊柜微波炉灯光定时器需通过设备计时器功能操作。以下是具体步骤：\n\n---\n\n### **1. 操作步骤**  \n#### **步骤1：进入计时器设置模式**  \n长按中间按钮，显示屏将显示「0.00」且铃铛符号闪烁。  \n📌 **来源**: 烤箱手册.txt 第15页  \n📷[img_0030.png]（假设关联计时器界面）  \n\n#### **步骤2：设置定时时间**  \n使用加号（+）或减号（-）按钮调整时间（最长可设23小时59分钟）。  \n📌 **来源**: 烤箱手册.txt 第15页  \n\n#### **步骤3：确认并启动定时**  \n数秒后，显示屏将显示当前时间，铃铛符号常亮，表示定时器已生效。  \n📌 **来源**: 烤箱手册.txt 第15页  \n\n---\n\n### **2. 延伸提醒**  \n💡 **注意事项**：  \n- 若需修改或查看剩余时间，再次按下中间按钮即可调整。  \n- 灯光定时功能需确保设备处于待机状态，部分机型可能需通过「照明模式」单独启用灯光（资料中未明确说明，建议参考设备具体按键标识）。  \n\n⚠️ **限制说明**：  \n当前资料未明确区分「灯光定时」与「烹饪定时」的具体差异，上述步骤基于通用计时器功能推导。若操作后灯光未响应，请检查设备是否支持独立灯光定时功能。  \n\n---\n\n### **3. 其他建议**  \n若设置后无法实现灯光控制，建议联系售后确认设备型号是否支持该功能。  \n📌 **来源**: 烤箱手册.txt 第15页（仅提供基础计时器说明）",
+      "timestamp": "2026-05-04T16:22:15.473628",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_23",
+        "相机手册_9",
+        "可编程温控器手册_9",
+        "可编程温控器手册_17",
+        "烤箱手册_20",
+        "空调手册_21",
+        "汇总英文手册_17",
+        "汇总英文手册_9",
+        "烤箱手册_21",
+        "汇总英文手册_3",
+        "空调手册_15",
+        "汇总英文手册_2",
+        "可编程温控器手册_18",
+        "空调手册_20",
+        "烤箱手册_22"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0030.png",
+        "img_0031.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:49:36.056282"
+}

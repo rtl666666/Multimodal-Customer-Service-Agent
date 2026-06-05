@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_319",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What should I pay attention to on ablout indirect cooking using the grill?\"",
+      "timestamp": "2026-05-03T20:46:39.077749",
+      "sub_queries": [
+        "\"What should I pay attention to on ablout indirect cooking using the grill?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:39.078749",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_19",
+        "汇总英文手册_15",
+        "烤箱手册_28",
+        "烤箱手册_5",
+        "汇总英文手册_2",
+        "烤箱手册_2",
+        "烤箱手册_4",
+        "汇总英文手册_17",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "烤箱手册_26",
+        "烤箱手册_3",
+        "烤箱手册_8",
+        "汇总英文手册_3",
+        "烤箱手册_27"
+      ],
+      "answer_images": [
+        "img_0436.jpg",
+        "img_0437.jpg",
+        "img_0438.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What should I pay attention to on ablout indirect cooking using the grill?\"",
+      "timestamp": "2026-05-04T12:28:16.433234",
+      "sub_queries": [
+        "\"What should I pay attention to on ablout indirect cooking using the grill?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:28:16.433234",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_2",
+        "烤箱手册_3",
+        "汇总英文手册_3",
+        "烤箱手册_27",
+        "烤箱手册_5",
+        "汇总英文手册_2",
+        "烤箱手册_19",
+        "烤箱手册_4",
+        "烤箱手册_8",
+        "烤箱手册_26",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "烤箱手册_28",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0436.jpg",
+        "img_0437.jpg",
+        "img_0438.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What should I pay attention to on ablout indirect cooking using the grill?\"",
+      "timestamp": "2026-05-04T16:08:15.669837",
+      "sub_queries": [
+        "\"What should I pay attention to on ablout indirect cooking using the grill?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**使用间接烹饪时需注意以下事项：**  \n\n### **1. 使用前准备**  \n- **选择合适烤具**：使用耐热烤盘或玻璃盘，并根据食材厚度调整烤架位置（如厚肉块需降低烤架远离加热元件）[来源: 烤箱手册.txt 第15页]。  \n- **预处理食材**：肉类需选择厚度均匀的块状，烤前可在烤盘底部加入汤汁防干烧；油脂多的食材建议搭配接油盘并加水防烟[来源: 烤箱手册.txt 第15页]。  \n\n### **2. 安全警告 ⚠️**  \n- **防烫伤风险**：烹饪中勿触碰加热元件或内部表面，开门时先缓慢释放热气，建议佩戴隔热手套[来源: 烤箱手册.txt 第15页] 📷[img_0436.jpg]。  \n- **防火隐患**：  \n  - 禁止使用密封容器或合成材料容器，避免内部压力爆裂[来源: 烤箱手册.txt 第15页]。  \n  - 含酒精食材需全程监控，高温挥发的蒸汽可能引发火灾[来源: 烤箱手册.txt 第15页]。  \n- **儿童防护**：确保幼儿远离设备，避免触碰烤箱门或内部配件[来源: 烤箱手册.txt 第15页]。  \n\n### **3. 日常维护建议 💡**  \n- **清洁与保养**：  \n  - 烹饪后执行自动清洁程序（若支持），清除油脂残留[来源: 烤箱手册.txt 第15页] 📷[img_0437.jpg]。  \n  - 定期检查烤架和接油盘，确保无堵塞或损坏[来源: 烤箱手册.txt 第15页]。  \n- **配件管理**：  \n  - 旋转烤叉需固定牢固，烹饪前取下塑料手柄，结束后用专用手柄取出食物[来源: 烤箱手册.txt 第15页] 📷[img_0438.jpg]。  \n  - 烤架与接油盘使用后及时清洗，避免残留物影响下次使用[来源: 烤箱手册.txt 第15页]。  \n\n**注**：关于“间接烹饪”具体步骤的详细说明，当前资料中暂未找到，建议参考设备控制面板功能说明或联系售后获取指导[来源: 烤箱手册.txt 第15页]。",
+      "timestamp": "2026-05-04T16:08:15.669837",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "烤箱手册_19",
+        "烤箱手册_5",
+        "烤箱手册_2",
+        "烤箱手册_27",
+        "烤箱手册_4",
+        "烤箱手册_8",
+        "烤箱手册_26",
+        "烤箱手册_28",
+        "汇总英文手册_17",
+        "烤箱手册_3",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "汇总英文手册_2",
+        "汇总英文手册_15"
+      ],
+      "answer_images": [
+        "img_0436.jpg",
+        "img_0437.jpg",
+        "img_0438.jpg"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:34.631673"
+}

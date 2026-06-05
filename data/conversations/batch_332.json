@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_332",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"There are two kinds of levers on the jetski, how to manipulate them?\"",
+      "timestamp": "2026-05-03T20:47:39.579394",
+      "sub_queries": [
+        "\"There are two kinds of levers on the jetski, how to manipulate them?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:39.579394",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_17",
+        "摩托艇手册_16",
+        "汇总英文手册_5",
+        "摩托艇手册_23",
+        "汇总英文手册_10",
+        "摩托艇手册_7",
+        "摩托艇手册_24",
+        "摩托艇手册_25",
+        "摩托艇手册_9",
+        "汇总英文手册_4",
+        "摩托艇手册_28",
+        "摩托艇手册_8",
+        "摩托艇手册_22",
+        "摩托艇手册_18",
+        "摩托艇手册_15"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"There are two kinds of levers on the jetski, how to manipulate them?\"",
+      "timestamp": "2026-05-04T12:29:17.004090",
+      "sub_queries": [
+        "\"There are two kinds of levers on the jetski, how to manipulate them?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:29:17.004090",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_23",
+        "摩托艇手册_15",
+        "汇总英文手册_4",
+        "摩托艇手册_16",
+        "摩托艇手册_18",
+        "摩托艇手册_25",
+        "摩托艇手册_9",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_8",
+        "摩托艇手册_22",
+        "摩托艇手册_17",
+        "摩托艇手册_7",
+        "摩托艇手册_24",
+        "摩托艇手册_28"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"There are two kinds of levers on the jetski, how to manipulate them?\"",
+      "timestamp": "2026-05-04T16:13:27.444573",
+      "sub_queries": [
+        "\"There are two kinds of levers on the jetski, how to manipulate them?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 摩托艇的两个操纵杆操作方法**  \n摩托艇的两个主要操纵装置为**油门手柄**和**转向车把**，需配合使用以控制速度与方向。以下为具体操作步骤：  \n\n---\n\n### **1. 油门手柄操作**  \n**功能**：控制引擎推力，调节摩托艇速度。  \n- **步骤1：加速**  \n  逐步向前推油门手柄，增加引擎功率以提升速度。完全推至最大位置可达到滑航速度。  \n  📷[img_0022.png] [来源: 摩托艇手册.txt 第11页]  \n- **步骤2：减速/停车**  \n  松开油门手柄至最小推力位置，摩托艇将因水阻逐渐减速直至停止。松开后需保持警惕，因滑行距离可能长达90米（具体取决于速度与负载）。  \n  📷[img_0023.png] [来源: 摩托艇手册.txt 第11页]  \n\n---\n\n### **2. 转向车把操作**  \n**功能**：通过调整喷射推力方向实现转向，需配合油门使用。  \n- **步骤1：低速转向（拖曳速度）**  \n  在拖曳速度（几乎无油门）下，转向车把仅能实现小幅度调整。需结合轻微油门微调方向。  \n  📷[img_0024.png] [来源: 摩托艇手册.txt 第11页]  \n- **步骤2：高速转向（滑航速度）**  \n  加速至滑航速度后，转动车把可改变喷嘴角度，实现急转弯。若转向过度导致侧滑，需回正车把角度以恢复控制。  \n  📷[img_0025.png] [来源: 摩托艇手册.txt 第11页]  \n\n---\n\n### **3. 关键注意事项**  \n⚠️ **安全警告**：  \n- 转向时必须保持油门开启（拖曳速度除外），否则无法控制方向。  \n- 高速操作需在开阔水域进行，避免碰撞障碍物或失控侧滑。  \n\n💡 **延伸提醒**：  \n- 首次操作建议从低速开始，逐步熟悉油门与转向的配合。  \n- 定期检查油门手柄与车把的灵活性，确保无卡顿。  \n\n如操作后仍无法控制摩托艇，建议联系售后技术支持。",
+      "timestamp": "2026-05-04T16:13:27.444573",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_9",
+        "摩托艇手册_18",
+        "摩托艇手册_25",
+        "摩托艇手册_23",
+        "摩托艇手册_22",
+        "汇总英文手册_10",
+        "摩托艇手册_24",
+        "摩托艇手册_15",
+        "摩托艇手册_7",
+        "摩托艇手册_8",
+        "摩托艇手册_17",
+        "摩托艇手册_28",
+        "汇总英文手册_4",
+        "摩托艇手册_16",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:47:35.221591"
+}

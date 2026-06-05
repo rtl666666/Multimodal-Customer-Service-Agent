@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_313",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"In order to keep your fingers safe, what should you pay attention to about the fax?\"",
+      "timestamp": "2026-05-03T20:46:10.997746",
+      "sub_queries": [
+        "\"In order to keep your fingers safe, what should you pay attention to about the fax?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:10.997746",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "健身单车手册_0",
+        "汇总英文手册_11",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "电钻手册_11",
+        "汇总英文手册_1",
+        "相机手册_44",
+        "汇总英文手册_16",
+        "汇总英文手册_0",
+        "相机手册_53",
+        "健身单车手册_1",
+        "电钻手册_12",
+        "电钻手册_13",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"In order to keep your fingers safe, what should you pay attention to about the fax?\"",
+      "timestamp": "2026-05-04T12:27:48.339628",
+      "sub_queries": [
+        "\"In order to keep your fingers safe, what should you pay attention to about the fax?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:27:48.339628",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_6",
+        "电钻手册_13",
+        "健身单车手册_0",
+        "汇总英文手册_19",
+        "健身单车手册_1",
+        "汇总英文手册_11",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "电钻手册_11",
+        "电钻手册_12",
+        "相机手册_44",
+        "汇总英文手册_15",
+        "相机手册_53",
+        "汇总英文手册_1",
+        "汇总英文手册_16"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"In order to keep your fingers safe, what should you pay attention to about the fax?\"",
+      "timestamp": "2026-05-04T16:05:50.797067",
+      "sub_queries": [
+        "\"In order to keep your fingers safe, what should you pay attention to about the fax?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 使用前准备**  \n在使用传真机前，请务必仔细阅读产品附带的安全指南，确保理解所有操作警告和指示 [来源: 汇总英文手册.txt 第13页]。  \n\n**2. 安全警告** ⚠️  \n当前可检索的资料中，未找到传真机（fax）针对手指安全的特定警告或操作规范。但根据通用安全原则，需注意：  \n- 避免将手指置于机器运动部件附近（如纸张进纸口或出纸口），防止夹伤 [来源: 推断自通用设备安全规范，但资料未明确提及]。  \n\n**3. 日常维护建议** 💡  \n- 定期清理机器表面和进纸通道，避免碎屑堆积影响正常运作，降低意外风险 [来源: 推断自通用设备维护逻辑，但资料未明确提及]。  \n- 若发现机器异常（如发热、异响），立即停止使用并联系官方售后 [来源: 汇总英文手册.txt 第13页]。  \n\n**补充说明**  \n关于传真机手指安全的具体操作细节，当前资料库中暂未找到直接关联内容。建议参考设备附带的纸质手册或联系品牌客服获取详细指导。",
+      "timestamp": "2026-05-04T16:05:50.797067",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "汇总英文手册_11",
+        "健身单车手册_1",
+        "相机手册_44",
+        "汇总英文手册_1",
+        "电钻手册_13",
+        "电钻手册_12",
+        "汇总英文手册_19",
+        "汇总英文手册_0",
+        "健身单车手册_0",
+        "汇总英文手册_6",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "电钻手册_11",
+        "相机手册_53"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:06.616579"
+}

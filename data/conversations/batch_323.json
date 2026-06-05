@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_323",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+      "timestamp": "2026-05-03T20:46:57.671847",
+      "sub_queries": [
+        "\"I've heard that my jetski has cruising limitations. Please introduce them.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:46:57.671847",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_4",
+        "汇总英文手册_5",
+        "健身单车手册_9",
+        "摩托艇手册_19",
+        "摩托艇手册_29",
+        "摩托艇手册_7",
+        "摩托艇手册_24",
+        "摩托艇手册_27",
+        "汇总英文手册_4",
+        "摩托艇手册_28",
+        "摩托艇手册_26",
+        "摩托艇手册_22",
+        "摩托艇手册_8",
+        "健身单车手册_1",
+        "摩托艇手册_25"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+      "timestamp": "2026-05-04T12:28:35.032733",
+      "sub_queries": [
+        "\"I've heard that my jetski has cruising limitations. Please introduce them.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:28:35.032733",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_27",
+        "摩托艇手册_26",
+        "摩托艇手册_29",
+        "汇总英文手册_4",
+        "摩托艇手册_19",
+        "摩托艇手册_4",
+        "健身单车手册_1",
+        "摩托艇手册_25",
+        "汇总英文手册_5",
+        "摩托艇手册_8",
+        "摩托艇手册_22",
+        "摩托艇手册_7",
+        "健身单车手册_9",
+        "摩托艇手册_24",
+        "摩托艇手册_28"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"I've heard that my jetski has cruising limitations. Please introduce them.\"",
+      "timestamp": "2026-05-04T16:09:50.145133",
+      "sub_queries": [
+        "\"I've heard that my jetski has cruising limitations. Please introduce them.\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**摩托艇巡航限制说明**  \n摩托艇的巡航限制主要包括载重、速度、天气及操作规范，需严格遵守以确保安全。\n\n---\n\n### **1. 使用前准备**  \n- **最大载重限制**：摩托艇总重量（含人员与货物）不得超过 **220公斤（485磅）**，超重会增加平衡难度并影响操控 [来源: 摩托艇手册.txt 第11页]。  \n- **乘客就位要求**：所有乘客需跨坐座位，双脚固定在脚坑内并抓紧前方人员或扶手，驾驶者需系好熄火绳 [来源: 摩托艇手册.txt 第11页] 📷[img_0022.png]。  \n\n---\n\n### **2. 安全警告 ⚠️**  \n- **速度与停车距离**：  \n  - 高速行驶时停车距离显著增加，全速状态下完全停止需约 **90米（300英尺）**，受载重、风向及水面状况影响 [来源: 摩托艇手册.txt 第11页]。  \n  - 减速时需提前规划，若无法及时避让障碍物，应立即加油门转向 [来源: 摩托艇手册.txt 第11页] 📷[img_0023.png]。  \n\n- **水域与天气条件**：  \n  - 禁止在恶劣天气（如强风、暴雨）或复杂水域（浅滩、水下障碍物）中驾驶 [来源: 摩托艇手册.txt 第11页]。  \n  - 避免穿越多道尾流或浪涌，连续冲击会增加操控难度 [来源: 摩托艇手册.txt 第11页] 📷[img_0024.png]。  \n\n- **操作规范**：  \n  - 禁止紧跟其他船只、向他人溅水或急转弯，需保持安全距离并预判他人动向 [来源: 摩托艇手册.txt 第11页]。  \n\n---\n\n### **3. 日常维护建议 💡**  \n- **定期检查载重**：每次出发前确认总重量未超限，尤其多人或载货时 [来源: 摩托艇手册.txt 第11页]。  \n- **练习复杂环境操控**：通过模拟训练熟悉尾流穿越技巧（如斜切45°角、用膝盖缓冲冲击）以提升应对能力 [来源: 摩托艇手册.txt 第11页] 📷[img_0025.png]。  \n- **遵守RiDE系统操作**：使用电子倒挡（RiDE手柄）可缩短停车距离约30%，需熟练掌握其减速功能 [来源: 摩托艇手册.txt 第11页]。  \n\n---\n\n**未找到的限制说明**：关于发动机功率或海拔高度的巡航限制，资料中暂未明确提及。",
+      "timestamp": "2026-05-04T16:09:50.145133",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_27",
+        "摩托艇手册_25",
+        "健身单车手册_1",
+        "摩托艇手册_4",
+        "摩托艇手册_26",
+        "摩托艇手册_22",
+        "摩托艇手册_29",
+        "摩托艇手册_24",
+        "摩托艇手册_7",
+        "健身单车手册_9",
+        "摩托艇手册_8",
+        "摩托艇手册_19",
+        "摩托艇手册_28",
+        "汇总英文手册_4",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:46:53.363299"
+}

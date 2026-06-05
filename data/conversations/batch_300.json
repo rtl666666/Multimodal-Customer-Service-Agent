@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_300",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"Besides the two main controling functions, what other functions of the earphones can I operate?\"",
+      "timestamp": "2026-05-03T20:45:10.581502",
+      "sub_queries": [
+        "\"Besides the two main controling functions, what other functions of the earphones can I operate?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:45:10.581502",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身追踪器手册_12",
+        "汇总英文手册_18",
+        "VR头显手册_18",
+        "汇总英文手册_11",
+        "汇总英文手册_2",
+        "汇总英文手册_7",
+        "汇总英文手册_1",
+        "功能键盘手册_2",
+        "健身追踪器手册_11",
+        "汇总英文手册_0",
+        "汇总英文手册_14",
+        "健身单车手册_12",
+        "VR头显手册_19",
+        "汇总英文手册_8",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"Besides the two main controling functions, what other functions of the earphones can I operate?\"",
+      "timestamp": "2026-05-04T12:26:47.966140",
+      "sub_queries": [
+        "\"Besides the two main controling functions, what other functions of the earphones can I operate?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:26:47.966140",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "VR头显手册_18",
+        "功能键盘手册_2",
+        "汇总英文手册_18",
+        "健身追踪器手册_11",
+        "健身追踪器手册_12",
+        "VR头显手册_19",
+        "汇总英文手册_11",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "汇总英文手册_7",
+        "健身单车手册_12",
+        "汇总英文手册_1",
+        "汇总英文手册_14",
+        "汇总英文手册_19"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"Besides the two main controling functions, what other functions of the earphones can I operate?\"",
+      "timestamp": "2026-05-04T16:00:10.064981",
+      "sub_queries": [
+        "\"Besides the two main controling functions, what other functions of the earphones can I operate?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**总结**：根据资料，除了主要控制功能外，耳机会有以下附加操作功能：  \n\n---\n\n### **1. 状态与电量显示功能**  \n- **LED指示灯**：通过耳塞上的状态LED指示灯显示电池电量或连接状态。  \n  - 例如：不同灯光模式对应不同电量等级。  \n  - 来源：汇总英文手册.txt 第13页 [Status LED Indicators]  \n\n- **电量显示按钮**：按下显示按钮可查看充电盒及耳塞的剩余电量。  \n  - 来源：汇总英文手册.txt 第13页 [Battery Level Display Button]  \n\n---\n\n### **2. 多功能按钮扩展操作**  \n- **双击/长按控制**：多功能按钮支持双击切换歌曲、接听/挂断电话，或长按激活语音助手（如Siri/Google Assistant）。  \n  - 例如：双击可快速开启语音助手或切换降噪模式。  \n  - 来源：汇总英文手册.txt 第13页 [Multifunction Button]  \n\n- **自定义快捷方式**：部分功能可通过按钮快捷操作自定义（如非接触式支付、快速设置等）。  \n  - 需在设备设置中配置长按或双击对应的功能。  \n  - 来源：健身追踪器手册.txt 第4页 [按钮快捷操作]  \n\n---\n\n### **3. 主动降噪与环境音模式**  \n- **主动降噪（ANC）**：通过ANC功能降低环境噪音，提升听音体验。  \n  - 可切换降噪模式或环境音模式（允许外界声音进入）。  \n  - 来源：汇总英文手册.txt 第13页 [Active Noise Canceling]  \n\n---\n\n### **4. 充电盒扩展功能**  \n- **电量管理**：充电盒支持USB-C充电，并可显示自身剩余电量。  \n  - 来源：汇总英文手册.txt 第13页 [Charging Case Battery Level]  \n\n---\n\n### **注意事项**  \n- 若资料中未明确提及的功能（如健康监测、手势控制等），当前暂未找到相关信息。  \n- 操作具体步骤需参考设备设置界面，部分功能可能需配合手机APP使用。  \n\n如需进一步操作指导，建议结合设备说明书或联系售后支持。",
+      "timestamp": "2026-05-04T16:00:10.064981",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "汇总英文手册_14",
+        "汇总英文手册_11",
+        "汇总英文手册_7",
+        "健身追踪器手册_11",
+        "功能键盘手册_2",
+        "汇总英文手册_1",
+        "VR头显手册_18",
+        "汇总英文手册_19",
+        "汇总英文手册_0",
+        "汇总英文手册_18",
+        "汇总英文手册_2",
+        "健身单车手册_12",
+        "健身追踪器手册_12",
+        "VR头显手册_19"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:45:06.216039"
+}

@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_283",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do you mount the lens of a camera when preparing for photography?\"",
+      "timestamp": "2026-05-03T20:43:51.545661",
+      "sub_queries": [
+        "\"How do you mount the lens of a camera when preparing for photography?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:43:51.545661",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_27",
+        "相机手册_52",
+        "相机手册_28",
+        "相机手册_0",
+        "相机手册_51",
+        "相机手册_4",
+        "汇总英文手册_12",
+        "汇总英文手册_13",
+        "汇总英文手册_1",
+        "相机手册_17",
+        "汇总英文手册_0",
+        "相机手册_1",
+        "相机手册_5",
+        "相机手册_47",
+        "相机手册_30"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you mount the lens of a camera when preparing for photography?\"",
+      "timestamp": "2026-05-04T12:25:29.231738",
+      "sub_queries": [
+        "\"How do you mount the lens of a camera when preparing for photography?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:25:29.231738",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_17",
+        "相机手册_0",
+        "相机手册_1",
+        "相机手册_4",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "相机手册_51",
+        "相机手册_27",
+        "相机手册_47",
+        "汇总英文手册_12",
+        "相机手册_5",
+        "相机手册_28",
+        "汇总英文手册_1",
+        "相机手册_52",
+        "相机手册_30"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do you mount the lens of a camera when preparing for photography?\"",
+      "timestamp": "2026-05-04T15:54:20.764040",
+      "sub_queries": [
+        "\"How do you mount the lens of a camera when preparing for photography?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**安装相机镜头的步骤如下：**  \n- **步骤1：确认镜头与相机兼容**  \n  确保镜头型号与相机卡口类型匹配，避免强行安装导致损坏。  \n  📷[img_0030.png] [来源: 汇总英文手册.txt 第13页]  \n\n- **步骤2：关闭相机电源并解锁镜头**  \n  关闭相机电源开关，旋转镜头上的对焦环至解锁位置（通常为“解锁”标记）。  \n  📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤3：对准镜头与机身卡口**  \n  将镜头对准相机机身的卡口，确保镜头上的红线或白线与机身标记对齐。  \n  📷[img_0032.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤4：轻推镜头至卡紧位置**  \n  垂直轻推镜头到底，听到“咔嗒”声或看到电子触点连接成功，完成安装。  \n  📷[img_0033.png] [来源: 汇总英文手册.txt 第13页]  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：安装前清洁镜头卡口和机身触点，避免灰尘影响通信。  \n- ⚠️ **注意事项**：安装后避免频繁拆卸镜头，防止灰尘进入传感器区域。  \n\n**说明**：具体操作细节参考《汇总英文手册》第13页目录中“Mounting and Detaching a Lens”章节（第23页），但当前资料未完整收录该页内容。如需更详细说明，请查阅完整手册或联系售后支持。",
+      "timestamp": "2026-05-04T15:54:20.764040",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_4",
+        "相机手册_52",
+        "相机手册_1",
+        "汇总英文手册_1",
+        "相机手册_5",
+        "相机手册_30",
+        "汇总英文手册_0",
+        "相机手册_27",
+        "相机手册_47",
+        "相机手册_17",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "相机手册_0",
+        "相机手册_51",
+        "相机手册_28"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:43:47.214846"
+}

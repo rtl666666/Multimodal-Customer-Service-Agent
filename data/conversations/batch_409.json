@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_409",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for cleaning the front caster wheel of a vacuum cleaner?\"",
+      "timestamp": "2026-05-03T20:52:55.961821",
+      "sub_queries": [
+        "\"What is the proper procedure for cleaning the front caster wheel of a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:55.961821",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "吹风机手册_32",
+        "汇总英文手册_10",
+        "汇总英文手册_12",
+        "蒸汽清洁机手册_6",
+        "儿童电动摩托车手册_3",
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_9",
+        "蒸汽清洁机手册_11",
+        "蒸汽清洁机手册_5",
+        "洗碗机手册_45",
+        "蒸汽清洁机手册_12",
+        "水泵手册_22",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_4",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for cleaning the front caster wheel of a vacuum cleaner?\"",
+      "timestamp": "2026-05-04T12:34:33.283542",
+      "sub_queries": [
+        "\"What is the proper procedure for cleaning the front caster wheel of a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:34:33.283542",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_8",
+        "儿童电动摩托车手册_3",
+        "蒸汽清洁机手册_4",
+        "吹风机手册_32",
+        "水泵手册_22",
+        "洗碗机手册_45",
+        "蒸汽清洁机手册_14",
+        "蒸汽清洁机手册_9",
+        "蒸汽清洁机手册_5",
+        "蒸汽清洁机手册_12",
+        "汇总英文手册_10",
+        "蒸汽清洁机手册_6",
+        "汇总英文手册_12",
+        "汇总英文手册_14",
+        "蒸汽清洁机手册_11"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What is the proper procedure for cleaning the front caster wheel of a vacuum cleaner?\"",
+      "timestamp": "2026-05-04T16:37:45.382388",
+      "sub_queries": [
+        "\"What is the proper procedure for cleaning the front caster wheel of a vacuum cleaner?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**吸尘器前轮清洁步骤暂未在现有资料中明确说明**。根据检索到的真空吸尘器相关资料（如汇总英文手册.txt 第13页），仅提到安全警告和部件识别信息，未涉及前轮清洁的具体流程。  \n\n**2. 延伸提醒**  \n💡 **通用清洁建议**：  \n- 清洁前务必断开电源，避免触电风险 [来源: 蒸汽清洁机手册.txt 第20页]。  \n- 使用软布和温和清洁剂擦拭轮子及周围区域，避免使用腐蚀性化学品 [来源: 洗碗机手册.txt 第14页]。  \n\n⚠️ **注意事项**：  \n- 若前轮卡顿或损坏，建议联系官方售后（技术热线见产品手册）进行专业维护 [来源: 蒸汽清洁机手册.txt 第20页]。  \n\n---\n\n**说明**：  \n当前资料库中仅包含蒸汽清洁机、洗碗机等产品的维护说明，吸尘器前轮清洁的具体步骤未被记录。如需进一步帮助，请提供产品型号或直接咨询售后团队。",
+      "timestamp": "2026-05-04T16:37:45.382388",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "蒸汽清洁机手册_4",
+        "汇总英文手册_14",
+        "蒸汽清洁机手册_11",
+        "蒸汽清洁机手册_14",
+        "吹风机手册_32",
+        "蒸汽清洁机手册_6",
+        "洗碗机手册_45",
+        "水泵手册_22",
+        "儿童电动摩托车手册_3",
+        "蒸汽清洁机手册_12",
+        "汇总英文手册_12",
+        "蒸汽清洁机手册_8",
+        "蒸汽清洁机手册_5",
+        "蒸汽清洁机手册_9",
+        "汇总英文手册_10"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:51.598276"
+}

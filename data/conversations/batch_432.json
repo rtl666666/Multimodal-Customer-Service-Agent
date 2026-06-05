@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_432",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What are the key factors to check when troubleshooting technical issues or malfunctions?\"",
+      "timestamp": "2026-05-03T20:54:43.118744",
+      "sub_queries": [
+        "\"What are the key factors to check when troubleshooting technical issues or malfunctions?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:54:43.118744",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "汇总英文手册_5",
+        "水泵手册_13",
+        "汇总英文手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "洗碗机手册_4",
+        "汇总英文手册_4",
+        "汇总英文手册_9",
+        "洗碗机手册_3",
+        "汇总英文手册_16",
+        "汇总英文手册_3",
+        "空调手册_8",
+        "汇总英文手册_18",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the key factors to check when troubleshooting technical issues or malfunctions?\"",
+      "timestamp": "2026-05-04T12:36:20.286544",
+      "sub_queries": [
+        "\"What are the key factors to check when troubleshooting technical issues or malfunctions?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:36:20.286544",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "洗碗机手册_3",
+        "汇总英文手册_3",
+        "汇总英文手册_4",
+        "汇总英文手册_2",
+        "空调手册_8",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "洗碗机手册_4",
+        "水泵手册_13",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "汇总英文手册_16"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What are the key factors to check when troubleshooting technical issues or malfunctions?\"",
+      "timestamp": "2026-05-04T16:45:30.179519",
+      "sub_queries": [
+        "\"What are the key factors to check when troubleshooting technical issues or malfunctions?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**故障排查的关键因素总结**：排查技术故障需从电源、环境、维护及操作合规性等方面系统检查，确保安全与设备正常运行。  \n\n---\n\n### **1. 可能原因**  \n#### **1.1 电源或连接故障**  \n- 电源线/插头损坏或插座未接地可能导致设备无法启动或运行异常 [来源: 洗碗机手册.txt 第14页]。  \n- 未正确连接进水管/排水管（如洗碗机）或电源未稳固可能导致功能失效 [来源: 洗碗机手册.txt 第14页]。  \n\n#### **1.2 环境或进水问题**  \n- 暴雨、飓风或洪水导致设备浸水可能引发短路、火灾或永久性损坏（如空调） [来源: 空调手册.txt 第19页]。  \n- 设备内部渗水（如空调）或放置不当（如地毯地面阻碍散热）可能引发过热或故障 [来源: 洗碗机手册.txt 第14页, 空调手册.txt 第19页]。  \n\n#### **1.3 维护或保养不足**  \n- 未定期检查关键部件（如水泵的火花塞、化油器）可能导致性能下降或故障 [来源: 水泵手册.txt 第12页]。  \n\n#### **1.4 用户操作不当**  \n- 未遵循安全指南（如在运行中触摸内部组件、超负荷使用）可能触发保护机制或损坏设备 [来源: 汇总英文手册.txt 第13页]。  \n\n---\n\n### **2. 排查步骤**  \n#### **步骤1：检查电源与物理连接**  \n- 确认电源线、插头无破损，插座已接地且符合规格 [来源: 洗碗机手册.txt 第14页]。  \n- 检查进水管/排水管（如适用）是否牢固连接，无泄漏 📷[img_0107.png]。  \n\n#### **步骤2：排查环境与进水风险**  \n- 若设备曾暴露于洪水或暴雨中，立即断电并联系售后（如空调被水浸泡可能引发爆炸） [来源: 空调手册.txt 第19页]。  \n- 检查设备周围是否积水或内部有渗水痕迹（如空调格栅或洗碗机底部） 📷[img_0001.png]。  \n\n#### **步骤3：验证维护记录与部件状态**  \n- 检查火花塞、化油器等关键部件是否按手册要求定期保养（如水泵需检查漏油并更换密封件） [来源: 水泵手册.txt 第12页]。  \n\n#### **步骤4：复核用户操作合规性**  \n- 确认操作符合安全指南（如未超负荷使用、未放置重物于设备上） [来源: 空调手册.txt 第19页, 汇总英文手册.txt 第13页]。  \n\n---\n\n### **3. 解决方案**  \n若以上排查未解决问题：  \n- **立即联系授权售后服务中心**，避免自行拆解或使用非正品配件（可能引发安全风险或保修失效） [来源: 洗碗机手册.txt 第14页, 水泵手册.txt 第12页]。  \n\n---\n\n**注**：部分设备（如咖啡机、空气炸锅）的故障排查资料暂未找到，无法提供具体步骤。",
+      "timestamp": "2026-05-04T16:45:30.179519",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_13",
+        "汇总英文手册_16",
+        "洗碗机手册_4",
+        "汇总英文手册_14",
+        "汇总英文手册_4",
+        "空调手册_8",
+        "汇总英文手册_3",
+        "汇总英文手册_9",
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "汇总英文手册_10",
+        "洗碗机手册_3",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:54:38.729560"
+}

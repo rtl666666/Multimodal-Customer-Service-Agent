@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_376",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set the rear panel connectors of a motherboard?\"",
+      "timestamp": "2026-05-03T20:50:22.177386",
+      "sub_queries": [
+        "\"How can you set the rear panel connectors of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:50:22.177386",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "VR头显手册_18",
+        "儿童电动摩托车手册_6",
+        "功能键盘手册_4",
+        "健身单车手册_5",
+        "儿童电动摩托车手册_3",
+        "健身单车手册_23",
+        "健身单车手册_6",
+        "可编程温控器手册_3",
+        "功能键盘手册_3",
+        "儿童电动摩托车手册_4",
+        "可编程温控器手册_6",
+        "可编程温控器手册_5",
+        "汇总英文手册_18",
+        "儿童电动摩托车手册_5",
+        "汇总英文手册_8"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set the rear panel connectors of a motherboard?\"",
+      "timestamp": "2026-05-04T12:31:59.347119",
+      "sub_queries": [
+        "\"How can you set the rear panel connectors of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:31:59.347119",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "VR头显手册_18",
+        "可编程温控器手册_6",
+        "汇总英文手册_18",
+        "儿童电动摩托车手册_3",
+        "儿童电动摩托车手册_4",
+        "健身单车手册_23",
+        "儿童电动摩托车手册_5",
+        "健身单车手册_6",
+        "功能键盘手册_4",
+        "可编程温控器手册_3",
+        "可编程温控器手册_5",
+        "功能键盘手册_3",
+        "健身单车手册_5",
+        "儿童电动摩托车手册_6"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set the rear panel connectors of a motherboard?\"",
+      "timestamp": "2026-05-04T16:26:43.925091",
+      "sub_queries": [
+        "\"How can you set the rear panel connectors of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，关于\"如何设置主板的后板连接器\"的信息暂未找到。以下是基于现有资料的整理和建议：\n\n**操作指引类**  \n**1. 操作步骤**  \n- 步骤1：暂未找到主板后板连接器的具体设置方法。所有检索到的资料涉及健身单车、温控器、电动摩托车等设备的装配步骤，但未包含主板相关操作。  \n\n**2. 延伸提醒**  \n- 💡 建议参考主板官方手册或联系制造商获取详细指导。  \n- ⚠️ 若涉及电子设备操作，请确保在断电状态下进行，并遵循安全规范。  \n\n**信息说明**  \n- 所有提供的资料中未发现与\"主板后板连接器设置\"直接相关的图文说明或步骤（来源：健身单车手册.txt、可编程温控器手册.txt、儿童电动摩托车手册.txt等）。  \n- 若需其他设备（如温控器、电动摩托车）的连接器操作指引，可提供进一步帮助。  \n\n请根据实际设备类型补充具体产品名称或型号，以便提供更精准的支持。",
+      "timestamp": "2026-05-04T16:26:43.925091",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_5",
+        "健身单车手册_6",
+        "汇总英文手册_8",
+        "可编程温控器手册_6",
+        "儿童电动摩托车手册_5",
+        "功能键盘手册_3",
+        "可编程温控器手册_3",
+        "VR头显手册_18",
+        "儿童电动摩托车手册_3",
+        "可编程温控器手册_5",
+        "汇总英文手册_18",
+        "儿童电动摩托车手册_4",
+        "功能键盘手册_4",
+        "儿童电动摩托车手册_6",
+        "健身单车手册_23"
+      ],
+      "answer_images": [
+        "img_0133.png",
+        "img_0134.png",
+        "img_0135.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:50:17.896228"
+}

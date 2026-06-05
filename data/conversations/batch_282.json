@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_282",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How do I connect the camera using a household power socket?\"",
+      "timestamp": "2026-05-03T20:43:46.908163",
+      "sub_queries": [
+        "\"How do I connect the camera using a household power socket?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:43:46.908163",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "可编程温控器手册_7",
+        "相机手册_52",
+        "相机手册_2",
+        "汇总英文手册_12",
+        "汇总英文手册_13",
+        "汇总英文手册_1",
+        "相机手册_48",
+        "相机手册_6",
+        "相机手册_4",
+        "汇总英文手册_0",
+        "相机手册_1",
+        "相机手册_7",
+        "相机手册_0",
+        "相机手册_47",
+        "相机手册_5"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I connect the camera using a household power socket?\"",
+      "timestamp": "2026-05-04T12:25:24.629761",
+      "sub_queries": [
+        "\"How do I connect the camera using a household power socket?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:25:24.629761",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "可编程温控器手册_7",
+        "相机手册_48",
+        "相机手册_0",
+        "相机手册_1",
+        "相机手册_4",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "相机手册_47",
+        "相机手册_7",
+        "汇总英文手册_12",
+        "相机手册_5",
+        "相机手册_6",
+        "相机手册_2",
+        "汇总英文手册_1",
+        "相机手册_52"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How do I connect the camera using a household power socket?\"",
+      "timestamp": "2026-05-04T15:54:02.654511",
+      "sub_queries": [
+        "\"How do I connect the camera using a household power socket?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n通过家庭电源插座连接相机需遵循以下流程：  \n\n- **步骤1：连接电源适配器与相机**  \n  使用随附的USB线将相机与智能手机专用交流电源适配器连接，确保电池安装方向与相机标记对齐（黄线对齐）。  \n  📷[img_0030.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤2：插入电源插座**  \n  将交流电源适配器插入家庭电源插座，并确认适配器符合直流5.0伏/1000毫安的额定输出要求。  \n  📷[img_0031.png] [来源: 相机手册.txt 第17页]  \n\n- **步骤3：充电与使用**  \n  连接后可直接拍摄或打印图像，充电约需3-4小时。充电时，可通过按压返回按钮查看剩余电量。  \n  📷[img_0032.png] [来源: 相机手册.txt 第17页]  \n\n---\n\n**2. 延伸提醒**  \n- ⚠️ **安全警告**  \n  - 禁止通过键盘或USB集线器连接电脑，否则可能中断充电。  \n  - 若电脑进入睡眠模式，充电会停止，需唤醒电脑并重新连接USB线。  \n  - 部分电脑可能因规格限制无法充电。[来源: 相机手册.txt 第17页]  \n\n- 💡 **使用建议**  \n  - 首次使用前务必充电，出厂时电池未充满电。  \n  - 充电时避免移动相机，防止USB线损坏或引发火灾。[来源: 相机手册.txt 第17页]  \n\n---\n\n**注意事项**  \n若充电后仍无法使用，请检查电池安装方向或联系售后支持。",
+      "timestamp": "2026-05-04T15:54:02.654511",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "相机手册_7",
+        "相机手册_6",
+        "相机手册_52",
+        "相机手册_4",
+        "相机手册_1",
+        "汇总英文手册_1",
+        "相机手册_5",
+        "相机手册_2",
+        "汇总英文手册_0",
+        "相机手册_48",
+        "相机手册_47",
+        "汇总英文手册_13",
+        "汇总英文手册_12",
+        "相机手册_0",
+        "可编程温控器手册_7"
+      ],
+      "answer_images": [
+        "img_0030.png",
+        "img_0031.png",
+        "img_0032.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:43:42.567222"
+}

@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_387",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set quick release for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:13.340181",
+      "sub_queries": [
+        "\"How can you set quick release for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:13.340181",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "汇总英文手册_2",
+        "汇总英文手册_13",
+        "汇总英文手册_17",
+        "汇总英文手册_1",
+        "可编程温控器手册_16",
+        "可编程温控器手册_14",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "空调手册_19",
+        "汇总英文手册_0",
+        "可编程温控器手册_10",
+        "可编程温控器手册_9",
+        "汇总英文手册_3",
+        "可编程温控器手册_13"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set quick release for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:32:50.913264",
+      "sub_queries": [
+        "\"How can you set quick release for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:32:50.913264",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "可编程温控器手册_10",
+        "汇总英文手册_3",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "可编程温控器手册_9",
+        "可编程温控器手册_14",
+        "可编程温控器手册_13",
+        "可编程温控器手册_16",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "空调手册_19",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set quick release for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:30:09.646178",
+      "sub_queries": [
+        "\"How can you set quick release for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**快速释放压力设置方法**  \n根据手册第14页\"Releasing pressure\"章节，设置快速释放需遵循以下步骤：  \n- **步骤1：关闭加热源**  \n  确保设备处于保温模式或关闭电源，防止蒸汽继续产生 📷[img_0217.jpg] [来源: 汇总英文手册.txt 第13页]  \n- **步骤2：手动开启压力阀**  \n  旋转或拉起压力释放阀至\"快速释放\"位置，等待蒸汽完全排出 📷[img_0218.jpg] [来源: 汇总英文手册.txt 第13页]  \n- **步骤3：检查压力表归零**  \n  确认压力指示器降至0位后，打开锅盖 📷[img_0219.jpg] [来源: 汇总英文手册.txt 第13页]  \n\n**2. 延伸提醒**  \n⚠️ **安全警告**：快速释放时蒸汽温度极高，务必佩戴防烫手套并远离面部  \n💡 **操作建议**：首次使用前请完成第9页\"Before first use\"的初始化流程 [来源: 汇总英文手册.txt 第13页]  \n\n---  \n注：空气炸锅功能与快速释放无关联，该步骤仅适用于压力烹饪模式。若具体操作与手册描述不符，请联系售后获取最新指引。",
+      "timestamp": "2026-05-04T16:30:09.646178",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_16",
+        "可编程温控器手册_9",
+        "可编程温控器手册_14",
+        "可编程温控器手册_13",
+        "空调手册_19",
+        "汇总英文手册_1",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_3",
+        "汇总英文手册_9",
+        "可编程温控器手册_16",
+        "可编程温控器手册_10",
+        "汇总英文手册_13",
+        "汇总英文手册_2",
+        "汇总英文手册_15"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0217.jpg",
+        "img_0218.jpg"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:08.966110"
+}

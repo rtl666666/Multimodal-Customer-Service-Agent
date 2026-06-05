@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_333",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What information should I obtain about Quick Shift Trim System (QSTS) selector when using my jetski\"",
+      "timestamp": "2026-05-03T20:47:44.277152",
+      "sub_queries": [
+        "\"What information should I obtain about Quick Shift Trim System (QSTS) selector when using my jetski\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:47:44.277152",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_4",
+        "健身追踪器手册_12",
+        "汇总英文手册_5",
+        "水泵手册_23",
+        "汇总英文手册_10",
+        "健身单车手册_46",
+        "健身单车手册_13",
+        "摩托艇手册_24",
+        "水泵手册_12",
+        "汇总英文手册_4",
+        "摩托艇手册_5",
+        "健身单车手册_1",
+        "汇总英文手册_18",
+        "VR头显手册_19",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What information should I obtain about Quick Shift Trim System (QSTS) selector when using my jetski\"",
+      "timestamp": "2026-05-04T12:29:21.678097",
+      "sub_queries": [
+        "\"What information should I obtain about Quick Shift Trim System (QSTS) selector when using my jetski\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:29:21.678097",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_23",
+        "汇总英文手册_18",
+        "汇总英文手册_4",
+        "健身追踪器手册_12",
+        "健身单车手册_13",
+        "VR头显手册_19",
+        "摩托艇手册_4",
+        "健身单车手册_1",
+        "健身单车手册_46",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_5",
+        "水泵手册_12",
+        "汇总英文手册_14",
+        "摩托艇手册_24"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What information should I obtain about Quick Shift Trim System (QSTS) selector when using my jetski\"",
+      "timestamp": "2026-05-04T16:13:46.012914",
+      "sub_queries": [
+        "\"What information should I obtain about Quick Shift Trim System (QSTS) selector when using my jetski\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**关于Quick Shift Trim System (QSTS) selector的使用信息**  \n根据现有资料，暂未找到与Quick Shift Trim System (QSTS) selector直接相关的具体操作说明或技术参数。以下是基于摩托艇操控系统的关联信息整理：\n\n---\n\n### **1. 基础操作信息**  \n**总**：QSTS可能与摩托艇的转向和推力控制系统相关，需结合手册中提到的类似功能理解。  \n**分**：  \n- **转向与推力控制**：摩托艇转向需配合油门使用，通过车把角度调整喷射推力方向（如滑航速度转向训练中的操作）[来源: 摩托艇手册.txt 第11页]。  \n- **RiDE系统辅助**：左侧握把的RiDE手柄可控制倒挡、空挡及低速操控，但非制动装置，转向时需保持油门动力[来源: 摩托艇手册.txt 第11页]。  \n\n---\n\n### **2. 安全与注意事项**  \n**总**：操作QSTS需遵循通用安全规范，避免危险行为。  \n**分**：  \n- **避免急转弯与侧滑**：过度转向可能导致艇体侧滑，降低转向推力并减速，需及时调整车把角度[来源: 摩托艇手册.txt 第11页] 📷[img_0022.png]。  \n- **保持安全距离**：操作时远离人员、障碍物及其他船只，避免喷水或碰撞风险[来源: 摩托艇手册.txt 第11页]。  \n\n---\n\n### **3. 维护与故障排查建议**  \n**总**：若QSTS出现异常，需检查系统部件并联系售后。  \n**分**：  \n- **定期检查**：确保推力喷嘴、油门手柄及电子控制系统无物理损伤，参考手册保养表进行维护[来源: 摩托艇手册.txt 第11页]。  \n- **联系售后**：若转向或推力功能失效，建议由授权经销商检查化油器、电子元件等关键部件[来源: 水泵手册.txt 第12页]。  \n\n---\n\n### **4. 信息缺失说明**  \n当前资料库中未明确提及QSTS selector的具体操作步骤或技术参数（如调节范围、使用场景等）。建议直接联系摩托艇制造商或查阅原厂QSTS系统说明书以获取完整信息。  \n\n⚠️ **重要提醒**：操作前务必阅读完整版《用户手册》，尤其注意“航行规则与当地法规”章节[来源: 摩托艇手册.txt 第11页]。",
+      "timestamp": "2026-05-04T16:13:46.012914",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_13",
+        "汇总英文手册_14",
+        "健身单车手册_1",
+        "摩托艇手册_4",
+        "VR头显手册_19",
+        "汇总英文手册_4",
+        "健身单车手册_46",
+        "水泵手册_12",
+        "摩托艇手册_24",
+        "汇总英文手册_18",
+        "摩托艇手册_5",
+        "水泵手册_23",
+        "汇总英文手册_10",
+        "健身追踪器手册_12",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:47:39.886949"
+}

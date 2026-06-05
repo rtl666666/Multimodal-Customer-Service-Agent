@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_379",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you create RAID of a motherboard?\"",
+      "timestamp": "2026-05-03T20:50:36.077154",
+      "sub_queries": [
+        "\"How can you create RAID of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:50:36.077154",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "洗碗机手册_32",
+        "相机手册_37",
+        "汇总英文手册_6",
+        "健身单车手册_5",
+        "汇总英文手册_17",
+        "汇总英文手册_7",
+        "健身单车手册_33",
+        "摩托艇手册_5",
+        "汇总英文手册_16",
+        "儿童电动摩托车手册_2",
+        "可编程温控器手册_6",
+        "可编程温控器手册_5",
+        "汇总英文手册_3",
+        "汇总英文手册_18",
+        "汇总英文手册_8"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you create RAID of a motherboard?\"",
+      "timestamp": "2026-05-04T12:32:13.369144",
+      "sub_queries": [
+        "\"How can you create RAID of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:32:13.369144",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_8",
+        "汇总英文手册_6",
+        "可编程温控器手册_6",
+        "汇总英文手册_18",
+        "汇总英文手册_3",
+        "儿童电动摩托车手册_2",
+        "相机手册_37",
+        "可编程温控器手册_5",
+        "汇总英文手册_7",
+        "洗碗机手册_32",
+        "健身单车手册_5",
+        "摩托艇手册_5",
+        "健身单车手册_33",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you create RAID of a motherboard?\"",
+      "timestamp": "2026-05-04T16:27:36.436767",
+      "sub_queries": [
+        "\"How can you create RAID of a motherboard?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，关于如何在主板上创建RAID的步骤信息暂未找到。以下是基于现有资料的说明：\n\n**操作指引类**  \n**1. 操作步骤**  \n- 无可用步骤。所有检索到的资料（健身单车、温控器、摩托艇、儿童摩托车等）均未涉及主板RAID配置相关内容。  \n**2. 延伸提醒**  \n- 💡 建议直接查阅主板官方手册或联系品牌售后技术支持，获取RAID配置的具体步骤。  \n- ⚠️ 注意：主板RAID设置通常需在BIOS/UEFI界面完成，操作前需确保了解风险并备份数据。  \n\n**引用说明**  \n所有检索资料（如汇总英文手册.txt 第13页、摩托艇手册.txt 第11页等）均未包含主板RAID配置信息。  \n\n如需进一步帮助，请提供主板型号或具体产品名称以便精准检索。",
+      "timestamp": "2026-05-04T16:27:36.436767",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_5",
+        "汇总英文手册_16",
+        "汇总英文手册_8",
+        "可编程温控器手册_6",
+        "相机手册_37",
+        "汇总英文手册_7",
+        "汇总英文手册_17",
+        "汇总英文手册_3",
+        "健身单车手册_33",
+        "可编程温控器手册_5",
+        "摩托艇手册_5",
+        "汇总英文手册_6",
+        "汇总英文手册_18",
+        "洗碗机手册_32",
+        "儿童电动摩托车手册_2"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:50:31.741495"
+}

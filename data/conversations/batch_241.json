@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_241",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"If this is the first time to use airfryer, What should I do before first use?\"",
+      "timestamp": "2026-05-03T20:30:19.317606",
+      "sub_queries": [
+        "\"If this is the first time to use airfryer, What should I do before first use?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "在首次使用空气炸锅前，需要进行一些准备工作以确保安全和最佳使用效果。\n\n**1. 使用前准备**\n- **检查包装完整性**：确认空气炸锅及其配件没有损坏。 📷[img_0001.png] [来源: 汇总英文手册.txt 第13页]\n- **清洁设备**：用湿布擦拭空气炸锅的内部和外部，去除可能存在的灰尘或残留物。 📷[img_0162.png] [来源: 汇总英文手册.txt 第13页]\n- **阅读用户手册**：仔细阅读用户手册中的所有说明和警告，了解设备的功能和操作方法。 📷[img_0163.png] [来源: 汇总英文手册.txt 第13页]\n\n**2. 安全警告** ⚠️\n- **电源连接**：确保使用专用插座，并且不要让电源线被挤压或弯折。 📷[img_0164.png] [来源: 冰箱手册.txt 第6页]\n- **避免潮湿**：请勿在身体潮湿或赤脚时操作设备，以防触电。 📷[img_0165.png] [来源: 烤箱手册.txt 第15页]\n- **正确放置**：将空气炸锅放置在平稳、干燥且通风良好的地方，远离易燃物品。 📷[img_0001.png] [来源: 汇总英文手册.txt 第13页]\n\n**3. 日常维护建议** 💡\n- **定期清洁**：每次使用后，待设备冷却后清洁空气炸锅的可拆卸部件，如炸篮和抽屉。\n- **检查配件**：定期检查配件是否完好无损，如有损坏应及时更换。 📷[img_0162.png] [来源: 汇总英文手册.txt 第13页]\n- **存放注意事项**：不使用时，应将空气炸锅存放在干燥、通风的地方，避免阳光直射。 📷[img_0163.png] [来源: 汇总英文手册.txt 第13页]",
+      "timestamp": "2026-05-03T20:30:19.317606",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_11",
+        "汇总英文手册_15",
+        "烤箱手册_5",
+        "汇总英文手册_2",
+        "空调手册_7",
+        "冰箱手册_2",
+        "汇总英文手册_17",
+        "烤箱手册_2",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "空调手册_10",
+        "汇总英文手册_3",
+        "空调手册_8",
+        "空调手册_5",
+        "空调手册_4"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0162.png",
+        "img_0163.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"If this is the first time to use airfryer, What should I do before first use?\"",
+      "timestamp": "2026-05-04T12:22:14.240300",
+      "sub_queries": [
+        "\"If this is the first time to use airfryer, What should I do before first use?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:22:14.240300",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_2",
+        "空调手册_11",
+        "汇总英文手册_3",
+        "空调手册_10",
+        "空调手册_5",
+        "空调手册_7",
+        "空调手册_4",
+        "冰箱手册_2",
+        "烤箱手册_5",
+        "汇总英文手册_2",
+        "空调手册_8",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0162.png",
+        "img_0163.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"If this is the first time to use airfryer, What should I do before first use?\"",
+      "timestamp": "2026-05-04T15:36:01.508553",
+      "sub_queries": [
+        "\"If this is the first time to use airfryer, What should I do before first use?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "首次使用空气炸锅前需完成基础准备和安全检查以确保设备正常运行。\n\n---\n\n### **1. 使用前准备**  \n- **检查包装与配件完整性**  \n  确认空气炸锅主体、烤篮、支架及说明书等配件齐全且无损坏。  \n  📷[img_0001.png] [来源: 汇总英文手册.txt 第13页]  \n- **清洁内胆与配件**  \n  用中性清洁剂和软布擦拭内胆、烤篮等可拆卸部件，自然晾干后组装。  \n  [来源: 汇总英文手册.txt 第13页 \"WASHING PROCEDURE\" 部分]\n\n---\n\n### **2. 安全警告 ⚠️**  \n- **断电操作**  \n  安装或检查设备前务必拔掉电源插头，防止触电或电气故障。  \n  [来源: 烤箱手册.txt 第15页]  \n- **电源线规范**  \n  使用专用插座，避免与其他电器共用，防止过载引发火灾。  \n  📷[img_0162.png] [来源: 冰箱手册.txt 第6页]  \n\n---\n\n### **3. 日常维护建议 💡**  \n- **定期清洁滤网**  \n  每两周用软布擦拭进风口/出风口滤网，避免堵塞影响散热。  \n  [来源: 空调手册.txt 第19页通用清洁规范]  \n- **存放环境**  \n  使用后置于干燥通风处，远离水源和高温物体。  \n\n---\n\n若以上步骤后仍存在问题，或资料中未明确说明的细节（如特定功能设置），建议联系售后获取进一步指导。",
+      "timestamp": "2026-05-04T15:36:01.508553",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_4",
+        "汇总英文手册_16",
+        "空调手册_11",
+        "烤箱手册_5",
+        "烤箱手册_2",
+        "空调手册_7",
+        "空调手册_5",
+        "冰箱手册_2",
+        "汇总英文手册_17",
+        "空调手册_8",
+        "汇总英文手册_3",
+        "汇总英文手册_9",
+        "空调手册_10",
+        "汇总英文手册_2",
+        "汇总英文手册_15"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0162.png",
+        "img_0163.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:29:43.832023"
+}

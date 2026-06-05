@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_278",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How should fire extinguishers be stored on board and where should they be placed?\"",
+      "timestamp": "2026-05-03T20:43:28.378520",
+      "sub_queries": [
+        "\"How should fire extinguishers be stored on board and where should they be placed?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:43:28.378520",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "汇总英文手册_5",
+        "电钻手册_16",
+        "电钻手册_32",
+        "电钻手册_17",
+        "汇总英文手册_2",
+        "水泵手册_3",
+        "汇总英文手册_4",
+        "发电机手册_11",
+        "水泵手册_21",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "电钻手册_18",
+        "汇总英文手册_3",
+        "电钻手册_33"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How should fire extinguishers be stored on board and where should they be placed?\"",
+      "timestamp": "2026-05-04T12:25:06.064347",
+      "sub_queries": [
+        "\"How should fire extinguishers be stored on board and where should they be placed?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:25:06.064347",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "电钻手册_32",
+        "水泵手册_3",
+        "电钻手册_18",
+        "汇总英文手册_3",
+        "汇总英文手册_4",
+        "电钻手册_16",
+        "汇总英文手册_2",
+        "电钻手册_33",
+        "汇总英文手册_5",
+        "发电机手册_11",
+        "电钻手册_17",
+        "水泵手册_21",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_16"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How should fire extinguishers be stored on board and where should they be placed?\"",
+      "timestamp": "2026-05-04T15:52:34.611276",
+      "sub_queries": [
+        "\"How should fire extinguishers be stored on board and where should they be placed?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 灭火器存储与放置建议（基于现有资料）**  \n根据提供的资料，暂未找到直接涉及船上灭火器存储和放置的具体指导内容。以下信息基于通用安全原则及设备存放规范整理，仅供参考：  \n\n---\n\n### **1. 存储环境要求**  \n- **阴凉干燥处**：避免高温（如阳光直射或超过40°C环境），远离易燃易爆区域（如燃油存放点）。[来源: 电钻手册.txt 第16页]  \n- **防短路保护**：若涉及电池驱动设备，需确保存放时金属物体不接触端子（类比电池组存放原则）。[来源: 电钻手册.txt 第16页]  \n\n---\n\n### **2. 放置位置建议**  \n- **易取用区域**：需置于船上显眼且便于快速取用的位置（如驾驶舱或工作区附近），但具体位置需符合船舶安全法规。  \n- **远离高温源**：避免靠近发动机、排气口或发热部件（参考发电机/水泵手册中的高温警告）。[来源: 发电机手册.txt 第8页]  \n\n---\n\n### **3. 注意事项**  \n⚠️ **安全警告**：  \n- 定期检查灭火器有效性（如压力表、有效期），确保功能正常。  \n- 禁止将灭火器与燃油、工具或其他杂物混放，防止意外触发或损坏。  \n\n---\n\n### **4. 建议行动**  \n由于当前资料未涵盖船上灭火器的详细规范，建议：  \n1. 参考船舶安全操作手册或联系制造商获取合规指南；  \n2. 遵循当地海事法规对灭火设备的强制性要求。  \n\n如需其他设备（如电钻、发电机）的存储指导，可提供进一步说明。",
+      "timestamp": "2026-05-04T15:52:34.611276",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "发电机手册_11",
+        "汇总英文手册_16",
+        "水泵手册_3",
+        "水泵手册_21",
+        "电钻手册_33",
+        "电钻手册_32",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "电钻手册_18",
+        "汇总英文手册_4",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "电钻手册_17",
+        "汇总英文手册_5",
+        "电钻手册_16"
+      ],
+      "answer_images": [
+        "img_0115.png",
+        "img_0116.png",
+        "img_0117.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:43:24.038858"
+}

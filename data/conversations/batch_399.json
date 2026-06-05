@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_399",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"What do you know about quick release button of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:52:09.268505",
+      "sub_queries": [
+        "\"What do you know about quick release button of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:52:09.268505",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_12",
+        "汇总英文手册_15",
+        "汇总英文手册_2",
+        "烤箱手册_20",
+        "汇总英文手册_17",
+        "汇总英文手册_1",
+        "汇总英文手册_13",
+        "可编程温控器手册_14",
+        "汇总英文手册_16",
+        "汇总英文手册_9",
+        "汇总英文手册_0",
+        "空调手册_13",
+        "洗碗机手册_29",
+        "汇总英文手册_3",
+        "汇总英文手册_14"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about quick release button of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:46.710751",
+      "sub_queries": [
+        "\"What do you know about quick release button of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:46.710751",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_20",
+        "汇总英文手册_3",
+        "洗碗机手册_29",
+        "空调手册_12",
+        "汇总英文手册_13",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "空调手册_13",
+        "可编程温控器手册_14",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_14",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"What do you know about quick release button of a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:34:16.920793",
+      "sub_queries": [
+        "\"What do you know about quick release button of a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "关于多功能压力锅与空气炸锅的快速释放按钮，根据现有资料整理如下：\n\n---\n\n### **操作指引类**  \n**1. 操作步骤**  \n- **快速释放按钮功能**：该按钮用于手动释放压力锅内部压力，使设备快速进入安全状态，但具体操作步骤和控制面板布局未在资料中详细说明 [来源: 汇总英文手册.txt 第13页]。  \n- **注意事项**：需等待压力指示阀下降至最低位后，再开启锅盖，避免烫伤风险（资料未明确提及按钮操作细节，但压力释放流程需谨慎操作）。  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：必须先完整阅读设备手册中的“Pressure cooking 101”和“Releasing pressure”章节（位于第14页），了解安全操作流程 [来源: 汇总英文手册.txt 第13页]。  \n- ⚠️ **安全警告**：快速释放压力时需远离蒸汽出口，防止高温蒸汽造成烫伤，但具体按钮操作规范暂未在资料中找到。  \n\n---\n\n### **关键信息缺失说明**  \n由于现有资料仅提及“Releasing pressure”章节的存在（未展开具体内容），且未提供按钮的图示或详细步骤，建议用户：  \n1. 直接查阅设备附带的完整手册第14页及控制面板说明；  \n2. 若仍有疑问，联系官方售后获取技术支持。  \n\n（注：检索到的插图均与压力锅快速释放按钮无关，故未插入图示。）",
+      "timestamp": "2026-05-04T16:34:16.920793",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "空调手册_12",
+        "汇总英文手册_16",
+        "汇总英文手册_14",
+        "可编程温控器手册_14",
+        "汇总英文手册_1",
+        "烤箱手册_20",
+        "汇总英文手册_17",
+        "汇总英文手册_0",
+        "汇总英文手册_3",
+        "汇总英文手册_9",
+        "洗碗机手册_29",
+        "汇总英文手册_13",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "空调手册_13"
+      ],
+      "answer_images": [
+        "img_0001.png",
+        "img_0107.png",
+        "img_0108.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:52:04.909437"
+}

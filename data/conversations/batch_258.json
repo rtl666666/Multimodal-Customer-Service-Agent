@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_258",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"When I want to start the boat, how do I turn on the boat's engine to get the machine started?\"",
+      "timestamp": "2026-05-03T20:37:22.877783",
+      "sub_queries": [
+        "\"When I want to start the boat, how do I turn on the boat's engine to get the machine started?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**如何启动摩托艇的发动机**\n\n**1. 操作步骤**\n- **步骤1：系好熄火绳**  \n  将熄火绳系在左手腕上，并将卡扣插入发动机熄火开关下方。确保熄火绳不缠绕车把，以防驾驶者落水时发动机无法停止。 📷[img_0022.png] [来源: 摩托艇手册.txt 第11页]\n- **步骤2：按下启动开关**  \n  按下启动开关（绿色按钮），不要握紧油门手柄，否则发动机无法启动。每次按下启动开关的时间不超过5秒，如果5秒内发动机未启动，松开启动开关，等待15秒后再试。 📷[img_0023.png] [来源: 摟托艇手册.txt 第11页]\n\n**2. 延伸提醒**\n- 💡 首次使用建议先熟悉《用户/操作手册》中描述的正确操作姿势，并在陆地上进行模拟练习。\n- ⚠️ 定期检查发动机和相关部件的工作状态，确保所有部件正常运行。特别注意转向操控与油门手柄。 [来源: 摩托艇手册.txt 第11页]",
+      "timestamp": "2026-05-03T20:37:22.877783",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_16",
+        "水泵手册_5",
+        "水泵手册_9",
+        "汇总英文手册_5",
+        "水泵手册_10",
+        "摩托艇手册_10",
+        "摩托艇手册_29",
+        "汇总英文手册_10",
+        "摩托艇手册_13",
+        "摩托艇手册_14",
+        "摩托艇手册_11",
+        "汇总英文手册_4",
+        "摩托艇手册_9",
+        "摩托艇手册_22",
+        "摩托艇手册_15"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"When I want to start the boat, how do I turn on the boat's engine to get the machine started?\"",
+      "timestamp": "2026-05-04T12:23:33.535050",
+      "sub_queries": [
+        "\"When I want to start the boat, how do I turn on the boat's engine to get the machine started?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:23:33.535050",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_10",
+        "摩托艇手册_15",
+        "摩托艇手册_11",
+        "摩托艇手册_29",
+        "汇总英文手册_4",
+        "摩托艇手册_14",
+        "摩托艇手册_13",
+        "水泵手册_9",
+        "摩托艇手册_9",
+        "摩托艇手册_16",
+        "水泵手册_5",
+        "汇总英文手册_5",
+        "汇总英文手册_10",
+        "摩托艇手册_22",
+        "水泵手册_10"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"When I want to start the boat, how do I turn on the boat's engine to get the machine started?\"",
+      "timestamp": "2026-05-04T15:44:10.603190",
+      "sub_queries": [
+        "\"When I want to start the boat, how do I turn on the boat's engine to get the machine started?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**如何启动摩托艇的发动机**  \n\n**1. 操作步骤**  \n- **步骤1：正确佩戴熄火绳**  \n  将熄火绳系在左手腕，并将卡扣插入发动机熄火开关下方。确保熄火绳不缠绕车把，避免紧急情况下无法快速停止发动机。  \n  📷[img_0022.png] [来源: 摩托艇手册.txt 第11页]  \n\n- **步骤2：启动发动机**  \n  按下绿色启动按钮（启动开关④），同时保持油门手柄处于怠速位置（不要握紧）。启动时需做好准备应对推力，因发动机直接驱动喷射装置。  \n  📷[img_0023.png] [来源: 摩托艇手册.txt 第11页]  \n\n- **步骤3：确认油门与平衡**  \n  发动机启动后，缓慢调整油门手柄至维持运转的最小推力。确保双脚稳固放在脚坑内，保持身体平衡。  \n  📷[img_0024.png] [来源: 摩托艇手册.txt 第11页]  \n\n**2. 延伸提醒**  \n- 💡 **首次使用建议**：在陆地上先熟悉操控装置位置（如熄火开关、油门手柄），并阅读《用户/操作手册》中的驾驶前检查清单。  \n- ⚠️ **安全限制**：  \n  1. 单次启动时间不超过5秒，若未成功，需等待15秒后再试，避免电池耗尽 [来源: 摩托艇手册.txt 第11页]。  \n  2. 仅在水深≥60厘米的水域操作，防止沙石吸入损坏叶轮或导致过热 [来源: 摩托艇手册.txt 第11页]。  \n  3. 启动前确保所有乘客已就座并抓紧扶手，周围无障碍物。  \n\n**注**：若发动机无法启动且排查后仍无效，请联系售后技术支持。",
+      "timestamp": "2026-05-04T15:44:10.603190",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "摩托艇手册_9",
+        "水泵手册_5",
+        "摩托艇手册_10",
+        "摩托艇手册_13",
+        "水泵手册_10",
+        "摩托艇手册_22",
+        "摩托艇手册_29",
+        "摩托艇手册_11",
+        "摩托艇手册_15",
+        "水泵手册_9",
+        "汇总英文手册_4",
+        "摩托艇手册_14",
+        "摩托艇手册_16",
+        "汇总英文手册_10",
+        "汇总英文手册_5"
+      ],
+      "answer_images": [
+        "img_0022.png",
+        "img_0023.png",
+        "img_0024.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:37:00.466528"
+}

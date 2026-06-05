@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_363",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you change the engine oil of a lawn mower?\"",
+      "timestamp": "2026-05-03T20:49:21.872757",
+      "sub_queries": [
+        "\"How can you change the engine oil of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:49:21.872757",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_14",
+        "汇总英文手册_10",
+        "水泵手册_13",
+        "发电机手册_32",
+        "水泵手册_12",
+        "水泵手册_15",
+        "汇总英文手册_9",
+        "水泵手册_8",
+        "发电机手册_33",
+        "水泵手册_7",
+        "水泵手册_21",
+        "吹风机手册_25",
+        "吹风机手册_15",
+        "吹风机手册_13",
+        "发电机手册_31"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you change the engine oil of a lawn mower?\"",
+      "timestamp": "2026-05-04T12:30:59.069868",
+      "sub_queries": [
+        "\"How can you change the engine oil of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:30:59.069868",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_15",
+        "水泵手册_14",
+        "吹风机手册_15",
+        "水泵手册_21",
+        "发电机手册_32",
+        "水泵手册_8",
+        "汇总英文手册_10",
+        "吹风机手册_13",
+        "水泵手册_7",
+        "发电机手册_33",
+        "水泵手册_13",
+        "水泵手册_12",
+        "汇总英文手册_9",
+        "吹风机手册_25",
+        "发电机手册_31"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you change the engine oil of a lawn mower?\"",
+      "timestamp": "2026-05-04T16:20:56.094740",
+      "sub_queries": [
+        "\"How can you change the engine oil of a lawn mower?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**更换割草机发动机机油的操作步骤如下：**  \n\n### **1. 操作步骤**  \n**步骤1：准备与停机**  \n将机器放置于水平地面，预热发动机数分钟，随后关闭燃油开关并拧紧油箱盖通气旋钮。  \n📌 [来源: 发电机手册.txt 第8页] 📷[img_0169.png]  \n\n**步骤2：拆卸盖板**  \n取下机油加注口附近的盖板（具体位置参考设备标识）。  \n📌 [来源: 发电机手册.txt 第8页]  \n\n**步骤3：排空旧机油**  \n拆下放油接头或放油螺塞（不同机型部件名称可能不同），在发动机下方放置接油盘，倾斜机器直至机油完全排出。  \n📌 [来源: 水泵手册.txt 第12页]  \n\n**步骤4：添加新机油**  \n通过机油加注口倒入符合规格的机油（推荐API SE/SF等级），液面需达到标尺上限刻度。  \n📌 [来源: 发电机手册.txt 第8页]  \n\n**步骤5：复原部件**  \n重新安装放油接头/螺塞、盖板，并检查所有部件密封性，避免漏油。  \n📌 [来源: 水泵手册.txt 第12页]  \n\n---\n\n### **2. 延伸提醒**  \n💡 **注意事项**：  \n- 仅使用指定机油等级（API SE/SF），劣质机油可能损坏发动机。  \n- 更换时避免异物进入曲轴箱，操作前确保发动机完全冷却。  \n\n⚠️ **安全提示**：  \n- 若机器配备催化转化器，必须使用无铅汽油混合燃油（含二冲程机油）。  \n- 定期保养建议参考设备手册，复杂部件（如化油器）需由专业人员处理。  \n\n---\n\n**注**：以上步骤基于发电机及水泵手册中的发动机机油更换流程推导，因资料未明确提及割草机具体型号，操作前请核对设备说明书。若步骤与实际不符，建议联系售后。",
+      "timestamp": "2026-05-04T16:20:56.094740",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "水泵手册_13",
+        "水泵手册_7",
+        "水泵手册_21",
+        "吹风机手册_13",
+        "水泵手册_14",
+        "发电机手册_33",
+        "水泵手册_12",
+        "水泵手册_8",
+        "汇总英文手册_9",
+        "吹风机手册_15",
+        "吹风机手册_25",
+        "汇总英文手册_10",
+        "水泵手册_15",
+        "发电机手册_32",
+        "发电机手册_31"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:49:17.556062"
+}

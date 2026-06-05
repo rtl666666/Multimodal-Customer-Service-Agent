@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_392",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you set anti-block shield for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-03T20:51:36.629727",
+      "sub_queries": [
+        "\"How can you set anti-block shield for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:51:36.629727",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "汇总英文手册_15",
+        "汇总英文手册_2",
+        "汇总英文手册_6",
+        "冰箱手册_2",
+        "汇总英文手册_17",
+        "健身单车手册_5",
+        "汇总英文手册_1",
+        "烤箱手册_2",
+        "健身单车手册_4",
+        "可编程温控器手册_14",
+        "汇总英文手册_9",
+        "汇总英文手册_16",
+        "汇总英文手册_0",
+        "水泵手册_22",
+        "汇总英文手册_3"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0162.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set anti-block shield for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T12:33:14.170712",
+      "sub_queries": [
+        "\"How can you set anti-block shield for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:33:14.170712",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "烤箱手册_2",
+        "健身单车手册_4",
+        "汇总英文手册_6",
+        "汇总英文手册_3",
+        "水泵手册_22",
+        "冰箱手册_2",
+        "汇总英文手册_0",
+        "汇总英文手册_2",
+        "可编程温控器手册_14",
+        "健身单车手册_5",
+        "汇总英文手册_15",
+        "汇总英文手册_9",
+        "汇总英文手册_1",
+        "汇总英文手册_16",
+        "汇总英文手册_17"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0162.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you set anti-block shield for a multi-use pressure cooker and air fryer?\"",
+      "timestamp": "2026-05-04T16:31:45.145858",
+      "sub_queries": [
+        "\"How can you set anti-block shield for a multi-use pressure cooker and air fryer?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "**1. 操作步骤**  \n**设置防阻塞保护功能的步骤暂未在现有资料中找到明确说明**。根据提供的多用途压力锅和空气炸锅手册（汇总英文手册.txt 第13页），设备控制面板及烹饪功能描述中未提及\"anti-block shield\"（防阻塞保护）的具体操作流程。  \n\n**2. 延伸提醒**  \n⚠️ **重要提示**：  \n- 手册明确要求首次使用前需完整阅读安全指南（见 Use and Care Guide 第9页警告提示），但未涉及防阻塞功能设置。  \n- 空气炸功能操作指引（如第12页）仅说明预设模式选择，未提及硬件或软件层面的防阻塞保护机制。  \n\n**3. 其他建议**  \n若设备出现堵塞问题，请参考故障排查章节（汇总英文手册.txt 第34页）或直接联系售后支持。  \n\n---\n\n**依据规则说明**：  \n- 资料中未找到\"anti-block shield\"的设置步骤，故无法提供具体操作指引。  \n- 插图关联性不足，禁止随意引用无关图片（如健身单车或冰箱插图）。",
+      "timestamp": "2026-05-04T16:31:45.145858",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_5",
+        "汇总英文手册_16",
+        "烤箱手册_2",
+        "可编程温控器手册_14",
+        "汇总英文手册_1",
+        "冰箱手册_2",
+        "汇总英文手册_17",
+        "水泵手册_22",
+        "汇总英文手册_9",
+        "汇总英文手册_3",
+        "汇总英文手册_0",
+        "汇总英文手册_6",
+        "汇总英文手册_2",
+        "汇总英文手册_15",
+        "健身单车手册_4"
+      ],
+      "answer_images": [
+        "img_0148.png",
+        "img_0149.png",
+        "img_0162.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:51:32.261762"
+}

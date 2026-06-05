@@ -1,0 +1,121 @@
+{
+  "session_id": "batch_359",
+  "turns": [
+    {
+      "role": "user",
+      "content": "\"How can you adjust the rear-shock assemblies for a lawn mower with suspension system only?\"",
+      "timestamp": "2026-05-03T20:49:03.306718",
+      "sub_queries": [
+        "\"How can you adjust the rear-shock assemblies for a lawn mower with suspension system only?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-03T20:49:03.306718",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "电钻手册_39",
+        "汇总英文手册_10",
+        "健身单车手册_8",
+        "电钻手册_41",
+        "儿童电动摩托车手册_3",
+        "电钻手册_35",
+        "健身单车手册_4",
+        "健身单车手册_6",
+        "人体工学椅手册_2",
+        "儿童电动摩托车手册_2",
+        "电钻手册_40",
+        "人体工学椅手册_1",
+        "儿童电动摩托车手册_9",
+        "吹风机手册_25",
+        "电钻手册_36"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you adjust the rear-shock assemblies for a lawn mower with suspension system only?\"",
+      "timestamp": "2026-05-04T12:30:40.622007",
+      "sub_queries": [
+        "\"How can you adjust the rear-shock assemblies for a lawn mower with suspension system only?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "【服务暂时不可用，请稍后重试】",
+      "timestamp": "2026-05-04T12:30:40.622007",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_4",
+        "人体工学椅手册_2",
+        "电钻手册_35",
+        "电钻手册_36",
+        "儿童电动摩托车手册_2",
+        "电钻手册_41",
+        "健身单车手册_6",
+        "健身单车手册_8",
+        "人体工学椅手册_1",
+        "电钻手册_39",
+        "儿童电动摩托车手册_9",
+        "汇总英文手册_10",
+        "电钻手册_40",
+        "儿童电动摩托车手册_3",
+        "吹风机手册_25"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    },
+    {
+      "role": "user",
+      "content": "\"How can you adjust the rear-shock assemblies for a lawn mower with suspension system only?\"",
+      "timestamp": "2026-05-04T16:19:45.781180",
+      "sub_queries": [
+        "\"How can you adjust the rear-shock assemblies for a lawn mower with suspension system only?\""
+      ],
+      "retrieved_chunks": [],
+      "answer_images": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的资料，目前暂未找到关于 \"adjust the rear-shock assemblies for a lawn mower with suspension system\" 的具体操作说明。所有检索到的文本资料均涉及电钻、吹风机、电动摩托车等产品，未包含割草机悬架系统的相关内容。\n\n---\n\n### 解决方案建议\n**1. 当前资料限制**  \n提供的资料库中未收录任何关于割草机（lawn mower）或其悬架系统（suspension system）的维修/调整指南，包括后减震器（rear-shock assemblies）的调节方法。\n\n**2. 后续建议**  \n⚠️ 建议直接联系产品制造商或售后服务中心，提供设备型号并说明具体问题。若需其他产品（如电钻、吹风机等）的操作指导，可进一步查询资料库。\n\n---\n\n### 附：资料覆盖范围说明\n当前资料库包含以下产品的技术文档：  \n- 电钻/螺丝刀（扭矩调节、附件安装）  \n- 吹风机（油针调节、发动机预热）  \n- 儿童电动摩托车（组装步骤、安全警告）  \n- 健身单车（装配规范、空间要求）  \n- 人体工学椅（高度调节、椅背锁定）  \n\n如需其他产品的操作指引，请明确说明具体设备类型。",
+      "timestamp": "2026-05-04T16:19:45.781180",
+      "sub_queries": [],
+      "retrieved_chunks": [
+        "健身单车手册_6",
+        "人体工学椅手册_1",
+        "儿童电动摩托车手册_9",
+        "电钻手册_41",
+        "电钻手册_40",
+        "电钻手册_39",
+        "电钻手册_36",
+        "电钻手册_35",
+        "健身单车手册_8",
+        "人体工学椅手册_2",
+        "儿童电动摩托车手册_3",
+        "吹风机手册_25",
+        "儿童电动摩托车手册_2",
+        "汇总英文手册_10",
+        "健身单车手册_4"
+      ],
+      "answer_images": [
+        "img_0018.png",
+        "img_0019.png",
+        "img_0020.png"
+      ]
+    }
+  ],
+  "detected_product": "",
+  "created_at": "2026-05-03T20:48:59.005552"
+}

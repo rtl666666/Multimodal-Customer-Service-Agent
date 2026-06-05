@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "空调怎么开机？",
+    "image": null
+  },
+  {
+    "id": 2,
+    "question": "电钻怎么换钻头以及怎么充电？",
+    "image": null
+  },
+  {
+    "id": 3,
+    "question": "冰箱不制冷怎么办？",
+    "image": null
+  },
+  {
+    "id": 4,
+    "question": "VR头显怎么连接电脑？",
+    "image": null
+  },
+  {
+    "id": 5,
+    "question": "吹风机使用时需要注意什么？",
+    "image": null
+  },
+  {
+    "id": 6,
+    "question": "这个怎么修？",
+    "image": null
+  },
+  {
+    "id": 7,
+    "question": "烤箱预热要多久？",
+    "image": null
+  },
+  {
+    "id": 8,
+    "question": "空气炸锅和烤箱有什么区别？",
+    "image": null
+  }
+]
