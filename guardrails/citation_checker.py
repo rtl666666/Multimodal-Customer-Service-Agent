@@ -17,9 +17,10 @@ class CitationChecker:
             src = ch.get("source_file", "未知")
             page = ch.get("start_page", "?")
             valid_citations.add(f"{src} 第{page}页")
+            valid_citations.add(f"{src} page {page}")
 
         # 提取回答中的引用
-        found_citations = re.findall(r'\[来源:\s*([^]]+)\]', answer)
+        found_citations = re.findall(r'\[(?:来源|Source):\s*([^]]+)\]', answer, flags=re.IGNORECASE)
         fake = []
         for cite in found_citations:
             cite_clean = cite.strip()

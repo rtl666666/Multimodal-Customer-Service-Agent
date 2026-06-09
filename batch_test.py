@@ -1,10 +1,13 @@
 import requests
 import base64
 import json
+import os
 import time
 
 # 你的 API 地址
 API_URL = "http://127.0.0.1:8000/chat"
+API_TOKEN = os.getenv("API_BEARER_TOKEN", "test-token")
+HEADERS = {"Authorization": f"Bearer {API_TOKEN}"}
 
 # 模拟 5 道测试题
 test_cases = [
@@ -62,7 +65,7 @@ def run_test():
         start_time = time.time()
         
         try:
-            response = requests.post(API_URL, json=payload, timeout=60)
+            response = requests.post(API_URL, json=payload, headers=HEADERS, timeout=60)
             end_time = time.time()
             
             if response.status_code == 200:

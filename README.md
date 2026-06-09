@@ -11,7 +11,7 @@ The repository intentionally excludes files that are local, secret, or generated
 - `__pycache__/`, `*.pyc`: Python cache files.
 - `.venv/`, `venv/`, `env/`: local virtual environments.
 - `temp_uploads/`: uploaded request images saved during API calls.
-- `data/qdrant_storage/`: generated local Qdrant vector database.
+- `data/qdrant_storage/` and `data/qdrant_storage_v2/`: generated local Qdrant vector databases.
 
 The source package `vector_store/` is committed and required by the application.
 
@@ -47,16 +47,27 @@ Then edit `.env` and set your own DashScope API key:
 
 ```env
 DASHSCOPE_API_KEY=your_real_key_here
+API_BEARER_TOKEN=test-token
+REQUIRE_BEARER_TOKEN=1
+QWEN_TEXT_MODEL=qwen-plus
 ```
 
-5. Build or rebuild generated data if needed:
+`API_BEARER_TOKEN` is the token expected in `Authorization: Bearer ...`. If it is left empty, the API still requires a Bearer header but accepts any non-empty token.
+
+5. Build or rebuild generated v2 data if needed:
 
 ```bash
-python scripts/run_preprocessing.py
-python scripts/build_vector_db.py
+python scripts/run_preprocessing_v2.py
+python scripts/build_vector_db_v2.py --stage text
 ```
 
-The first command prepares `data/processed/` from `data/raw/`. The second command creates `data/qdrant_storage/`, which is ignored by Git because it is a generated local vector database.
+The first command prepares `data/processed_v2/` from `data/raw/`. The second command creates `data/qdrant_storage_v2/`, which is ignored by Git because it is a generated local vector database.
+
+For hidden image-heavy tests, build the image index as well:
+
+```bash
+python scripts/build_vector_db_v2.py --stage images
+```
 
 6. Start the API:
 
@@ -77,6 +88,7 @@ Send a text-only request:
 ```bash
 curl -X POST http://localhost:8000/chat ^
   -H "Content-Type: application/json" ^
+  -H "Authorization: Bearer test-token" ^
   -d "{\"question\":\"How do I use this product?\",\"images\":[],\"stream\":false}"
 ```
 
@@ -85,5 +97,5 @@ For image questions, send base64 image strings in the `images` array.
 ## Notes
 
 - A collaborator needs their own `.env`; API keys should never be committed.
-- If `data/qdrant_storage/` is missing, run `python scripts/build_vector_db.py`.
-- If `data/processed/` is missing or stale, run `python scripts/run_preprocessing.py` first.
+- If `data/qdrant_storage_v2/` is missing, run `python scripts/build_vector_db_v2.py --stage text`.
+- If `data/processed_v2/` is missing or stale, run `python scripts/run_preprocessing_v2.py` first.

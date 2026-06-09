@@ -1,0 +1,8 @@
+{
+  "records": 40,
+  "chunks": 1741,
+  "images": 2608,
+  "matched_images": 2399,
+  "unmatched_images": 209,
+  "max_chunk_chars": 1397
+}

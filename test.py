@@ -1,9 +1,11 @@
 import requests
 import base64
 import json
+import os
 
 def verify_api(image_files, question):
     url = "http://127.0.0.1:8000/chat" # 确保你的服务已启动
+    headers = {"Authorization": f"Bearer {os.getenv('API_BEARER_TOKEN', 'test-token')}"}
     
     # 1. 自动转换图片
     img_list = []
@@ -21,7 +23,7 @@ def verify_api(image_files, question):
     
     # 3. 发送请求
     print(f"🚀 正在测试：{question} (包含 {len(img_list)} 张图片)")
-    response = requests.post(url, json=payload, timeout=30)
+    response = requests.post(url, json=payload, headers=headers, timeout=30)
     
     # 4. 结果校验
     if response.status_code == 200:
