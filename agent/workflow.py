@@ -1,3 +1,4 @@
+import json
 import logging
 import re
 from pathlib import Path
@@ -20,6 +21,23 @@ logger = logging.getLogger(__name__)
 
 
 class CustomerServiceWorkflow:
+    SEMANTIC_POLICY_CATEGORIES = {
+        "return_exchange",
+        "refund_cancel",
+        "invoice",
+        "shipping",
+        "shipping_exception",
+        "after_sales_repair",
+        "warranty_service",
+        "manual_support",
+        "complaint",
+        "food_expiry",
+        "enterprise_bulk",
+        "customer_service_capability",
+    }
+
+    SEMANTIC_CHECK_POLICY_CATEGORIES = {"after_sales_repair", "warranty_service", "manual_support"}
+
     def __init__(
         self,
         retriever: MultimodalRetriever,
@@ -70,6 +88,12 @@ class CustomerServiceWorkflow:
             has_images=bool(image_paths),
             session_product=state.detected_product
         )
+        decision = self._semantic_refine_single_route(
+            resolved_query,
+            decision,
+            state.detected_product,
+            response_language,
+        )
         logger.info("Route decision: %s", decision)
 
         if decision.needs_clarification:
@@ -119,10 +143,11 @@ class CustomerServiceWorkflow:
 
         for idx, sub_question in enumerate(sub_questions):
             routed_question = self._ensure_product_context(sub_question, product)
-            decision = self.router.route(
+            decision = self._route_sub_question(
                 routed_question,
                 has_images=bool(image_paths),
-                session_product=product,
+                product=product,
+                response_language=response_language,
             )
             decisions.append(decision)
             if decision.needs_clarification:
@@ -396,6 +421,123 @@ class CustomerServiceWorkflow:
         high_risk_terms = ["未在资料中找到", "未明确回应", "引用未在检索资料中", "编造"]
         return any(term in joined for term in high_risk_terms)
 
+    def _route_sub_question(
+        self,
+        question: str,
+        has_images: bool,
+        product: str,
+        response_language: str,
+    ) -> RouteDecision:
+        decision = self.router.route(question, has_images=has_images, session_product=product)
+        return self._semantic_refine_single_route(question, decision, product, response_language)
+
+    def _semantic_refine_single_route(
+        self,
+        question: str,
+        decision: RouteDecision,
+        product: str,
+        response_language: str,
+    ) -> RouteDecision:
+        if decision.route not in {"policy", "hybrid"}:
+            return decision
+        if decision.policy_category not in self.SEMANTIC_CHECK_POLICY_CATEGORIES:
+            return decision
+        semantic = self._semantic_classify_route(question, product, response_language)
+        if not semantic:
+            return decision
+
+        route = semantic.get("route")
+        category = semantic.get("policy_category") or decision.policy_category
+        reason = semantic.get("reason", "")
+        if route == "manual":
+            return RouteDecision(
+                route="manual_rag",
+                confidence=0.82,
+                reasons=decision.reasons + [f"semantic_manual:{reason}"],
+            )
+        if route == "policy" and category in self.SEMANTIC_POLICY_CATEGORIES:
+            return RouteDecision(
+                route="policy",
+                confidence=0.84,
+                reasons=decision.reasons + [f"semantic_policy:{reason}"],
+                policy_category=category,
+            )
+        return decision
+
+    def _semantic_classify_route(
+        self,
+        question: str,
+        product: str,
+        response_language: str,
+    ) -> Optional[Dict]:
+        if not self._needs_semantic_route_check(question):
+            return None
+        categories = ", ".join(sorted(self.SEMANTIC_POLICY_CATEGORIES))
+        if response_language == "en":
+            user_prompt = (
+                "Classify the user's sub-question for a customer-service agent.\n"
+                "Return JSON only, no markdown.\n"
+                "route must be one of: manual, policy.\n"
+                "Choose manual if the user asks how the product itself works, how to use it, diagnose it, fix it, repair it, replace parts, reset it, clean it, install it, or handle a product fault using the manual.\n"
+                "Choose policy only if the user asks about after-sales rights, warranty coverage, repair service process, fees, refund/return, invoice, shipping, complaint, documents, or service commitments.\n"
+                f"If route is policy, policy_category must be one of: {categories}.\n"
+                f"Product: {product or 'unknown'}\n"
+                f"Question: {question}\n"
+                "JSON schema: {\"route\":\"manual|policy\",\"policy_category\":\"... or null\",\"reason\":\"short\"}"
+            )
+        else:
+            user_prompt = (
+                "请为电商客服智能体判断这个子问题应该走哪条路径。只返回 JSON，不要 Markdown。\n"
+                "route 只能是 manual 或 policy。\n"
+                "如果用户问的是商品本身怎么使用、怎么操作、怎么排查故障、怎么维修/拆装/更换配件/清洁/复位/处理故障，请选 manual，后续会查说明书知识库。\n"
+                "只有当用户问售后权益、保修范围、维修服务流程、费用、退换货、退款、发票、物流、投诉、凭证或服务承诺时，才选 policy。\n"
+                f"如果 route 是 policy，policy_category 必须是这些之一：{categories}。\n"
+                f"商品：{product or '未知'}\n"
+                f"问题：{question}\n"
+                "JSON 格式：{\"route\":\"manual|policy\",\"policy_category\":\"...或null\",\"reason\":\"简短原因\"}"
+            )
+
+        try:
+            raw = self.llm.chat(
+                [
+                    {
+                        "role": "system",
+                        "content": "You are a strict intent classifier. Output compact JSON only.",
+                    },
+                    {"role": "user", "content": user_prompt},
+                ],
+                temperature=0.0,
+                max_retries=1,
+            )
+            data = self._parse_json_object(raw)
+            route = data.get("route")
+            if route not in {"manual", "policy"}:
+                return None
+            if route == "manual":
+                data["policy_category"] = None
+            return data
+        except Exception as exc:
+            logger.warning("Semantic route classification failed: %s", exc)
+            return None
+
+    def _needs_semantic_route_check(self, question: str) -> bool:
+        q = (question or "").lower()
+        ambiguous_terms = [
+            "维修", "修理", "检修", "保修", "质保", "售后", "保障", "修",
+            "repair", "warranty", "after-sales", "after sales", "service",
+        ]
+        return any(term in q for term in ambiguous_terms)
+
+    def _parse_json_object(self, raw: str) -> Dict:
+        text = (raw or "").strip()
+        if text.startswith("```"):
+            text = re.sub(r"^```(?:json)?\s*", "", text)
+            text = re.sub(r"\s*```$", "", text)
+        match = re.search(r"\{.*\}", text, flags=re.S)
+        if match:
+            text = match.group(0)
+        return json.loads(text)
+
     def _decompose_question(self, query: str) -> List[str]:
         fragments = self._split_query_fragments(query)
         if len(fragments) >= 2:
@@ -477,7 +619,8 @@ class CustomerServiceWorkflow:
         return manual_query or query, policy_query or query
 
     def _split_query_fragments(self, query: str) -> List[str]:
-        return [part.strip() for part in re.split(r"[，,；;。?？]\s*", query) if part.strip()]
+        splitter = r"(?:[，,；;。?？]\s*|以及|另外|还有|同时|顺便|再者|其次|并且|also| and )"
+        return [part.strip() for part in re.split(splitter, query, flags=re.I) if part.strip()]
 
     def _looks_like_policy_query(self, text: str) -> bool:
         q = (text or "").lower()
