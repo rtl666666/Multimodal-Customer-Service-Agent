@@ -53,6 +53,18 @@ class CustomerServiceWorkflow:
         response_language = self._detect_response_language(question)
         state = self.cm.load(session_id)
         resolved_query = self.cm.resolve_anaphora(question, state)
+        decomposed_queries = self._decompose_question(resolved_query)
+        if len(decomposed_queries) > 1:
+            return self._multi_question_answer(
+                question,
+                resolved_query,
+                decomposed_queries,
+                state,
+                session_id,
+                image_paths,
+                response_language,
+            )
+
         decision = self.router.route(
             resolved_query,
             has_images=bool(image_paths),
@@ -89,6 +101,108 @@ class CustomerServiceWorkflow:
             )
 
         return self._manual_answer(question, resolved_query, state, session_id, image_paths, decision, response_language)
+
+    def _multi_question_answer(
+        self,
+        original_question: str,
+        resolved_query: str,
+        sub_questions: List[str],
+        state: ConversationState,
+        session_id: str,
+        image_paths: List[str],
+        response_language: str,
+    ) -> Dict:
+        product = self.cm.detect_product(resolved_query) or state.detected_product
+        decisions: List[RouteDecision] = []
+        manual_questions: List[str] = []
+        policy_items: List[tuple[int, str, RouteDecision]] = []
+
+        for idx, sub_question in enumerate(sub_questions):
+            routed_question = self._ensure_product_context(sub_question, product)
+            decision = self.router.route(
+                routed_question,
+                has_images=bool(image_paths),
+                session_product=product,
+            )
+            decisions.append(decision)
+            if decision.needs_clarification:
+                manual_questions.append(routed_question)
+            elif decision.route == "policy":
+                policy_items.append((idx, routed_question, decision))
+            else:
+                manual_questions.append(routed_question)
+
+        manual_result: Optional[Dict] = None
+        answer_parts: List[tuple[int, str]] = []
+        all_chunks: List[Dict] = []
+        all_images: List[Dict] = []
+        warnings: List[str] = []
+
+        if manual_questions:
+            manual_query = "；".join(manual_questions)
+            manual_decision = RouteDecision(
+                route="manual_rag",
+                confidence=0.78,
+                reasons=["multi_question_manual_branch"],
+            )
+            manual_result = self._manual_answer(
+                original_question,
+                manual_query,
+                state,
+                session_id,
+                image_paths,
+                manual_decision,
+                response_language,
+                save_turn=False,
+            )
+            all_chunks = manual_result.get("chunks", [])
+            all_images = manual_result.get("images", [])
+            warnings.extend(manual_result.get("warnings", []))
+            first_manual_idx = min(
+                idx for idx, sub_question in enumerate(sub_questions)
+                if self._ensure_product_context(sub_question, product) in manual_questions
+            )
+            answer_parts.append((first_manual_idx, self._format_manual_section(manual_result.get("answer", ""), response_language)))
+
+        for idx, policy_query, decision in policy_items:
+            policy_answer = self.policy_answerer.answer(
+                policy_query,
+                decision.policy_category,
+                response_language=response_language,
+            )
+            answer_parts.append((idx, self._format_policy_section(policy_answer, response_language)))
+
+        answer = "\n\n".join(part for _, part in sorted(answer_parts, key=lambda item: item[0])).strip()
+        if not answer:
+            fallback_decision = RouteDecision(route="manual_rag", confidence=0.45, reasons=["multi_question_fallback"])
+            return self._manual_answer(
+                original_question,
+                resolved_query,
+                state,
+                session_id,
+                image_paths,
+                fallback_decision,
+                response_language,
+            )
+
+        sub_query_log: List[str] = []
+        if manual_result:
+            sub_query_log.extend(manual_result.get("sub_queries", []))
+        sub_query_log.extend(policy_query for _, policy_query, _ in policy_items)
+        combined_decision = RouteDecision(
+            route="multi",
+            confidence=max([d.confidence for d in decisions] or [0.7]),
+            reasons=["decompose_first"] + [reason for d in decisions for reason in d.reasons[:2]],
+        )
+        self._save_turns(
+            state,
+            original_question,
+            answer,
+            sub_query_log,
+            [ch.get("chunk_id", "") for ch in all_chunks],
+            [img.get("filename", "") for img in all_images[:5]],
+        )
+        return self._result(answer, session_id, combined_decision, sub_query_log, all_chunks, all_images, warnings)
 
     def _manual_answer(
         self,
@@ -281,6 +395,47 @@ class CustomerServiceWorkflow:
         joined = "\n".join(warnings)
         high_risk_terms = ["未在资料中找到", "未明确回应", "引用未在检索资料中", "编造"]
         return any(term in joined for term in high_risk_terms)
+
+    def _decompose_question(self, query: str) -> List[str]:
+        fragments = self._split_query_fragments(query)
+        if len(fragments) >= 2:
+            return self._normalize_sub_questions(fragments, query)
+
+        planned = self.planner.split(query) or [query]
+        if len(planned) >= 2:
+            return self._normalize_sub_questions(planned, query)
+        return [query]
+
+    def _normalize_sub_questions(self, questions: List[str], original_query: str) -> List[str]:
+        product = self.cm.detect_product(original_query)
+        normalized: List[str] = []
+        for question in questions:
+            q = question.strip(" ，,；;。?？")
+            if not q:
+                continue
+            if product and product not in q:
+                q = f"{product}{q}"
+            if q not in normalized:
+                normalized.append(q)
+        return normalized or [original_query]
+
+    def _ensure_product_context(self, question: str, product: str) -> str:
+        q = question.strip()
+        if product and product not in q:
+            return f"{product}{q}"
+        return q
+
+    def _format_manual_section(self, answer: str, response_language: str) -> str:
+        answer = answer.strip()
+        if response_language == "en":
+            return f"Product manual:\n{answer}"
+        return f"关于产品使用/说明书：\n{answer}"
+
+    def _format_policy_section(self, answer: str, response_language: str) -> str:
+        answer = answer.strip()
+        if response_language == "en":
+            return f"After-sales policy:\n{answer}"
+        return f"关于售后政策：\n{answer}"
 
     def _split_hybrid_queries(self, query: str) -> tuple[str, str]:
         fragments = self._split_query_fragments(query)
