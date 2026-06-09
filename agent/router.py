@@ -76,9 +76,16 @@ class IntentRouter:
 
     MANUAL_HINTS = [
         "怎么用", "如何", "步骤", "设置", "安装", "连接", "开启", "关闭", "调节",
-        "故障", "无法", "不工作", "报错", "闪烁", "指示灯", "型号", "参数", "尺寸",
+        "启动", "开机", "打开", "故障", "无法", "不工作", "报错", "闪烁", "指示灯", "型号", "参数", "尺寸",
         "temperature", "connect", "setup", "enable", "disable", "troubleshoot", "error",
-        "manual", "settings", "charge", "replace", "install"
+        "manual", "settings", "charge", "replace", "install", "turn on", "power on", "start"
+    ]
+
+    HYBRID_MANUAL_HINTS = [
+        "怎么用", "步骤", "设置", "安装", "连接", "开启", "关闭", "调节",
+        "启动", "开机", "打开", "故障", "无法", "不工作", "报错", "闪烁", "指示灯", "型号", "参数", "尺寸",
+        "temperature", "connect", "setup", "enable", "disable", "troubleshoot", "error",
+        "settings", "charge", "replace", "install", "turn on", "power on", "start"
     ]
 
     POLICY_PRIORITY_IDS = {
@@ -119,6 +126,18 @@ class IntentRouter:
 
         policy_id, score = self._match_policy(q)
         manual_score = self._manual_score(q_lower)
+        hybrid_manual_score = self._hybrid_manual_score(q_lower)
+        has_product = self._has_product(q_lower) or bool(session_product)
+        if policy_id and score >= 1 and hybrid_manual_score > 0 and has_product:
+            reasons.append(f"hybrid_manual_score={hybrid_manual_score}")
+            reasons.append(f"hybrid_policy_match_score={score}")
+            return RouteDecision(
+                route="hybrid",
+                confidence=min(0.95, 0.62 + score * 0.05 + hybrid_manual_score * 0.04),
+                reasons=reasons,
+                policy_category=policy_id
+            )
+
         if policy_id in self.POLICY_PRIORITY_IDS and score >= 1:
             reasons.append(f"priority_policy_match_score={score}")
             return RouteDecision(
@@ -171,6 +190,9 @@ class IntentRouter:
 
     def _manual_score(self, q_lower: str) -> int:
         return sum(1 for hint in self.MANUAL_HINTS if hint.lower() in q_lower)
+
+    def _hybrid_manual_score(self, q_lower: str) -> int:
+        return sum(1 for hint in self.HYBRID_MANUAL_HINTS if hint.lower() in q_lower)
 
     def _has_product(self, q_lower: str) -> bool:
         return any(prod.lower() in q_lower for prod in self.product_keywords if prod)

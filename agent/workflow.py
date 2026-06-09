@@ -77,6 +77,17 @@ class CustomerServiceWorkflow:
             self._save_turns(state, question, answer, [], [], [])
             return self._result(answer, session_id, decision, [], [], [])
 
+        if decision.route == "hybrid":
+            return self._hybrid_answer(
+                question,
+                resolved_query,
+                state,
+                session_id,
+                image_paths,
+                decision,
+                response_language,
+            )
+
         return self._manual_answer(question, resolved_query, state, session_id, image_paths, decision, response_language)
 
     def _manual_answer(
@@ -88,6 +99,7 @@ class CustomerServiceWorkflow:
         image_paths: List[str],
         decision: RouteDecision,
         response_language: str,
+        save_turn: bool = True,
     ) -> Dict:
         prod = self.cm.detect_product(resolved_query)
         if prod:
@@ -141,15 +153,76 @@ class CustomerServiceWorkflow:
             answer = self._repair_answer(answer, warnings, prompt, query_image, response_language)
             warnings = self._check_answer(answer, all_chunks, all_images, sub_queries)
 
+        if save_turn:
+            self._save_turns(
+                state,
+                original_question,
+                answer,
+                sub_queries,
+                [ch.get("chunk_id", "") for ch in all_chunks],
+                [img.get("filename", "") for img in all_images[:5]],
+            )
+        return self._result(answer, session_id, decision, sub_queries, all_chunks, all_images, warnings)
+
+    def _hybrid_answer(
+        self,
+        original_question: str,
+        resolved_query: str,
+        state: ConversationState,
+        session_id: str,
+        image_paths: List[str],
+        decision: RouteDecision,
+        response_language: str,
+    ) -> Dict:
+        manual_query, policy_query = self._split_hybrid_queries(resolved_query)
+        manual_decision = RouteDecision(
+            route="manual_rag",
+            confidence=decision.confidence,
+            reasons=decision.reasons + ["hybrid_manual_branch"],
+        )
+        manual_result = self._manual_answer(
+            original_question,
+            manual_query,
+            state,
+            session_id,
+            image_paths,
+            manual_decision,
+            response_language,
+            save_turn=False,
+        )
+        policy_answer = self.policy_answerer.answer(
+            policy_query,
+            decision.policy_category,
+            response_language=response_language,
+        )
+        answer = self._merge_hybrid_answer(
+            manual_result.get("answer", ""),
+            policy_answer,
+            response_language=response_language,
+        )
+
+        sub_queries = list(manual_result.get("sub_queries", []))
+        if policy_query and policy_query not in sub_queries:
+            sub_queries.append(policy_query)
+        chunks = manual_result.get("chunks", [])
+        images = manual_result.get("images", [])
         self._save_turns(
             state,
             original_question,
             answer,
             sub_queries,
-            [ch.get("chunk_id", "") for ch in all_chunks],
-            [img.get("filename", "") for img in all_images[:5]],
+            [ch.get("chunk_id", "") for ch in chunks],
+            [img.get("filename", "") for img in images[:5]],
         )
-        return self._result(answer, session_id, decision, sub_queries, all_chunks, all_images, warnings)
+        return self._result(
+            answer,
+            session_id,
+            decision,
+            sub_queries,
+            chunks,
+            images,
+            manual_result.get("warnings", []),
+        )
 
     def _check_answer(
         self,
@@ -208,6 +281,79 @@ class CustomerServiceWorkflow:
         joined = "\n".join(warnings)
         high_risk_terms = ["未在资料中找到", "未明确回应", "引用未在检索资料中", "编造"]
         return any(term in joined for term in high_risk_terms)
+
+    def _split_hybrid_queries(self, query: str) -> tuple[str, str]:
+        fragments = self._split_query_fragments(query)
+        if len(fragments) > 1:
+            manual_fragments = [frag for frag in fragments if not self._looks_like_policy_query(frag)]
+            policy_fragments = [frag for frag in fragments if self._looks_like_policy_query(frag)]
+            if manual_fragments and policy_fragments:
+                product = self.cm.detect_product(query)
+                manual_query = " ".join(manual_fragments)
+                policy_query = " ".join(policy_fragments)
+                if product and product not in manual_query:
+                    manual_query = f"{product}{manual_query}"
+                if product and product not in policy_query:
+                    policy_query = f"{product}{policy_query}"
+                return manual_query, policy_query
+
+        sub_queries = self.planner.split(query) or [query]
+        manual_parts: List[str] = []
+        policy_parts: List[str] = []
+        product = self.cm.detect_product(query)
+
+        for sq in sub_queries:
+            if self._looks_like_policy_query(sq):
+                policy_parts.append(sq)
+            else:
+                manual_parts.append(sq)
+
+        if not manual_parts:
+            manual_parts = [self._remove_policy_fragments(query)]
+        if not policy_parts:
+            policy_parts = [query]
+
+        manual_query = " ".join(part.strip(" ，,；;") for part in manual_parts if part.strip())
+        policy_query = " ".join(part.strip(" ，,；;") for part in policy_parts if part.strip())
+        if product and product not in manual_query:
+            manual_query = f"{product}{manual_query}"
+        if product and product not in policy_query:
+            policy_query = f"{product}{policy_query}"
+        return manual_query or query, policy_query or query
+
+    def _split_query_fragments(self, query: str) -> List[str]:
+        return [part.strip() for part in re.split(r"[，,；;。?？]\s*", query) if part.strip()]
+
+    def _looks_like_policy_query(self, text: str) -> bool:
+        q = (text or "").lower()
+        policy_terms = [
+            "保修", "质保", "维修", "售后", "退货", "换货", "退款", "发票", "物流", "快递",
+            "投诉", "赔偿", "warranty", "repair", "after-sales", "after sales", "refund",
+            "return", "exchange", "invoice", "shipping", "delivery", "complaint",
+        ]
+        return any(term in q for term in policy_terms)
+
+    def _remove_policy_fragments(self, query: str) -> str:
+        parts = re.split(r"[，,；;。?？]\s*", query)
+        manual_parts = [part for part in parts if part and not self._looks_like_policy_query(part)]
+        return " ".join(manual_parts) if manual_parts else query
+
+    def _merge_hybrid_answer(self, manual_answer: str, policy_answer: str, response_language: str) -> str:
+        manual_answer = manual_answer.strip()
+        policy_answer = policy_answer.strip()
+        if response_language == "en":
+            return (
+                "Product operation:\n"
+                f"{manual_answer}\n\n"
+                "Warranty and after-sales:\n"
+                f"{policy_answer}"
+            ).strip()
+        return (
+            "关于产品操作：\n"
+            f"{manual_answer}\n\n"
+            "关于保修/售后：\n"
+            f"{policy_answer}"
+        ).strip()
 
     def _save_turns(
         self,
