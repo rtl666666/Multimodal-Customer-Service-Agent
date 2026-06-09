@@ -94,14 +94,14 @@ def _format_evidence(chunks: List[Dict], images: List[Dict], response_language: 
     image_by_chunk = _build_image_lookup(images)
     lines: List[str] = []
 
-    for idx, chunk in enumerate(chunks[:8], 1):
+    for idx, chunk in enumerate(chunks[:6], 1):
         source = chunk.get("source_file", "未知")
         page = chunk.get("start_page", "?")
         title = chunk.get("section_title") or chunk.get("chapter_title") or ""
         chunk_type = chunk.get("chunk_type", "参考资料")
         text = (chunk.get("text") or "").replace("\n", " ").strip()
-        if len(text) > 520:
-            text = text[:520] + "..."
+        if len(text) > 380:
+            text = text[:380] + "..."
 
         related_images = image_by_chunk.get(chunk.get("chunk_id", ""), [])
         img_text = ""

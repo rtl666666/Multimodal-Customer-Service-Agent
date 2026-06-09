@@ -23,7 +23,7 @@ class QwenClient:
         dashscope.api_key = self.api_key
         self.model = model or os.getenv("QWEN_TEXT_MODEL", "qwen-plus")
         self.vl_model = os.getenv("QWEN_VL_MODEL", "qwen-vl-plus")
-        self.text_timeout = int(os.getenv("QWEN_TEXT_TIMEOUT", "18"))
+        self.text_timeout = int(os.getenv("QWEN_TEXT_TIMEOUT", "16"))
         self.vl_timeout = int(os.getenv("QWEN_VL_TIMEOUT", "28"))
         self.default_retries = int(os.getenv("QWEN_MAX_RETRIES", "1"))
         logger.info(

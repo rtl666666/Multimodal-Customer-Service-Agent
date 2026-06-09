@@ -1,5 +1,5 @@
-import json
 import logging
+import os
 import re
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -288,7 +288,7 @@ class CustomerServiceWorkflow:
         answer = self._normalize_answer(raw_answer)
 
         warnings = self._check_answer(answer, all_chunks, all_images, sub_queries)
-        if warnings and self._should_repair(warnings):
+        if warnings and self._should_repair(warnings) and self._auto_repair_enabled():
             answer = self._repair_answer(answer, warnings, prompt, query_image, response_language)
             warnings = self._check_answer(answer, all_chunks, all_images, sub_queries)
 
@@ -421,6 +421,9 @@ class CustomerServiceWorkflow:
         high_risk_terms = ["未在资料中找到", "未明确回应", "引用未在检索资料中", "编造"]
         return any(term in joined for term in high_risk_terms)
 
+    def _auto_repair_enabled(self) -> bool:
+        return os.getenv("ENABLE_ANSWER_REPAIR", "0").strip() == "1"
+
     def _route_sub_question(
         self,
         question: str,
@@ -472,53 +475,72 @@ class CustomerServiceWorkflow:
     ) -> Optional[Dict]:
         if not self._needs_semantic_route_check(question):
             return None
-        categories = ", ".join(sorted(self.SEMANTIC_POLICY_CATEGORIES))
-        if response_language == "en":
-            user_prompt = (
-                "Classify the user's sub-question for a customer-service agent.\n"
-                "Return JSON only, no markdown.\n"
-                "route must be one of: manual, policy.\n"
-                "Choose manual if the user asks how the product itself works, how to use it, diagnose it, fix it, repair it, replace parts, reset it, clean it, install it, or handle a product fault using the manual.\n"
-                "Choose policy only if the user asks about after-sales rights, warranty coverage, repair service process, fees, refund/return, invoice, shipping, complaint, documents, or service commitments.\n"
-                f"If route is policy, policy_category must be one of: {categories}.\n"
-                f"Product: {product or 'unknown'}\n"
-                f"Question: {question}\n"
-                "JSON schema: {\"route\":\"manual|policy\",\"policy_category\":\"... or null\",\"reason\":\"short\"}"
-            )
-        else:
-            user_prompt = (
-                "请为电商客服智能体判断这个子问题应该走哪条路径。只返回 JSON，不要 Markdown。\n"
-                "route 只能是 manual 或 policy。\n"
-                "如果用户问的是商品本身怎么使用、怎么操作、怎么排查故障、怎么维修/拆装/更换配件/清洁/复位/处理故障，请选 manual，后续会查说明书知识库。\n"
-                "只有当用户问售后权益、保修范围、维修服务流程、费用、退换货、退款、发票、物流、投诉、凭证或服务承诺时，才选 policy。\n"
-                f"如果 route 是 policy，policy_category 必须是这些之一：{categories}。\n"
-                f"商品：{product or '未知'}\n"
-                f"问题：{question}\n"
-                "JSON 格式：{\"route\":\"manual|policy\",\"policy_category\":\"...或null\",\"reason\":\"简短原因\"}"
-            )
+        return self._local_semantic_classify_route(question, product)
 
-        try:
-            raw = self.llm.chat(
-                [
-                    {
-                        "role": "system",
-                        "content": "You are a strict intent classifier. Output compact JSON only.",
-                    },
-                    {"role": "user", "content": user_prompt},
-                ],
-                temperature=0.0,
-                max_retries=1,
-            )
-            data = self._parse_json_object(raw)
-            route = data.get("route")
-            if route not in {"manual", "policy"}:
-                return None
-            if route == "manual":
-                data["policy_category"] = None
-            return data
-        except Exception as exc:
-            logger.warning("Semantic route classification failed: %s", exc)
-            return None
+    def _local_semantic_classify_route(self, question: str, product: str) -> Optional[Dict]:
+        q = (question or "").lower()
+        if self._is_product_repair_intent(q, product):
+            return {
+                "route": "manual",
+                "policy_category": None,
+                "reason": "product_operation_or_repair_steps",
+            }
+        category = self._infer_policy_category(q)
+        if category:
+            return {
+                "route": "policy",
+                "policy_category": category,
+                "reason": "after_sales_or_service_policy",
+            }
+        return None
+
+    def _is_product_repair_intent(self, q_lower: str, product: str) -> bool:
+        product_present = bool(product and product.lower() in q_lower)
+        manual_repair_patterns = [
+            r"(怎么|如何|怎样).{0,8}(维修|修理|检修|修|排查|处理)",
+            r"(维修|修理|检修|修复).{0,8}(步骤|方法|教程|操作|说明|办法)",
+            r"(自己|自行|用户|手动).{0,8}(维修|修理|检修|修|更换|拆装)",
+            r"(故障|报错|异常|不工作|无法|不能|漏水|噪音|闪烁).{0,12}(维修|修理|检修|处理|排查|解决)",
+        ]
+        manual_context_terms = [
+            "说明书", "手册", "步骤", "方法", "教程", "自己", "自行", "拆", "拆装", "更换",
+            "清洁", "清洗", "复位", "重置", "排查", "故障", "报错", "异常", "不工作",
+            "无法", "不能", "漏水", "噪音", "闪烁", "指示灯", "解决", "处理",
+            "manual", "troubleshoot", "fix", "how to repair", "repair steps", "replace",
+            "reset", "clean",
+        ]
+        service_terms = [
+            "保修", "质保", "售后", "保障", "维修费", "收费", "费用", "多少钱", "价格",
+            "上门", "寄修", "返厂", "申请", "订单", "凭证", "客服", "免费", "期限", "多久",
+            "范围", "服务", "warranty", "after-sales", "after sales", "service fee",
+        ]
+        if any(re.search(pattern, q_lower) for pattern in manual_repair_patterns):
+            if not any(term in q_lower for term in service_terms):
+                return True
+            return any(term in q_lower for term in manual_context_terms)
+        if product_present and any(term in q_lower for term in manual_context_terms):
+            return True
+        return False
+
+    def _infer_policy_category(self, q_lower: str) -> Optional[str]:
+        category_terms = [
+            ("invoice", ["发票", "开票", "票据", "抬头", "税号", "invoice", "receipt"]),
+            ("refund_cancel", ["退款", "退钱", "取消订单", "到账", "refund", "cancel"]),
+            ("return_exchange", ["退货", "换货", "退换", "七天", "7天", "return", "exchange"]),
+            ("shipping_exception", ["丢失", "破损", "损坏", "签收", "shipping damage", "lost parcel"]),
+            ("shipping", ["物流", "快递", "配送", "发货", "运费", "送达", "shipping", "delivery"]),
+            ("complaint", ["投诉", "赔偿", "假货", "二手", "少发", "漏发", "complaint", "compensation"]),
+            ("warranty_service", ["保修卡", "保障卡", "购买凭证", "终身维修", "以旧换新", "试用"]),
+            ("after_sales_repair", [
+                "保修", "质保", "售后", "售后维修", "维修费", "维修费用", "收费", "费用",
+                "多少钱", "上门维修", "寄修", "返厂", "申请维修", "免费维修", "保修期",
+                "warranty", "after-sales", "after sales", "repair service", "service fee",
+            ]),
+        ]
+        for category, terms in category_terms:
+            if any(term in q_lower for term in terms):
+                return category
+        return None
 
     def _needs_semantic_route_check(self, question: str) -> bool:
         q = (question or "").lower()
@@ -527,16 +549,6 @@ class CustomerServiceWorkflow:
             "repair", "warranty", "after-sales", "after sales", "service",
         ]
         return any(term in q for term in ambiguous_terms)
-
-    def _parse_json_object(self, raw: str) -> Dict:
-        text = (raw or "").strip()
-        if text.startswith("```"):
-            text = re.sub(r"^```(?:json)?\s*", "", text)
-            text = re.sub(r"\s*```$", "", text)
-        match = re.search(r"\{.*\}", text, flags=re.S)
-        if match:
-            text = match.group(0)
-        return json.loads(text)
 
     def _decompose_question(self, query: str) -> List[str]:
         fragments = self._split_query_fragments(query)
@@ -624,12 +636,7 @@ class CustomerServiceWorkflow:
 
     def _looks_like_policy_query(self, text: str) -> bool:
         q = (text or "").lower()
-        policy_terms = [
-            "保修", "质保", "维修", "售后", "退货", "换货", "退款", "发票", "物流", "快递",
-            "投诉", "赔偿", "warranty", "repair", "after-sales", "after sales", "refund",
-            "return", "exchange", "invoice", "shipping", "delivery", "complaint",
-        ]
-        return any(term in q for term in policy_terms)
+        return self._infer_policy_category(q) is not None and not self._is_product_repair_intent(q, self.cm.detect_product(text))
 
     def _remove_policy_fragments(self, query: str) -> str:
         parts = re.split(r"[，,；;。?？]\s*", query)
